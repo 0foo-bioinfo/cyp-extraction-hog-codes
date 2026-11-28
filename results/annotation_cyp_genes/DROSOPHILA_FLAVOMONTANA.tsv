@@ -1,0 +1,65 @@
+gene_id	gene_line_no	hit_line_no	hit_key	hit_value
+gene-G00000000221	4598	4599	product	ecdysone 20-monooxygenase, transcript variant X2
+gene-G00000000560	10407	10408	product	probable cytochrome P450 311a1
+gene-G00000000753	15742	15743	product	probable cytochrome P450 6a14
+gene-G00000000754	15753	15754	product	probable cytochrome P450 6a13
+gene-G00000000756	15775	15776	product	probable cytochrome P450 6a23
+gene-G00000000757	15785	15786	product	probable cytochrome P450 6a21
+gene-G00000000758	15796	15797	product	probable cytochrome P450 6a21
+gene-G00000000759	15807	15808	product	probable cytochrome P450 317a1
+gene-G00000000843	17633	17634	product	probable cytochrome P450 6a14
+gene-G00000000992	26274	26275	product	probable cytochrome P450 49a1, transcript variant X2
+gene-G00000001065	28865	28866	product	probable cytochrome P450 301a1, mitochondrial
+gene-G00000001089	29870	29871	product	probable cytochrome P450 4aa1
+gene-G00000001251	33102	33103	product	cytochrome P450 307a1, transcript variant X2
+gene-G00000002167	50233	50234	product	probable cytochrome P450 12a4, mitochondrial
+gene-G00000002182	50661	50662	product	probable cytochrome P450 12e1, mitochondrial
+gene-G00000002549	63877	63878	product	probable cytochrome P450 313a4
+gene-G00000002681	67066	67067	product	probable cytochrome P450 313b1
+gene-G00000002948	76531	76532	product	probable cytochrome P450 9f2
+gene-G00000003403	90801	90802	product	probable cytochrome P450 310a1
+gene-G00000003652	94165	94166	product	cytochrome P450 4d8, transcript variant X1
+gene-G00000003653	94182	94183	product	probable cytochrome P450 316a1
+gene-G00000004346	111918	111919	product	cytochrome P450 4g15
+gene-G00000004534	117368	117369	product	probable cytochrome P450 6v1
+gene-G00000004721	123432	123433	product	probable cytochrome P450 6u1
+gene-G00000004863	128367	128368	product	cytochrome P450 315a1, mitochondrial
+gene-G00000005773	158510	158511	product	probable cytochrome P450 28c1
+gene-G00000006060	164056	164057	product	probable cytochrome P450 318a1
+gene-G00000006688	180953	180954	product	probable cytochrome P450 4s3
+gene-G00000007439	201598	201599	product	probable cytochrome P450 309a1
+gene-G00000007440	201621	201622	product	probable cytochrome P450 309a2
+gene-G00000007927	218454	218455	product	cytochrome P450 12b1, mitochondrial, transcript variant X2
+gene-G00000007968	219903	219904	product	cytochrome P450 4p1
+gene-G00000007969	219932	219933	product	cytochrome P450 4p1
+gene-G00000008242	228995	228996	product	cytochrome P450 306a1
+gene-G00000008243	229009	229010	product	cytochrome P450 18a1
+gene-G00000008722	245170	245171	product	cytochrome P450 4g1
+gene-G00000009193	253566	253567	product	cytochrome P450 4d1, transcript variant X1
+gene-G00000009673	263337	263338	product	probable cytochrome P450 28a5
+gene-G00000009679	263606	263607	product	probable cytochrome P450 6a14
+gene-G00000010544	288421	288422	product	probable cytochrome P450 6w1
+gene-G00000010618	290020	290021	product	cytochrome P450 CYP12A2
+gene-G00000010767	294389	294390	product	probable cytochrome P450 6t3, transcript variant X2
+gene-G00000010768	294419	294420	product	probable cytochrome P450 6g2
+gene-G00000010770	294443	294444	product	cytochrome P450 6g1
+gene-G00000011041	300549	300550	product	probable cytochrome P450 4d14
+gene-G00000011082	301339	301340	product	probable cytochrome P450 4e1
+gene-G00000011088	301416	301417	product	probable cytochrome P450 4ad1
+gene-G00000012205	325887	325888	product	probable cytochrome P450 12d1 distal, mitochondrial
+gene-G00000012704	340145	340146	product	probable cytochrome P450 303a1
+gene-G00000013450	355890	355891	product	probable cytochrome P450 305a1
+gene-G00000013649	360602	360603	product	probable cytochrome P450 312a1
+gene-G00000014032	370794	370795	product	cytochrome P450 302a1, mitochondrial
+gene-G00000014294	376848	376849	product	cytochrome P450 9c1
+gene-G00000014409	379130	379131	product	cytochrome P450 9b2
+gene-G00000014631	383102	383103	product	probable cytochrome P450 4d20, transcript variant X2
+gene-G00000015689	414764	414765	product	probable cytochrome P450 304a1
+gene-G00000015973	421868	421869	product	cytochrome P450 307a1
+gene-G00000016006	422791	422792	product	probable cytochrome P450 313a4, transcript variant X2
+gene-G00000016155	427735	427736	product	cytochrome P450 4c3
+gene-G00000016395	436247	436248	product	probable cytochrome P450 6d4
+gene-G00000016873	454861	454862	product	cytochrome P450 CYP12A2
+gene-G00000017043	459422	459423	product	probable cytochrome P450 28a5
+gene-G00000017108	461208	461209	product	probable cytochrome P450 6d5
+gene-G00000017131	461626	461627	product	probable cytochrome P450 9f2

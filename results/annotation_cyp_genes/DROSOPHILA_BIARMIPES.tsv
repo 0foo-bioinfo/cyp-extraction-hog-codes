@@ -1,0 +1,90 @@
+gene_id	gene_line_no	hit_line_no	hit_key	hit_value
+gene-G00000000198	3249	3249	description	probable cytochrome P450 308a1
+gene-G00000000199	3262	3262	description	cytochrome P450 18a1
+gene-G00000000200	3276	3276	description	cytochrome P450 306a1
+gene-G00000000582	15948	15948	description	probable cytochrome P450 311a1
+gene-G00000000583	15959	15959	description	probable cytochrome P450 318a1
+gene-G00000000775	20425	20425	description	probable cytochrome P450 28c1
+gene-G00000000829	22077	22077	description	probable cytochrome P450 4s3
+gene-G00000001665	47260	47260	description	cytochrome P450 4g15
+gene-G00000001749	49930	49930	description	cytochrome P450 4g1
+gene-G00000001828	51943	51943	description	cytochrome P450 4d1
+gene-G00000001831	51982	51982	description	probable cytochrome P450 4d14
+gene-G00000001832	52001	52001	description	cytochrome P450 4d2
+gene-G00000001833	52015	52015	description	cytochrome P450 4ae1
+gene-G00000002281	66296	66296	description	probable cytochrome P450 6v1
+gene-G00000002873	81706	81706	description	probable cytochrome P450 4ac3
+gene-G00000002874	81720	81720	description	probable cytochrome P450 4ac2
+gene-G00000002875	81747	81747	description	probable cytochrome P450 4ac1
+gene-G00000002881	81908	81908	description	probable cytochrome P450 28d1
+gene-G00000002882	81924	81924	description	probable cytochrome P450 28d2
+gene-G00000002927	84526	84526	description	probable cytochrome P450 309a2
+gene-G00000002928	84542	84542	description	probable cytochrome P450 309a1
+gene-G00000003866	105257	105257	description	probable cytochrome P450 28a5
+gene-G00000004000	108558	108558	description	cytochrome P450 4e3
+gene-G00000004296	116088	116088	description	probable cytochrome P450 303a1
+gene-G00000004627	124603	124603	description	probable cytochrome P450 310a1
+gene-G00000004803	127536	127536	description	cytochrome P450 6A1
+gene-G00000004823	128072	128072	description	probable cytochrome P450 6t1
+gene-G00000006293	147939	147939	description	cytochrome P450 307a1
+gene-G00000007063	165486	165486	description	probable cytochrome P450 312a1
+gene-G00000007117	166210	166210	description	probable cytochrome P450 12c1%2C mitochondrial
+gene-G00000007268	168829	168829	description	cytochrome P450 307a1
+gene-G00000007637	176678	176678	description	probable cytochrome P450 305a1
+gene-G00000007719	179647	179647	description	probable cytochrome P450 316a1
+gene-G00000007720	179657	179657	description	cytochrome P450 4d8
+gene-G00000007820	183204	183204	description	cytochrome P450 302a1%2C mitochondrial
+gene-G00000008455	197667	197667	description	ecdysone 20-monooxygenase
+gene-G00000008834	211668	211668	description	probable cytochrome P450 4d20
+gene-G00000008860	213138	213138	description	probable cytochrome P450 6a19
+gene-G00000009584	238409	238409	description	probable cytochrome P450 6w1
+gene-G00000009740	244733	244733	description	probable cytochrome P450 9h1
+gene-G00000009784	246184	246184	description	probable cytochrome P450 301a1%2C mitochondrial
+gene-G00000009885	248149	248149	description	probable cytochrome P450 4ad1
+gene-G00000009901	248437	248437	description	probable cytochrome P450 6a14
+gene-G00000009902	248445	248445	description	probable cytochrome P450 6a14
+gene-G00000009903	248453	248453	description	probable cytochrome P450 6a13
+gene-G00000010027	252050	252050	description	probable cytochrome P450 28a5
+gene-G00000010437	255705	255705	description	probable cytochrome P450 12c1%2C mitochondrial
+gene-G00000010490	257502	257502	description	probable cytochrome P450 9h1
+gene-G00000010529	258480	258480	description	probable cytochrome P450 6d2
+gene-G00000011003	273118	273118	description	cytochrome P450 6a2
+gene-G00000011029	275103	275103	description	probable cytochrome P450 6u1
+gene-G00000011060	275588	275588	description	cytochrome P450 9b2
+gene-G00000011061	275600	275600	description	cytochrome P450 9b2
+gene-G00000011241	283409	283409	description	probable cytochrome P450 4aa1
+gene-G00000011264	283857	283857	description	probable cytochrome P450 12b2%2C mitochondrial
+gene-G00000011368	287883	287883	description	probable cytochrome P450 317a1
+gene-G00000011369	287889	287889	description	probable cytochrome P450 6a20
+gene-G00000011370	287899	287899	description	cytochrome P450 6a8
+gene-G00000011371	287907	287907	description	probable cytochrome P450 6a21
+gene-G00000011373	287923	287923	description	probable cytochrome P450 6a20
+gene-G00000011375	287937	287937	description	probable cytochrome P450 6a20
+gene-G00000011376	287945	287945	description	cytochrome P450 6a9
+gene-G00000011377	287953	287953	description	probable cytochrome P450 6a19
+gene-G00000011380	287979	287979	description	probable cytochrome P450 6a17
+gene-G00000011417	288452	288452	description	cytochrome P450 9b2
+gene-G00000011777	298830	298830	description	probable cytochrome P450 4p2
+gene-G00000011778	298850	298850	description	probable cytochrome P450 4p2
+gene-G00000011779	298870	298870	description	cytochrome P450 4p1
+gene-G00000011780	298890	298890	description	probable cytochrome P450 4p3
+gene-G00000011967	305842	305842	description	probable cytochrome P450 49a1
+gene-G00000012309	314711	314711	description	cytochrome P450 6g1
+gene-G00000012550	319281	319281	description	cytochrome P450 9c1
+gene-G00000013717	352469	352469	description	probable cytochrome P450 9f2
+gene-G00000013767	353287	353287	description	probable cytochrome P450 313a4
+gene-G00000013830	354769	354769	description	probable cytochrome P450 12a5%2C mitochondrial
+gene-G00000014028	361503	361503	description	probable cytochrome P450 6d5
+gene-G00000014029	361517	361517	description	probable cytochrome P450 6d5
+gene-G00000014030	361531	361531	description	probable cytochrome P450 6d5
+gene-G00000014031	361545	361545	description	probable cytochrome P450 6d5
+gene-G00000014399	371781	371781	description	probable cytochrome P450 6d4
+gene-G00000014513	374875	374875	description	probable cytochrome P450 6a14
+gene-G00000014657	377795	377795	description	probable cytochrome P450 313b1
+gene-G00000014819	382931	382931	description	probable cytochrome P450 12e1%2C mitochondrial
+gene-G00000014980	387361	387361	description	probable cytochrome P450 313a3
+gene-G00000014981	387377	387377	description	probable cytochrome P450 313a5
+gene-G00000015175	392686	392686	description	probable cytochrome P450 304a1
+gene-G00000015802	407837	407837	description	probable cytochrome P450 6a18
+gene-G00000016330	420405	420405	description	cytochrome P450 315a1%2C mitochondrial
+gene-G00000016751	430442	430442	description	cytochrome P450 4c3

@@ -1,0 +1,131 @@
+hog	hog_verdict	stem	gene_id	annotation	products
+N1.HOG0002016	true_cyp_hog	DROSOPHILA_NIGRITARSUS	gene-G00000015878	other	serine/threonine-protein phosphatase alpha-3 isoform
+N1.HOG0002016	true_cyp_hog	DROSOPHILA_NR_FUNDITA	gene-G00000013023	other	serine/threonine-protein phosphatase alpha-3 isoform
+N1.HOG0002016	true_cyp_hog	DROSOPHILA_PARACRACENS	gene-G00000000053	other	serine/threonine-protein phosphatase alpha-3 isoform
+N1.HOG0002059	true_cyp_hog	DROSOPHILA_ANOMALATA	gene-G00000018072	other	probable CoA ligase CCL7
+N1.HOG0002059	true_cyp_hog	DROSOPHILA_PALLIDOSA	gene-G00000010099	other	probable CoA ligase CCL7
+N1.HOG0002951	true_cyp_hog	DROSOPHILA_ANCEPS	gene-G00000004183	other	venom allergen 5.01
+N1.HOG0002951	true_cyp_hog	ZYGOTHRICA_FLAVOFINIRA	gene-G00000004221	other	antigen 5 like allergen Cul n 1, transcript variant X2
+N1.HOG0003333	true_cyp_hog	ZAPRIONUS_BOGORIENSIS	gene-G00000000487	other	larval cuticle protein 2-like
+N1.HOG0003831	true_cyp_hog	DROSOPHILA_PSEUDOTAKAHASHII	gene-G00000011637	other	accessory gland protein Acp29AB-like
+N1.HOG0003998	true_cyp_hog	HIRTODROSOPHILA_TRIVITTATA	gene-G00000005178	other	lectin subunit alpha
+N1.HOG0003998	true_cyp_hog	ZYGOTHRICA_FLAVOFINIRA	gene-G00000006600	other	snaclec bothroinsularin subunit beta-like
+N1.HOG0004141	not_cyp_hog	DROSOPHILA_PECTINIFERA	gene-G00000007414	cyp	probable cytochrome P450 313a2
+N1.HOG0004804	true_cyp_hog	DROSOPHILA_QUADRILINEATA	gene-G00000007876	other	probable methyltransferase-like protein 25
+N1.HOG0004804	true_cyp_hog	LORDIPHOSA_ANDALUSIACA	gene-G00000010962	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_CAPENSIS	gene-G00000005441	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_DAVIDI	gene-G00000013420	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_GABONICUS	gene-G00000004265	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_INDIANUS	gene-G00000002934	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_ORNATUS	gene-G00000005552	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_TARONUS	gene-G00000003505	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_TSACASI	gene-G00000006455	other	probable methyltransferase-like protein 25
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_TUBERCULATUS	gene-G00000013342	other	protein LTO1 homolog
+N1.HOG0004804	true_cyp_hog	ZAPRIONUS_TUBERCULATUS	gene-G00000013343	other	probable methyltransferase-like protein 25
+N1.HOG0005092	not_cyp_hog	DROSOPHILA_KUNTZEI	gene-G00000011406	cyp	probable cytochrome P450 311a1
+N1.HOG0005278	true_cyp_hog	CHYMOMYZA_AMOENA	gene-G00000013331	other	fatty acyl-CoA reductase wat-like
+N1.HOG0005278	true_cyp_hog	CHYMOMYZA_CAUDATULA	gene-G00000013266	other	fatty acyl-CoA reductase wat-like
+N1.HOG0005278	true_cyp_hog	DROSOPHILA_IMMIGRANS	gene-G00000000119	other	fatty acyl-CoA reductase wat-like, transcript variant X4 | fatty acyl-CoA reductase wat-like, transcript variant X1 | fatty acyl-CoA reductase wat-like, transcript variant X2
+N1.HOG0005278	true_cyp_hog	LORDIPHOSA_ANDALUSIACA	gene-G00000011648	other	fatty acyl-CoA reductase wat
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_AFRICANUS	gene-G00000001227	other	moonshiner
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_CAPENSIS	gene-G00000016534	other	moonshiner
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_DAVIDI	gene-G00000001079	other	moonshiner
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_INDIANUS	gene-G00000004450	other	moonshiner
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_NIGRANUS	gene-G00000013571	other	moonshiner
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_ORNATUS	gene-G00000000886	other	moonshiner
+N1.HOG0005882	true_cyp_hog	ZAPRIONUS_TARONUS	gene-G00000014536	other	moonshiner
+N1.HOG0005967	true_cyp_hog	HIRTODROSOPHILA_DUNCANI	gene-G00000015039	other	Spc25
+N1.HOG0006149	not_cyp_hog	DROSOPHILA_ARAWAKANA	gene-G00000012319	cyp	probable cytochrome P450 28d1
+N1.HOG0006149	not_cyp_hog	DROSOPHILA_DUNNI	gene-G00000014543	cyp	probable cytochrome P450 28d1
+N1.HOG0006149	not_cyp_hog	DROSOPHILA_NIGRODUNNI	gene-G00000015208	cyp	probable cytochrome P450 28d1
+N1.HOG0006149	not_cyp_hog	ZAPRIONUS_TUBERCULATUS	gene-G00000016423	cyp	probable cytochrome P450 28d1
+N1.HOG0007314	not_cyp_hog	DROSOPHILA_ATROSCUTELLATA	gene-G00000008700	cyp	probable cytochrome P450 12a4, mitochondrial
+N1.HOG0007314	not_cyp_hog	DROSOPHILA_IMPARISETAE	gene-G00000000796	cyp	probable cytochrome P450 12a4, mitochondrial
+N1.HOG0007314	not_cyp_hog	DROSOPHILA_KUIA	gene-G00000003686	cyp	probable cytochrome P450 12a4, mitochondrial
+N1.HOG0007327	not_cyp_hog	ZAPRIONUS_CAPENSIS	gene-G00000016531	cyp	cytochrome P450 4d1, transcript variant X1 | cytochrome P450 4d1, transcript variant X2
+N1.HOG0007465	not_cyp_hog	DROSOPHILA_QUADRILINEATA	gene-G00000009657	cyp	probable cytochrome P450 6a14
+N1.HOG0007844	not_cyp_hog	ZAPRIONUS_TUBERCULATUS	gene-G00000010568	cyp	cytochrome P450 4d1, transcript variant X1
+N1.HOG0007844	not_cyp_hog	ZYGOTHRICA_FLAVOFINIRA	gene-G00000013337	cyp	cytochrome P450 4d1, transcript variant X1 | cytochrome P450 4d1, transcript variant X2
+N1.HOG0007871	true_cyp_hog	DROSOPHILA_DUNNI	gene-G00000001021	other	carboxypeptidase B
+N1.HOG0007871	true_cyp_hog	DROSOPHILA_LACERTOSA	gene-G00000004162	other	carboxypeptidase B
+N1.HOG0007871	true_cyp_hog	DROSOPHILA_MAYRI	gene-G00000002392	other	mast cell carboxypeptidase A-like
+N1.HOG0007871	true_cyp_hog	DROSOPHILA_PANDORA	gene-G00000012961	other	zinc carboxypeptidase
+N1.HOG0007871	true_cyp_hog	DROSOPHILA_VALLISMAIA	gene-G00000005297	other	carboxypeptidase B-like
+N1.HOG0007871	true_cyp_hog	DROSOPHILA_VARIANS	gene-G00000015472	other	carboxypeptidase B-like
+N1.HOG0007871	true_cyp_hog	HIRTODROSOPHILA_CONFUSA	gene-G00000005928	other	carboxypeptidase B
+N1.HOG0007871	true_cyp_hog	ZAPRIONUS_GHESQUIEREI	gene-G00000016498	other	larval/pupal cuticle protein H1C
+N1.HOG0007917	not_cyp_hog	DROSOPHILA_RHOPALOA	gene-G00000004100	cyp	uncharacterized LOC108044581 | probable cytochrome P450 9f2
+N1.HOG0007960	not_cyp_hog	ZAPRIONUS_INDIANUS	gene-G00000005679	cyp	probable cytochrome P450 301a1, mitochondrial
+N1.HOG0008107	not_cyp_hog	DROSOPHILA_MERINA	gene-G00000002828	cyp	probable cytochrome P450 6d5
+N1.HOG0008330	not_cyp_hog	DROSOPHILA_FUNEBRIS	gene-G00000002681	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0008330	not_cyp_hog	HIRTODROSOPHILA_ALBORALIS	gene-G00000012607	cyp	probable cytochrome P450 12d1 distal, mitochondrial
+N1.HOG0008330	not_cyp_hog	HIRTODROSOPHILA_CAMERARIA	gene-G00000003929	cyp	probable cytochrome P450 12d1 distal, mitochondrial
+N1.HOG0008330	not_cyp_hog	HIRTODROSOPHILA_CONFUSA	gene-G00000014111	cyp	probable cytochrome P450 12d1 distal, mitochondrial
+N1.HOG0008330	not_cyp_hog	HIRTODROSOPHILA_HISTRIOIDES	gene-G00000015125	cyp	probable cytochrome P450 12d1 distal, mitochondrial
+N1.HOG0008330	not_cyp_hog	HIRTODROSOPHILA_TRIVITTATA	gene-G00000009312	cyp	probable cytochrome P450 12d1 distal, mitochondrial
+N1.HOG0008330	not_cyp_hog	LORDIPHOSA_MAGNIPECTINATA	gene-G00000011136	cyp	cytochrome P450 CYP12A2-like
+N1.HOG0008330	not_cyp_hog	SCAPTODROSOPHILA_LATIFASCIAEFORMIS	gene-G00000001379	cyp	probable cytochrome P450 12a4, mitochondrial
+N1.HOG0008330	not_cyp_hog	ZAPRIONUS_CAMEROUNENSIS	gene-G00000013103	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0008330	not_cyp_hog	ZAPRIONUS_DAVIDI	gene-G00000005631	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0008330	not_cyp_hog	ZAPRIONUS_LACHAISEI	gene-G00000004900	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0008330	not_cyp_hog	ZAPRIONUS_TARONUS	gene-G00000011070	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0008330	not_cyp_hog	ZAPRIONUS_VITTIGER	gene-G00000010395	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0008383	true_cyp_hog	DROSOPHILA_PRUINOSA	gene-G00000001430	other	pancreatic triacylglycerol lipase
+N1.HOG0008410	true_cyp_hog	DROSOPHILA_ALBOMICANS	gene-G00000006142	other	uncharacterized LOC117570996 | small nuclear ribonucleoprotein F
+N1.HOG0008410	true_cyp_hog	DROSOPHILA_BIPECTINATA	gene-G00000004766	other	uncharacterized LOC108118835 | small nuclear ribonucleoprotein F
+N1.HOG0008774	not_cyp_hog	DROSOPHILA_PHALERATA	gene-G00000008456	cyp	probable cytochrome P450 313a4
+N1.HOG0008785	not_cyp_hog	DROSOPHILA_DEMIPOLITA	gene-G00000010175	cyp	cytochrome P450 4d1, transcript variant X2 | cytochrome P450 4d1, transcript variant X1
+N1.HOG0009146	not_cyp_hog	CHYMOMYZA_AMOENA	gene-G00000030380	cyp	cytochrome P450 4d1, transcript variant X2
+N1.HOG0009146	not_cyp_hog	CHYMOMYZA_CAUDATULA	gene-G00000003973	cyp	cytochrome P450 4d1, transcript variant X2
+N1.HOG0009146	not_cyp_hog	CHYMOMYZA_COSTATA	gene-G00000010125	cyp	cytochrome P450 4d1, transcript variant X2 | cytochrome P450 4d1, transcript variant X3
+N1.HOG0009146	not_cyp_hog	CHYMOMYZA_FUSCIMANA	gene-G00000019567	cyp	cytochrome P450 4d1, transcript variant X2
+N1.HOG0009196	not_cyp_hog	DROSOPHILA_QUADRILINEATA	gene-G00000014593	cyp	probable cytochrome P450 309a1
+N1.HOG0009196	not_cyp_hog	DROSOPHILA_QUADRILINEATA	gene-G00000014594	cyp	probable cytochrome P450 309a2
+N1.HOG0009196	not_cyp_hog	HIRTODROSOPHILA_DUNCANI	gene-G00000004631	cyp	cytochrome P450 309a2
+N1.HOG0009196	not_cyp_hog	SCAPTOMYZA_GRAMINUM	gene-G00000004103	cyp	probable cytochrome P450 309a2
+N1.HOG0009196	not_cyp_hog	ZAPRIONUS_INERMIS	gene-G00000003914	cyp	probable cytochrome P450 309a2
+N1.HOG0009196	not_cyp_hog	ZAPRIONUS_KOLODKINAE	gene-G00000002260	cyp	probable cytochrome P450 309a2
+N1.HOG0009596	not_cyp_hog	DROSOPHILA_YOONI	gene-G00000008118	cyp	probable cytochrome P450 12a4, mitochondrial
+N1.HOG0009596	not_cyp_hog	LIODROSOPHILA_AEREA	gene-G00000001070	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0009596	not_cyp_hog	ZAPRIONUS_TUBERCULATUS	gene-G00000003813	cyp	probable cytochrome P450 12a5, mitochondrial
+N1.HOG0009675	not_cyp_hog	ZAPRIONUS_CAMEROUNENSIS	gene-G00000004890	cyp	probable cytochrome P450 4aa1
+N1.HOG0009675	not_cyp_hog	ZAPRIONUS_CAPENSIS	gene-G00000005388	cyp	probable cytochrome P450 4aa1
+N1.HOG0009687	not_cyp_hog	DROSOPHILA_GUTTIFERA	gene-G00000020530	cyp	probable cytochrome P450 313a4, transcript variant X1
+N1.HOG0009687	not_cyp_hog	DROSOPHILA_RUBIDA	gene-G00000001160	cyp	probable cytochrome P450 313a4
+N1.HOG0009779	true_cyp_hog	DROSOPHILA_MICROMELANICA	gene-G00000005946	other	UDP-glucuronosyltransferase 1-8
+N1.HOG0009779	true_cyp_hog	DROSOPHILA_PARAMELANICA	gene-G00000012532	other	UDP-glucuronosyltransferase 1-8
+N1.HOG0009779	true_cyp_hog	DROSOPHILA_SORDIDULA	gene-G00000008379	other	UDP-glucuronosyltransferase 1-8
+N1.HOG0009779	true_cyp_hog	HIRTODROSOPHILA_CAMERARIA	gene-G00000014768	other	UDP-glucuronosyltransferase 1-8
+N1.HOG0009779	true_cyp_hog	HIRTODROSOPHILA_CONFUSA	gene-G00000006684	other	UDP-glucuronosyltransferase 1-8
+N1.HOG0009779	true_cyp_hog	HIRTODROSOPHILA_HISTRIOIDES	gene-G00000004695	other	UDP-glucuronosyltransferase 1-8
+N1.HOG0009779	true_cyp_hog	LIODROSOPHILA_AEREA	gene-G00000011671	other	UDP-glucosyltransferase 2
+N1.HOG0009779	true_cyp_hog	ZAPRIONUS_AFRICANUS	gene-G00000014795	other	UDP-glucosyltransferase 2
+N1.HOG0009779	true_cyp_hog	ZAPRIONUS_CAMEROUNENSIS	gene-G00000009132	other	UDP-glucosyltransferase 2
+N1.HOG0009779	true_cyp_hog	ZAPRIONUS_TARONUS	gene-G00000013740	other	UDP-glucosyltransferase 2
+N1.HOG0009819	not_cyp_hog	DROSOPHILA_PARAMELANICA	gene-G00000003774	cyp	probable cytochrome P450 313a4
+N1.HOG0009865	not_cyp_hog	DROSOPHILA_QUADRILINEATA	gene-G00000011480	cyp	probable cytochrome P450 28c1
+N1.HOG0009865	not_cyp_hog	ZAPRIONUS_DAVIDI	gene-G00000001936	cyp	probable cytochrome P450 28c1
+N1.HOG0010065	not_cyp_hog	DROSOPHILA_FULGIDA	gene-G00000011291	cyp	cytochrome P450 4d1, transcript variant X1 | cytochrome P450 4d1, transcript variant X2
+N1.HOG0010604	not_cyp_hog	LORDIPHOSA_MAGNIPECTINATA	gene-G00000004256	cyp	probable cytochrome P450 6d4
+N1.HOG0010604	not_cyp_hog	ZAPRIONUS_VITTIGER	gene-G00000010496	cyp	probable cytochrome P450 6d4
+N1.HOG0010876	not_cyp_hog	DROSOPHILA_TRIAURARIA	gene-G00000010021	cyp	probable cytochrome P450 12c1, mitochondrial
+N1.HOG0011065	not_cyp_hog	DROSOPHILA_PSEUDOTALAMANCANA	gene-G00000002644	cyp	probable cytochrome P450 6a21
+N1.HOG0011065	not_cyp_hog	ZAPRIONUS_AFRICANUS	gene-G00000003125	cyp	probable cytochrome P450 6a21
+N1.HOG0011779	true_cyp_hog	DROSOPHILA_SULFURIGASTER	gene-G00000003417	other	putative odorant receptor 85e
+N1.HOG0011779	true_cyp_hog	DROSOPHILA_SULFURIGASTER_SULFURIGASTER	gene-G00000003488	other	putative odorant receptor 85e
+N1.HOG0011779	true_cyp_hog	SCAPTOMYZA_FLAVA	gene-G00000002718	other	putative odorant receptor 85e
+N1.HOG0011852	not_cyp_hog	LORDIPHOSA_ANDALUSIACA	gene-G00000010960	cyp	cytochrome P450 6g2
+N1.HOG0011853	not_cyp_hog	DROSOPHILA_PROLACTICILLIA	gene-G00000003939	cyp	cytochrome P450 6g1
+N1.HOG0011883	true_cyp_hog	DROSOPHILA_BOCKI	gene-G00000006442	other	clumping factor B
+N1.HOG0012542	not_cyp_hog	DROSOPHILA_PARAMELANICA	gene-G00000002521	cyp	cytochrome P450 4p1-like, transcript variant X3 | cytochrome P450 4p1-like, transcript variant X2 | cytochrome P450 4p1-like, transcript variant X1
+N1.HOG0012542	not_cyp_hog	DROSOPHILA_SORDIDULA	gene-G00000012933	cyp	cytochrome P450 4p1-like, transcript variant X3 | cytochrome P450 4p1-like, transcript variant X2 | cytochrome P450 4p1-like, transcript variant X1
+N1.HOG0012729	not_cyp_hog	DROSOPHILA_AUSTROSALTANS	gene-G00000016342	cyp	probable cytochrome P450 4ac1
+N1.HOG0012729	not_cyp_hog	DROSOPHILA_SALTANS	gene-G00000010739	cyp	probable cytochrome P450 4ac1
+N1.HOG0012822	not_cyp_hog	HIRTODROSOPHILA_DUNCANI	gene-G00000012218	cyp	cytochrome P450 6g1, transcript variant A
+N1.HOG0013195	true_cyp_hog	DROSOPHILA_PECTINIFERA	gene-G00000008323	other	DNA repair protein SWI5 homolog
+N1.HOG0013290	not_cyp_hog	DROSOPHILA_QUADRILINEATA	gene-G00000004961	cyp	cytochrome P450 CYP12A2-like
+N1.HOG0013320	not_cyp_hog	ZAPRIONUS_INDIANUS	gene-G00000017022	cyp	cytochrome P450 307a1-like
+N1.HOG0014356	not_cyp_hog	DROSOPHILA_PSEUDOANANASSAE_NIGRENS	gene-G00000012262	cyp	probable cytochrome P450 12b2, mitochondrial
+N1.HOG0015423	true_cyp_hog	DROSOPHILA_HETERONEURA	gene-G00000007559	other	cytochrome c oxidase subunit 6A1, mitochondrial
+N1.HOG0015423	true_cyp_hog	DROSOPHILA_PUTRIDA	gene-G00000006966	other	cytochrome c oxidase subunit 6A, mitochondrial
+N1.HOG0015423	true_cyp_hog	ZAPRIONUS_VITTIGER	gene-G00000003867	other	cytochrome c oxidase subunit 6A, mitochondrial

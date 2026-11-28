@@ -1,0 +1,57 @@
+gene_id	gene_line_no	hit_line_no	hit_key	hit_value
+gene-G00000000848	23987	23988	product	cytochrome P450 4d8
+gene-G00000000849	24004	24005	product	probable cytochrome P450 316a1
+gene-G00000000996	27170	27171	product	probable cytochrome P450 12e1, mitochondrial
+gene-G00000001196	35661	35662	product	cytochrome P450 306a1
+gene-G00000001197	35675	35676	product	cytochrome P450 18a1
+gene-G00000001410	41056	41057	product	probable cytochrome P450 6u1
+gene-G00000001841	52843	52844	product	cytochrome P450 4c3
+gene-G00000002415	68030	68031	product	probable cytochrome P450 309a2
+gene-G00000002845	77022	77023	product	probable cytochrome P450 6a14
+gene-G00000003240	86993	86994	product	cytochrome P450 9b2
+gene-G00000003328	89173	89174	product	probable cytochrome P450 4d20
+gene-G00000003495	94189	94190	product	cytochrome P450 307a1
+gene-G00000003796	101450	101451	product	probable cytochrome P450 9h1
+gene-G00000004163	114823	114824	product	cytochrome P450 307a1-like
+gene-G00000004240	116265	116266	product	probable cytochrome P450 6v1
+gene-G00000004668	125880	125881	product	cytochrome P450 302a1, mitochondrial
+gene-G00000004855	130655	130656	product	probable cytochrome P450 305a1, transcript variant X1
+gene-G00000005106	137198	137199	product	probable cytochrome P450 312a1
+gene-G00000005506	148270	148271	product	probable cytochrome P450 28a5
+gene-G00000006058	161617	161618	product	probable cytochrome P450 6t1
+gene-G00000006883	180239	180240	product	probable cytochrome P450 310a1
+gene-G00000007070	185797	185798	product	probable cytochrome P450 9f2
+gene-G00000007152	188507	188508	product	cytochrome P450 315a1, mitochondrial
+gene-G00000007323	193184	193185	product	probable cytochrome P450 4ac1, transcript variant X1
+gene-G00000007361	193946	193947	product	probable cytochrome P450 318a1
+gene-G00000008130	215039	215040	product	probable cytochrome P450 313a4
+gene-G00000008137	215140	215141	product	probable cytochrome P450 313a4
+gene-G00000008346	222055	222056	product	probable cytochrome P450 12a4, mitochondrial
+gene-G00000008436	224494	224495	product	probable cytochrome P450 6d5
+gene-G00000008772	233484	233485	product	cytochrome P450 CYP12A2
+gene-G00000008863	236146	236147	product	probable cytochrome P450 6d2
+gene-G00000009188	243371	243372	product	cytochrome P450 9c1
+gene-G00000009617	257124	257125	product	cytochrome P450 6g1
+gene-G00000009618	257138	257139	product	probable cytochrome P450 6t3, transcript variant X1
+gene-G00000009619	257165	257166	product	probable cytochrome P450 6g2
+gene-G00000010085	271373	271374	product	probable cytochrome P450 12d1 distal, mitochondrial
+gene-G00000010678	287160	287161	product	probable cytochrome P450 311a1
+gene-G00000010711	287723	287724	product	cytochrome P450 4ae1
+gene-G00000010775	289736	289737	product	probable cytochrome P450 28c1, transcript variant X1
+gene-G00000011090	297451	297452	product	cytochrome P450 4g1
+gene-G00000011152	298904	298905	product	probable cytochrome P450 4s3
+gene-G00000011177	299443	299444	product	cytochrome P450 4d1, transcript variant X2
+gene-G00000011481	310763	310764	product	probable cytochrome P450 301a1, mitochondrial
+gene-G00000011503	311513	311514	product	probable cytochrome P450 4aa1
+gene-G00000011562	313534	313535	product	cytochrome P450 12b1, mitochondrial
+gene-G00000011837	319483	319484	product	probable cytochrome P450 4ad1
+gene-G00000011838	319515	319516	product	cytochrome P450 4e5, mitochondrial
+gene-G00000011851	319777	319778	product	probable cytochrome P450 6a13
+gene-G00000011852	319785	319786	product	cytochrome P450 6a22
+gene-G00000011854	319813	319814	product	probable cytochrome P450 6a21
+gene-G00000011862	319882	319883	product	probable cytochrome P450 317a1
+gene-G00000011937	321595	321596	product	cytochrome P450 6A1
+gene-G00000012190	328170	328171	product	probable cytochrome P450 49a1
+gene-G00000012849	349081	349082	product	ecdysone 20-monooxygenase
+gene-G00000012999	352154	352155	product	cytochrome P450 4g15
+gene-G00000014191	384611	384612	product	probable cytochrome P450 313a4, transcript variant X1

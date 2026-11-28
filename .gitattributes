@@ -1,0 +1,2 @@
+# Compressed tables go through git-LFS: large and meaningless to diff.
+*.zst                filter=lfs diff=lfs merge=lfs -text
