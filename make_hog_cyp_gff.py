@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Step 3: one GFF per genome of every gene carrying a seed HOG, pure or not (an
-intermediate: step 4 keeps the pure ones for /fly-data).
+intermediate: step 4 keeps the pure ones).
 
 For each gene in step 2's gene list: its gene line (picked by line number) and
 every feature below it, copied verbatim, in the source file's order.
 
-  in   results/hog_genes/<STEM>.tsv (this repo), /fly-data/<STEM>/genome/<STEM>_final.gff
-  out  results/unfiltered_hog_gff/<STEM>.gff, results/cypome-hog-summary.tsv (this repo)
+  in   intermediate_artifacts/hog_genes/<STEM>.tsv, each genome's GFF (inputs.gff in config.toml)
+  out  intermediate_artifacts/unfiltered_hog_gff/<STEM>.gff, intermediate_artifacts/cypome-hog-summary.tsv (this repo)
 
 Usage:  python3 make_hog_cyp_gff.py [--only STEM ...]
 """
@@ -14,8 +14,9 @@ import argparse
 import os
 import time
 
-FLY = "/fly-data"
-RESULTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")   # all-genome tables, in this repo
+import config               # config.toml: where the inputs, outputs and tools are
+
+RESULTS = config.INTERMEDIATES
 
 
 def attrs(col9):
@@ -32,7 +33,7 @@ def main():
     ap.add_argument("--only", nargs="*")
     args = ap.parse_args()
     t0 = time.time()
-    stems = sorted(f[:-len(".tsv")] for f in os.listdir(f"{RESULTS}/hog_genes"))
+    stems = [s for s in config.stems() if os.path.isfile(f"{RESULTS}/hog_genes/{s}.tsv")]
     if args.only:
         stems = [s for s in stems if s in args.only]
     problems, summary = [], []
@@ -45,7 +46,7 @@ def main():
                 problems.append(f"{stem}: gene {r[1]} has no gene line")
         genes = [r for r in genes if r[2]]
         want = {int(r[2]): r[1] for r in genes}          # gene line_no -> gene_id
-        path = f"{FLY}/{stem}/genome/{stem}_final.gff"
+        path = config.gff(stem)
         # pass 1: the gene lines by number, and every feature ID's parents
         kids, roots, bad = {}, set(), set()
         with open(path) as f:

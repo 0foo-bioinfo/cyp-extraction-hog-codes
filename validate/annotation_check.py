@@ -18,30 +18,33 @@ Suspect annotations, the minority side of each HOG:
   not_cyp_hog   genes annotated cyp     -> the annotation probably mislabelled a gene as CYP
   mixed         both sides are listed
 
-  in   results/hog_table/<STEM>.tsv.zst, results/annotation_cyp_genes/<STEM>.tsv (this repo)
-  out  results/hog-annotation-check.tsv (this repo)    one row per HOG with a cyp gene
-       results/hog-annotation-suspects.tsv            one row per suspect gene
+  in   intermediate_artifacts/hog_table/<STEM>.tsv.zst, intermediate_artifacts/annotation_cyp_genes/<STEM>.tsv (this repo)
+  out  intermediate_artifacts/hog-annotation-check.tsv (this repo)    one row per HOG with a cyp gene
+       intermediate_artifacts/hog-annotation-suspects.tsv            one row per suspect gene
 
 Usage:  python3 validate/annotation_check.py
 """
 import csv
 import os
 import subprocess
+import sys
 from collections import defaultdict
 
-FLY = "/fly-data"
-RESULTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import config               # config.toml at the repo root
+
+RESULTS = config.INTERMEDIATES
 
 
 def rows(path):
     """Rows of a tab-separated file, .tsv or .tsv.zst."""
-    text = subprocess.run(["zstd", "-dc", path], capture_output=True, text=True, check=True).stdout \
+    text = subprocess.run([config.ZSTD, "-dc", path], capture_output=True, text=True, check=True).stdout \
         if path.endswith(".zst") else open(path).read()
     return csv.DictReader(text.splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE)
 
 
 def main():
-    stems = sorted(f[:-len(".tsv.zst")] for f in os.listdir(f"{RESULTS}/hog_table"))
+    stems = [s for s in config.stems() if os.path.isfile(f"{RESULTS}/hog_table/{s}.tsv.zst")]
     labels, products, hogs = defaultdict(set), defaultdict(list), defaultdict(set)
     named = set()
     for s in stems:

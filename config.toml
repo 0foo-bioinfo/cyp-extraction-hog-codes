@@ -1,0 +1,23 @@
+# Settings for every script in this repo. Relative paths are relative to this repo.
+# Set these, then run:  python3 run_all.py
+
+[inputs]
+# one row per genome (column: stem)
+genomes = "intermediate_artifacts/genomes.tsv"
+# each genome's annotation GFF, with hog= on its mRNA lines; {stem} is replaced by the genome's stem
+gff = "/fly-data/{stem}/genome/{stem}_final.gff"
+# each genome's proteins, one per mRNA, header's first word = the mRNA ID (used by step 5 only)
+proteins = "/fly-data/{stem}/proteome/{stem}.faa"
+
+[outputs]
+# per genome: the final HOG cypome, <stem>.gff and <stem>.faa, is written here
+cypome_dir = "/fly-data/{stem}/cypome-hog"
+# tables, unfiltered GFFs, summaries
+intermediate_artifacts = "intermediate_artifacts"
+
+[tools]
+# command, or full path to it
+zstd = "zstd"
+
+[run]
+jobs = 12      # genomes read at once in step 1

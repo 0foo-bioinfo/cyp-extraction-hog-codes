@@ -12,9 +12,9 @@ gene whose gene line or any mRNA line has, in one of NAME_KEYS, a P450 name
 (IS_CYP) and no non-P450 word (NOT_CYP). Gene names alone are not enough for
 `cyp`: Cyp1, Cyp40 and cyp33 are cyclophilins, hence the rules below.
 
-  in   /fly-data/<STEM>/genome/<STEM>_final.gff
-  out  results/hog_table/<STEM>.tsv.zst            one row per mRNA (this repo)
-       results/annotation_cyp_genes/<STEM>.tsv     one row per CYP-named gene
+  in   each genome's GFF (inputs.gff in config.toml)
+  out  intermediate_artifacts/hog_table/<STEM>.tsv.zst            one row per mRNA (this repo)
+       intermediate_artifacts/annotation_cyp_genes/<STEM>.tsv     one row per CYP-named gene
 
 Usage:  python3 build_hog_table.py [--jobs 12] [--only STEM ...]
 """
@@ -25,8 +25,9 @@ import subprocess
 from multiprocessing import Pool
 from urllib.parse import unquote
 
-FLY = "/fly-data"
-RESULTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
+import config               # config.toml: where the inputs, outputs and tools are
+
+RESULTS = config.INTERMEDIATES
 
 # product label (per mRNA)
 P450 = re.compile(r"cytochrome[ _]p450", re.I)
@@ -77,7 +78,7 @@ def pairs(col9):
 
 def one(stem):
     gene_line, mrnas, hits = {}, [], {}     # hits: gene_id -> (is_gene_line, line_no, key, value)
-    with open(f"{FLY}/{stem}/genome/{stem}_final.gff") as f:
+    with open(config.gff(stem)) as f:
         for n, line in enumerate(f, 1):
             cols = line.split("\t")
             if len(cols) != 9 or cols[2] not in ("gene", "mRNA"):
@@ -100,7 +101,7 @@ def one(stem):
                     hits[gene_id] = (key, n, *hit)
     for d in ("hog_table", "annotation_cyp_genes"):
         os.makedirs(f"{RESULTS}/{d}", exist_ok=True)
-    z = subprocess.Popen(["zstd", "-q", "-f", "-3", "-o", f"{RESULTS}/hog_table/{stem}.tsv.zst"],
+    z = subprocess.Popen([config.ZSTD, "-q", "-f", "-3", "-o", f"{RESULTS}/hog_table/{stem}.tsv.zst"],
                          stdin=subprocess.PIPE, text=True)
     z.stdin.write("mrna_id\tgene_id\tgene_line_no\tmrna_line_no\thog\tlabel\tproduct\n")
     for mid, gid, n, hog, label, product in mrnas:
@@ -118,10 +119,10 @@ def one(stem):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--jobs", type=int, default=12)
+    ap.add_argument("--jobs", type=int, default=config.RUN["jobs"])
     ap.add_argument("--only", nargs="*")
     args = ap.parse_args()
-    stems = sorted(d for d in os.listdir(FLY) if os.path.isfile(f"{FLY}/{d}/genome/{d}_final.gff"))
+    stems = config.stems()
     if args.only:
         stems = [s for s in stems if s in args.only]
     with Pool(args.jobs) as pool:

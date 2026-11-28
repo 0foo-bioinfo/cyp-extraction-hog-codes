@@ -12,9 +12,9 @@ From step 1's files:
                 hog_status: pure >= 0.9, mixed 0.5-0.9, false_hog < 0.5, unscored (no evidence)
   HOG genes   every mRNA, in any genome, carrying a seed HOG
 
-  in   results/hog_table/<STEM>.tsv.zst, results/annotation_cyp_genes/<STEM>.tsv (this repo)
-  out  results/hog_genes/<STEM>.tsv              one row per mRNA carrying a seed HOG
-       results/hog-purity.tsv                    one row per seed HOG
+  in   intermediate_artifacts/hog_table/<STEM>.tsv.zst, intermediate_artifacts/annotation_cyp_genes/<STEM>.tsv (this repo)
+  out  intermediate_artifacts/hog_genes/<STEM>.tsv              one row per mRNA carrying a seed HOG
+       intermediate_artifacts/hog-purity.tsv                    one row per seed HOG
 
 Usage:  python3 find_hog_cyps.py
 """
@@ -23,19 +23,20 @@ import os
 import subprocess
 from collections import defaultdict
 
-FLY = "/fly-data"
-RESULTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")   # all-genome tables, in this repo
+import config               # config.toml: where the inputs, outputs and tools are
+
+RESULTS = config.INTERMEDIATES
 
 
 def rows(path):
     """Rows of a tab-separated file, .tsv or .tsv.zst."""
-    text = subprocess.run(["zstd", "-dc", path], capture_output=True, text=True, check=True).stdout \
+    text = subprocess.run([config.ZSTD, "-dc", path], capture_output=True, text=True, check=True).stdout \
         if path.endswith(".zst") else open(path).read()
     return csv.DictReader(text.splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE)
 
 
 def main():
-    stems = sorted(f[:-len(".tsv.zst")] for f in os.listdir(f"{RESULTS}/hog_table"))
+    stems = [s for s in config.stems() if os.path.isfile(f"{RESULTS}/hog_table/{s}.tsv.zst")]
     mrna, named = {}, set()
     for s in stems:
         mrna[s] = list(rows(f"{RESULTS}/hog_table/{s}.tsv.zst"))

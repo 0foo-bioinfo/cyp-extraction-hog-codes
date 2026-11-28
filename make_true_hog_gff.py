@@ -2,9 +2,9 @@
 """Step 4: the final HOG cypome, step 3's GFFs with only the genes whose HOG is
 pure (hog_status = 'pure'; the false_hog and mixed genes are left out).
 
-  in   results/hog_genes/<STEM>.tsv, results/unfiltered_hog_gff/<STEM>.gff (this repo)
-  out  /fly-data/<STEM>/cypome-hog/<STEM>.gff
-       results/true_hog_genes/<STEM>.tsv, results/cypome-true-hog-summary.tsv (this repo)
+  in   intermediate_artifacts/hog_genes/<STEM>.tsv, intermediate_artifacts/unfiltered_hog_gff/<STEM>.gff (this repo)
+  out  <cypome_dir>/<STEM>.gff  (outputs.cypome_dir in config.toml)
+       intermediate_artifacts/true_hog_genes/<STEM>.tsv, intermediate_artifacts/cypome-true-hog-summary.tsv (this repo)
 
 Each gene's lines (gene + everything below it) are copied verbatim.
 Usage:  python3 make_true_hog_gff.py
@@ -12,8 +12,9 @@ Usage:  python3 make_true_hog_gff.py
 import csv
 import os
 
-FLY = "/fly-data"
-RESULTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")   # all-genome tables, in this repo
+import config               # config.toml: where the inputs, outputs and tools are
+
+RESULTS = config.INTERMEDIATES
 
 
 def attrs(col9):
@@ -28,8 +29,8 @@ def attrs(col9):
 def main():
     summary, tot = [], 0
     os.makedirs(f"{RESULTS}/true_hog_genes", exist_ok=True)
-    for stem in sorted(f[:-len(".gff")] for f in os.listdir(f"{RESULTS}/unfiltered_hog_gff")):
-        src, out_dir = f"{RESULTS}/unfiltered_hog_gff", f"{FLY}/{stem}/cypome-hog"
+    for stem in [s for s in config.stems() if os.path.isfile(f"{RESULTS}/unfiltered_hog_gff/{s}.gff")]:
+        src, out_dir = f"{RESULTS}/unfiltered_hog_gff", config.cypome_dir(stem)
         os.makedirs(out_dir, exist_ok=True)
         rows = list(csv.DictReader(open(f"{RESULTS}/hog_genes/{stem}.tsv"), delimiter="\t"))
         keep_rows = [r for r in rows if r["hog_status"] == "pure"]
@@ -69,7 +70,7 @@ def main():
     with open(f"{RESULTS}/cypome-true-hog-summary.tsv", "w") as f:
         f.write("stem\thog_mrnas\tpure_genes\tgenes_gff\n")
         f.writelines("\t".join(map(str, s)) + "\n" for s in summary)
-    print(f"{len(summary)} GFFs, {tot:,} pure-HOG genes -> {FLY}/<STEM>/cypome-hog")
+    print(f"{len(summary)} GFFs, {tot:,} pure-HOG genes -> {config.cypome_dir('<STEM>')}")
 
 
 if __name__ == "__main__":
