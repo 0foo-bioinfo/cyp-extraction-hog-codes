@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Step 3: one GFF per genome of the CYP genes found via HOG codes.
+"""Step 3: one GFF per genome of every gene carrying a seed HOG, pure or not (an
+intermediate: step 4 keeps the pure ones for /fly-data).
 
 For each gene in step 2's gene list: its gene line (picked by line number) and
 every feature below it, copied verbatim, in the source file's order.
 
   in   results/hog_genes/<STEM>.tsv (this repo), /fly-data/<STEM>/genome/<STEM>_final.gff
-  out  /fly-data/<STEM>/cypome-hog/<STEM>.gff
-       results/cypome-hog-summary.tsv (this repo)
+  out  results/unfiltered_hog_gff/<STEM>.gff, results/cypome-hog-summary.tsv (this repo)
 
 Usage:  python3 make_hog_cyp_gff.py [--only STEM ...]
 """
@@ -37,7 +37,7 @@ def main():
         stems = [s for s in stems if s in args.only]
     problems, summary = [], []
     for stem in stems:
-        out_dir = f"{FLY}/{stem}/cypome-hog"
+        out_dir = f"{RESULTS}/unfiltered_hog_gff"
         os.makedirs(out_dir, exist_ok=True)
         genes = [l.rstrip("\n").split("\t") for l in list(open(f"{RESULTS}/hog_genes/{stem}.tsv"))[1:]]
         for r in genes:
@@ -95,7 +95,7 @@ def main():
         f.write("stem\tmrnas_listed\tgenes_gff\tlines\n")
         f.writelines("\t".join(map(str, s)) + "\n" for s in summary)
     print(f"{len(summary)} GFFs, {sum(s[1] for s in summary):,} HOG mRNAs listed, {sum(s[2] for s in summary):,} gene lines, "
-          f"{sum(s[3] for s in summary):,} lines -> {FLY}/<STEM>/cypome-hog  ({time.time() - t0:.0f}s)")
+          f"{sum(s[3] for s in summary):,} lines -> {RESULTS}/unfiltered_hog_gff  ({time.time() - t0:.0f}s)")
     print("\n".join(problems) or "every gene found as its gene line")
 
 

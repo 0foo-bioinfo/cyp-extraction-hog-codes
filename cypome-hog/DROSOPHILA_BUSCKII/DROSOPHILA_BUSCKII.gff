@@ -32,12 +32,6 @@ NC_046604.1	Gnomon	CDS	318908	319259	.	-	1	ID=cds-C00000000060;Parent=Dbusckii_M
 NC_046604.1	Gnomon	CDS	319311	319591	.	-	0	ID=cds-C00000000060;Parent=Dbusckii_M00000000061
 NC_046604.1	AGAT	five_prime_UTR	319592	319661	.	-	.	ID=five_prime_utr-F00000000054;Parent=Dbusckii_M00000000061
 NC_046604.1	AGAT	three_prime_UTR	316873	316908	.	-	.	ID=three_prime_utr-T00000000054;Parent=Dbusckii_M00000000061
-NC_046604.1	Gnomon	gene	320708	322476	.	-	.	ID=gene-G00000000050;Name=LOC108597644;dbxref=GeneID:108597644;gbkey=Gene;gene=LOC108597644;gene_biotype=protein_coding;gene_id=108597644;gene_name=LOC108597644;transcript_biotype=protein_coding;transcript_id=XP_017839787.2;transcript_name=XP_017839787.2
-NC_046604.1	Gnomon	mRNA	320708	322476	.	-	.	ID=Dbusckii_M00000000062;Parent=gene-G00000000050;Name=XM_017984298.2;dbxref=GeneID:108597644 Genbank:XM_017984298.2;dmel_orthologs=rna-NM_001273156.2;gbkey=mRNA;gene=LOC108597644;gene_biotype=protein_coding;gene_id=108597644;gene_name=LOC108597644;hog=N1.HOG0009196;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=4'-phosphopantetheine phosphatase;transcript_biotype=protein_coding;transcript_id=XM_017984298.2;transcript_name=XM_017984298.2
-NC_046604.1	Gnomon	exon	320708	322476	.	-	.	ID=exon-E00000000271;Parent=Dbusckii_M00000000062
-NC_046604.1	Gnomon	CDS	321084	322172	.	-	0	ID=cds-C00000000061;Parent=Dbusckii_M00000000062
-NC_046604.1	AGAT	five_prime_UTR	322173	322476	.	-	.	ID=five_prime_utr-F00000000055;Parent=Dbusckii_M00000000062
-NC_046604.1	AGAT	three_prime_UTR	320708	321083	.	-	.	ID=three_prime_utr-T00000000055;Parent=Dbusckii_M00000000062
 NC_046604.1	Gnomon	gene	984846	986396	.	-	.	ID=gene-G00000000166;Name=LOC108594675;dbxref=GeneID:108594675;gbkey=Gene;gene=LOC108594675;gene_biotype=protein_coding;gene_id=108594675;gene_name=LOC108594675;transcript_biotype=protein_coding;transcript_id=XP_017835308.1;transcript_name=XP_017835308.1
 NC_046604.1	Gnomon	mRNA	984846	986396	.	-	.	ID=Dbusckii_M00000000197;Parent=gene-G00000000166;Name=XM_017979819.1;dbxref=GeneID:108594675 Genbank:XM_017979819.1;dmel_orthologs=rna-NM_143813.3;gbkey=mRNA;gene=LOC108594675;gene_biotype=protein_coding;gene_id=108594675;gene_name=LOC108594675;hog=N1.HOG0013891;model_evidence=Supporting evidence includes similarity to: 30 Proteins%2C and 45%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 303a1;transcript_biotype=protein_coding;transcript_id=XM_017979819.1;transcript_name=XM_017979819.1
 NC_046604.1	Gnomon	exon	984846	986257	.	-	.	ID=exon-E00000000856;Parent=Dbusckii_M00000000197
@@ -82,72 +76,6 @@ NC_046604.1	Gnomon	CDS	11774118	11775189	.	+	0	ID=cds-C00000001706;Parent=Dbusck
 NC_046604.1	Gnomon	CDS	11775574	11776001	.	+	2	ID=cds-C00000001706;Parent=Dbusckii_M00000001723
 NC_046604.1	AGAT	five_prime_UTR	11774103	11774117	.	+	.	ID=five_prime_utr-F00000001352;Parent=Dbusckii_M00000001723
 NC_046604.1	AGAT	three_prime_UTR	11776002	11776084	.	+	.	ID=three_prime_utr-T00000001372;Parent=Dbusckii_M00000001723
-NC_046605.1	Gnomon	gene	7	13063	.	-	.	ID=gene-G00000002210;Name=LOC108596930;dbxref=GeneID:108596930;gbkey=Gene;gene=LOC108596930;gene_biotype=protein_coding;gene_id=108596930;gene_name=LOC108596930;transcript_biotype=protein_coding;transcript_id=XP_017838642.1;transcript_name=XP_017838642.1
-NC_046605.1	Gnomon	mRNA	7	13048	.	-	.	ID=Dbusckii_M00000002869;Parent=gene-G00000002210;Name=XM_033295111.1;dbxref=GeneID:108596930 Genbank:XM_033295111.1;dmel_orthologs=rna-NM_078992.3;gbkey=mRNA;gene=LOC108596930;gene_biotype=protein_coding;gene_id=108596930;gene_name=LOC108596930;hog=N1.HOG0007960;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=neogenin%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_033295111.1;transcript_name=XM_033295111.1
-NC_046605.1	Gnomon	exon	7	487	.	-	.	ID=exon-E00000014352;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	545	678	.	-	.	ID=exon-E00000014353;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	1338	1518	.	-	.	ID=exon-E00000014354;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	1591	3190	.	-	.	ID=exon-E00000014355;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	3250	3459	.	-	.	ID=exon-E00000014356;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	3519	3801	.	-	.	ID=exon-E00000014357;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	3862	4495	.	-	.	ID=exon-E00000014358;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	4891	6066	.	-	.	ID=exon-E00000014359;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	12808	12911	.	-	.	ID=exon-E00000014360;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	exon	13027	13048	.	-	.	ID=exon-E00000014361;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	258	487	.	-	2	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	545	678	.	-	1	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	1338	1518	.	-	2	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	1591	3190	.	-	0	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	3250	3459	.	-	0	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	3519	3801	.	-	1	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	3862	4495	.	-	2	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	4891	6066	.	-	2	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	CDS	12808	12901	.	-	0	ID=cds-C00000002835;Parent=Dbusckii_M00000002869
-NC_046605.1	AGAT	five_prime_UTR	12902	12911	.	-	.	ID=five_prime_utr-F00000002329;Parent=Dbusckii_M00000002869
-NC_046605.1	AGAT	five_prime_UTR	13027	13048	.	-	.	ID=five_prime_utr-F00000002329;Parent=Dbusckii_M00000002869
-NC_046605.1	AGAT	three_prime_UTR	7	257	.	-	.	ID=three_prime_utr-T00000002353;Parent=Dbusckii_M00000002869
-NC_046605.1	Gnomon	mRNA	7	13063	.	-	.	ID=Dbusckii_M00000002870;Parent=gene-G00000002210;Name=XM_017983153.2;dbxref=GeneID:108596930 Genbank:XM_017983153.2;gbkey=mRNA;gene=LOC108596930;gene_biotype=protein_coding;gene_id=108596930;gene_name=LOC108596930;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=neogenin%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017983153.2;transcript_name=XM_017983153.2
-NC_046605.1	Gnomon	exon	7	487	.	-	.	ID=exon-E00000014362;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	545	678	.	-	.	ID=exon-E00000014363;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	1338	1518	.	-	.	ID=exon-E00000014364;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	1591	3190	.	-	.	ID=exon-E00000014365;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	3250	3459	.	-	.	ID=exon-E00000014366;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	3519	3801	.	-	.	ID=exon-E00000014367;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	3862	4495	.	-	.	ID=exon-E00000014368;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	4891	6066	.	-	.	ID=exon-E00000014369;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	exon	12808	13063	.	-	.	ID=exon-E00000014370;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	258	487	.	-	2	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	545	678	.	-	1	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	1338	1518	.	-	2	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	1591	3190	.	-	0	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	3250	3459	.	-	0	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	3519	3801	.	-	1	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	3862	4495	.	-	2	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	4891	6066	.	-	2	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	CDS	12808	12901	.	-	0	ID=cds-C00000002836;Parent=Dbusckii_M00000002870
-NC_046605.1	AGAT	five_prime_UTR	12902	13063	.	-	.	ID=five_prime_utr-F00000002330;Parent=Dbusckii_M00000002870
-NC_046605.1	AGAT	three_prime_UTR	7	257	.	-	.	ID=three_prime_utr-T00000002354;Parent=Dbusckii_M00000002870
-NC_046605.1	Gnomon	mRNA	7	13063	.	-	.	ID=Dbusckii_M00000002871;Parent=gene-G00000002210;Name=XM_017983154.2;dbxref=GeneID:108596930 Genbank:XM_017983154.2;gbkey=mRNA;gene=LOC108596930;gene_biotype=protein_coding;gene_id=108596930;gene_name=LOC108596930;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=neogenin%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017983154.2;transcript_name=XM_017983154.2
-NC_046605.1	Gnomon	exon	7	487	.	-	.	ID=exon-E00000014371;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	545	678	.	-	.	ID=exon-E00000014372;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	1338	1518	.	-	.	ID=exon-E00000014373;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	1591	3190	.	-	.	ID=exon-E00000014374;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	3250	3459	.	-	.	ID=exon-E00000014375;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	3519	3801	.	-	.	ID=exon-E00000014376;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	3862	4060	.	-	.	ID=exon-E00000014377;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	4891	6066	.	-	.	ID=exon-E00000014378;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	exon	12808	13063	.	-	.	ID=exon-E00000014379;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	258	487	.	-	2	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	545	678	.	-	1	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	1338	1518	.	-	2	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	1591	3190	.	-	0	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	3250	3459	.	-	0	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	3519	3801	.	-	1	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	3862	4060	.	-	2	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	4891	6066	.	-	2	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	Gnomon	CDS	12808	12901	.	-	0	ID=cds-C00000002837;Parent=Dbusckii_M00000002871
-NC_046605.1	AGAT	five_prime_UTR	12902	13063	.	-	.	ID=five_prime_utr-F00000002331;Parent=Dbusckii_M00000002871
-NC_046605.1	AGAT	three_prime_UTR	7	257	.	-	.	ID=three_prime_utr-T00000002355;Parent=Dbusckii_M00000002871
 NC_046605.1	Gnomon	gene	21182	24949	.	+	.	ID=gene-G00000002216;Name=LOC108596186;dbxref=GeneID:108596186;gbkey=Gene;gene=LOC108596186;gene_biotype=protein_coding;gene_id=108596186;gene_name=LOC108596186;transcript_biotype=protein_coding;transcript_id=XP_017837189.1;transcript_name=XP_017837189.1
 NC_046605.1	Gnomon	mRNA	21182	24949	.	+	.	ID=Dbusckii_M00000002876;Parent=gene-G00000002216;Name=XM_017981699.2;dbxref=GeneID:108596186 Genbank:XM_017981699.2;dmel_orthologs=rna-NM_136952.3;gbkey=mRNA;gene=LOC108596186;gene_biotype=protein_coding;gene_id=108596186;gene_name=LOC108596186;hog=N1.HOG0013382;model_evidence=Supporting evidence includes similarity to: 54 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=probable cytochrome P450 301a1%2C mitochondrial%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017981699.2;transcript_name=XM_017981699.2
 NC_046605.1	Gnomon	exon	21182	21730	.	+	.	ID=exon-E00000014395;Parent=Dbusckii_M00000002876
@@ -230,22 +158,6 @@ NC_046605.1	Gnomon	CDS	886503	886584	.	-	2	ID=cds-C00000003136;Parent=Dbusckii_M
 NC_046605.1	Gnomon	CDS	886635	887037	.	-	0	ID=cds-C00000003136;Parent=Dbusckii_M00000003176
 NC_046605.1	AGAT	five_prime_UTR	887038	887068	.	-	.	ID=five_prime_utr-F00000002613;Parent=Dbusckii_M00000003176
 NC_046605.1	AGAT	three_prime_UTR	885141	885164	.	-	.	ID=three_prime_utr-T00000002638;Parent=Dbusckii_M00000003176
-NC_046605.1	Gnomon	gene	1148787	1160749	.	+	.	ID=gene-G00000002421;Name=LOC108595068;dbxref=GeneID:108595068;gbkey=Gene;gene=LOC108595068;gene_biotype=protein_coding;gene_id=108595068;gene_name=LOC108595068;transcript_biotype=protein_coding;transcript_id=XP_017835702.1;transcript_name=XP_017835702.1
-NC_046605.1	Gnomon	mRNA	1148787	1160749	.	+	.	ID=Dbusckii_M00000003231;Parent=gene-G00000002421;Name=XM_017980213.2;dbxref=GeneID:108595068 Genbank:XM_017980213.2;dmel_orthologs=rna-NM_176229.3;gbkey=mRNA;gene=LOC108595068;gene_biotype=protein_coding;gene_id=108595068;gene_name=LOC108595068;hog=N1.HOG0014356;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=heparan sulfate glucosamine 3-O-sulfotransferase 6;transcript_biotype=protein_coding;transcript_id=XM_017980213.2;transcript_name=XM_017980213.2
-NC_046605.1	Gnomon	exon	1148787	1149457	.	+	.	ID=exon-E00000016634;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	exon	1152089	1152470	.	+	.	ID=exon-E00000016635;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	exon	1152533	1152748	.	+	.	ID=exon-E00000016636;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	exon	1158069	1158436	.	+	.	ID=exon-E00000016637;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	exon	1158619	1158812	.	+	.	ID=exon-E00000016638;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	exon	1160027	1160749	.	+	.	ID=exon-E00000016639;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	CDS	1149171	1149457	.	+	0	ID=cds-C00000003190;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	CDS	1152089	1152470	.	+	1	ID=cds-C00000003190;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	CDS	1152533	1152748	.	+	0	ID=cds-C00000003190;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	CDS	1158069	1158436	.	+	0	ID=cds-C00000003190;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	CDS	1158619	1158812	.	+	1	ID=cds-C00000003190;Parent=Dbusckii_M00000003231
-NC_046605.1	Gnomon	CDS	1160027	1160250	.	+	2	ID=cds-C00000003190;Parent=Dbusckii_M00000003231
-NC_046605.1	AGAT	five_prime_UTR	1148787	1149170	.	+	.	ID=five_prime_utr-F00000002665;Parent=Dbusckii_M00000003231
-NC_046605.1	AGAT	three_prime_UTR	1160251	1160749	.	+	.	ID=three_prime_utr-T00000002689;Parent=Dbusckii_M00000003231
 NC_046605.1	Gnomon	gene	2345057	2347182	.	+	.	ID=gene-G00000002575;Name=LOC108594984;dbxref=GeneID:108594984;gbkey=Gene;gene=LOC108594984;gene_biotype=protein_coding;gene_id=108594984;gene_name=LOC108594984;transcript_biotype=protein_coding;transcript_id=XP_017835606.1;transcript_name=XP_017835606.1
 NC_046605.1	Gnomon	mRNA	2345057	2347182	.	+	.	ID=Dbusckii_M00000003449;Parent=gene-G00000002575;Name=XM_017980117.1;dbxref=GeneID:108594984 Genbank:XM_017980117.1;dmel_orthologs=rna-NM_137854.3;gbkey=mRNA;gene=LOC108594984;gene_biotype=protein_coding;gene_id=108594984;gene_name=LOC108594984;hog=N1.HOG0002011;model_evidence=Supporting evidence includes similarity to: 131 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=probable cytochrome P450 6d2;transcript_biotype=protein_coding;transcript_id=XM_017980117.1;transcript_name=XM_017980117.1
 NC_046605.1	Gnomon	exon	2345057	2345763	.	+	.	ID=exon-E00000018010;Parent=Dbusckii_M00000003449
@@ -266,22 +178,6 @@ NC_046605.1	Gnomon	CDS	3778322	3779143	.	-	0	ID=cds-C00000003672;Parent=Dbusckii
 NC_046605.1	Gnomon	CDS	3779849	3780589	.	-	0	ID=cds-C00000003672;Parent=Dbusckii_M00000003721
 NC_046605.1	AGAT	five_prime_UTR	3780590	3780686	.	-	.	ID=five_prime_utr-F00000003074;Parent=Dbusckii_M00000003721
 NC_046605.1	AGAT	three_prime_UTR	3778272	3778321	.	-	.	ID=three_prime_utr-T00000003101;Parent=Dbusckii_M00000003721
-NC_046605.1	Gnomon	gene	6556882	6571952	.	+	.	ID=gene-G00000003197;Name=LOC108596825;dbxref=GeneID:108596825;gbkey=Gene;gene=LOC108596825;gene_biotype=protein_coding;gene_id=108596825;gene_name=LOC108596825;transcript_biotype=protein_coding;transcript_id=XP_017838431.1;transcript_name=XP_017838431.1
-NC_046605.1	Gnomon	mRNA	6556882	6571952	.	+	.	ID=Dbusckii_M00000004323;Parent=gene-G00000003197;Name=XM_017982942.1;dbxref=GeneID:108596825 Genbank:XM_017982942.1;dmel_orthologs=rna-NM_078937.4;gbkey=mRNA;gene=LOC108596825;gene_biotype=protein_coding;gene_id=108596825;gene_name=LOC108596825;hog=N1.HOG0007465;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=protein patched;transcript_biotype=protein_coding;transcript_id=XM_017982942.1;transcript_name=XM_017982942.1
-NC_046605.1	Gnomon	exon	6556882	6557127	.	+	.	ID=exon-E00000022938;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	exon	6567568	6568121	.	+	.	ID=exon-E00000022939;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	exon	6568187	6570146	.	+	.	ID=exon-E00000022940;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	exon	6570207	6570414	.	+	.	ID=exon-E00000022941;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	exon	6570470	6570741	.	+	.	ID=exon-E00000022942;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	exon	6570803	6571952	.	+	.	ID=exon-E00000022943;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	CDS	6556999	6557127	.	+	0	ID=cds-C00000004271;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	CDS	6567568	6568121	.	+	0	ID=cds-C00000004271;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	CDS	6568187	6570146	.	+	1	ID=cds-C00000004271;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	CDS	6570207	6570414	.	+	0	ID=cds-C00000004271;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	CDS	6570470	6570741	.	+	2	ID=cds-C00000004271;Parent=Dbusckii_M00000004323
-NC_046605.1	Gnomon	CDS	6570803	6571651	.	+	0	ID=cds-C00000004271;Parent=Dbusckii_M00000004323
-NC_046605.1	AGAT	five_prime_UTR	6556882	6556998	.	+	.	ID=five_prime_utr-F00000003595;Parent=Dbusckii_M00000004323
-NC_046605.1	AGAT	three_prime_UTR	6571652	6571952	.	+	.	ID=three_prime_utr-T00000003624;Parent=Dbusckii_M00000004323
 NC_046605.1	Gnomon	gene	6703826	6705710	.	+	.	ID=gene-G00000003227;Name=LOC108594852;dbxref=GeneID:108594852;gbkey=Gene;gene=LOC108594852;gene_biotype=protein_coding;gene_id=108594852;gene_name=LOC108594852;transcript_biotype=protein_coding;transcript_id=XP_033148959.1;transcript_name=XP_033148959.1
 NC_046605.1	Gnomon	mRNA	6703826	6705710	.	+	.	ID=Dbusckii_M00000004371;Parent=gene-G00000003227;Name=XM_033293068.1;dbxref=GeneID:108594852 Genbank:XM_033293068.1;dmel_orthologs=rna-NM_136546.3;gbkey=mRNA;gene=LOC108594852;gene_biotype=protein_coding;gene_id=108594852;gene_name=LOC108594852;hog=N1.HOG0002018;model_evidence=Supporting evidence includes similarity to: 88 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=Cyp6a22;transcript_biotype=protein_coding;transcript_id=XM_033293068.1;transcript_name=XM_033293068.1
 NC_046605.1	Gnomon	exon	6703826	6705710	.	+	.	ID=exon-E00000023152;Parent=Dbusckii_M00000004371
@@ -320,122 +216,6 @@ NC_046605.1	Gnomon	exon	6720653	6722679	.	+	.	ID=exon-E00000023160;Parent=Dbusck
 NC_046605.1	Gnomon	CDS	6720774	6722339	.	+	0	ID=cds-C00000004323;Parent=Dbusckii_M00000004375
 NC_046605.1	AGAT	five_prime_UTR	6720653	6720773	.	+	.	ID=five_prime_utr-F00000003645;Parent=Dbusckii_M00000004375
 NC_046605.1	AGAT	three_prime_UTR	6722340	6722679	.	+	.	ID=three_prime_utr-T00000003672;Parent=Dbusckii_M00000004375
-NC_046605.1	Gnomon	gene	6723389	6755587	.	-	.	ID=gene-G00000003232;Name=LOC108596865;dbxref=GeneID:108596865;gbkey=Gene;gene=LOC108596865;gene_biotype=protein_coding;gene_id=108596865;gene_name=LOC108596865;transcript_biotype=protein_coding;transcript_id=XP_017838506.1;transcript_name=XP_017838506.1
-NC_046605.1	Gnomon	mRNA	6723389	6725679	.	-	.	ID=Dbusckii_M00000004376;Parent=gene-G00000003232;Name=XM_017983021.2;dbxref=GeneID:108596865 Genbank:XM_017983021.2;gbkey=mRNA;gene=LOC108596865;gene_biotype=protein_coding;gene_id=108596865;gene_name=LOC108596865;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_017983021.2;transcript_name=XM_017983021.2
-NC_046605.1	Gnomon	exon	6723389	6723644	.	-	.	ID=exon-E00000023161;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	exon	6723701	6723901	.	-	.	ID=exon-E00000023162;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	exon	6724461	6724673	.	-	.	ID=exon-E00000023163;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	exon	6724731	6724977	.	-	.	ID=exon-E00000023164;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	exon	6725036	6725491	.	-	.	ID=exon-E00000023165;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	exon	6725545	6725679	.	-	.	ID=exon-E00000023166;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	CDS	6723483	6723644	.	-	0	ID=cds-C00000004324;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	CDS	6723701	6723901	.	-	0	ID=cds-C00000004324;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	CDS	6724461	6724673	.	-	0	ID=cds-C00000004324;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	CDS	6724731	6724977	.	-	1	ID=cds-C00000004324;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	CDS	6725036	6725491	.	-	1	ID=cds-C00000004324;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	CDS	6725545	6725627	.	-	0	ID=cds-C00000004324;Parent=Dbusckii_M00000004376
-NC_046605.1	AGAT	five_prime_UTR	6725628	6725679	.	-	.	ID=five_prime_utr-F00000003646;Parent=Dbusckii_M00000004376
-NC_046605.1	AGAT	three_prime_UTR	6723389	6723482	.	-	.	ID=three_prime_utr-T00000003673;Parent=Dbusckii_M00000004376
-NC_046605.1	Gnomon	mRNA	6723389	6730138	.	-	.	ID=Dbusckii_M00000004377;Parent=gene-G00000003232;Name=XM_017983019.2;dbxref=GeneID:108596865 Genbank:XM_017983019.2;gbkey=mRNA;gene=LOC108596865;gene_biotype=protein_coding;gene_id=108596865;gene_name=LOC108596865;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017983019.2;transcript_name=XM_017983019.2
-NC_046605.1	Gnomon	exon	6723389	6723644	.	-	.	ID=exon-E00000023167;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6723701	6723901	.	-	.	ID=exon-E00000023168;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6724461	6724673	.	-	.	ID=exon-E00000023169;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6724731	6724977	.	-	.	ID=exon-E00000023170;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6725036	6725491	.	-	.	ID=exon-E00000023171;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6725916	6727279	.	-	.	ID=exon-E00000023172;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6727338	6727723	.	-	.	ID=exon-E00000023173;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	exon	6729784	6730138	.	-	.	ID=exon-E00000023174;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6723483	6723644	.	-	0	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6723701	6723901	.	-	0	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6724461	6724673	.	-	0	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6724731	6724977	.	-	1	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6725036	6725491	.	-	1	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6725916	6727279	.	-	0	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6727338	6727723	.	-	2	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	CDS	6729784	6729898	.	-	0	ID=cds-C00000004325;Parent=Dbusckii_M00000004377
-NC_046605.1	AGAT	five_prime_UTR	6729899	6730138	.	-	.	ID=five_prime_utr-F00000003647;Parent=Dbusckii_M00000004377
-NC_046605.1	AGAT	three_prime_UTR	6723389	6723482	.	-	.	ID=three_prime_utr-T00000003674;Parent=Dbusckii_M00000004377
-NC_046605.1	Gnomon	mRNA	6723389	6730174	.	-	.	ID=Dbusckii_M00000004378;Parent=gene-G00000003232;Name=XM_017983020.2;dbxref=GeneID:108596865 Genbank:XM_017983020.2;gbkey=mRNA;gene=LOC108596865;gene_biotype=protein_coding;gene_id=108596865;gene_name=LOC108596865;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017983020.2;transcript_name=XM_017983020.2
-NC_046605.1	Gnomon	exon	6723389	6723644	.	-	.	ID=exon-E00000023175;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6723701	6723901	.	-	.	ID=exon-E00000023176;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6724461	6724673	.	-	.	ID=exon-E00000023177;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6724731	6724977	.	-	.	ID=exon-E00000023178;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6725036	6725491	.	-	.	ID=exon-E00000023179;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6725916	6727279	.	-	.	ID=exon-E00000023180;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6727338	6727723	.	-	.	ID=exon-E00000023181;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	exon	6730111	6730174	.	-	.	ID=exon-E00000023182;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6723483	6723644	.	-	0	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6723701	6723901	.	-	0	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6724461	6724673	.	-	0	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6724731	6724977	.	-	1	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6725036	6725491	.	-	1	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6725916	6727279	.	-	0	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6727338	6727723	.	-	2	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	CDS	6730111	6730159	.	-	0	ID=cds-C00000004326;Parent=Dbusckii_M00000004378
-NC_046605.1	AGAT	five_prime_UTR	6730160	6730174	.	-	.	ID=five_prime_utr-F00000003648;Parent=Dbusckii_M00000004378
-NC_046605.1	AGAT	three_prime_UTR	6723389	6723482	.	-	.	ID=three_prime_utr-T00000003675;Parent=Dbusckii_M00000004378
-NC_046605.1	Gnomon	mRNA	6723389	6755587	.	-	.	ID=Dbusckii_M00000004379;Parent=gene-G00000003232;Name=XM_017983017.2;dbxref=GeneID:108596865 Genbank:XM_017983017.2;dmel_orthologs=rna-NM_001103848.2;gbkey=mRNA;gene=LOC108596865;gene_biotype=protein_coding;gene_id=108596865;gene_name=LOC108596865;hog=N1.HOG0011065;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017983017.2;transcript_name=XM_017983017.2
-NC_046605.1	Gnomon	exon	6723389	6723644	.	-	.	ID=exon-E00000023183;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6723701	6723901	.	-	.	ID=exon-E00000023184;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6724461	6724673	.	-	.	ID=exon-E00000023185;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6724731	6724977	.	-	.	ID=exon-E00000023186;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6725036	6725491	.	-	.	ID=exon-E00000023187;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6725916	6727279	.	-	.	ID=exon-E00000023188;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6727338	6727723	.	-	.	ID=exon-E00000023189;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6733094	6733565	.	-	.	ID=exon-E00000023190;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6733622	6733896	.	-	.	ID=exon-E00000023191;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6739709	6739752	.	-	.	ID=exon-E00000023192;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6753270	6753590	.	-	.	ID=exon-E00000023193;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	exon	6755178	6755587	.	-	.	ID=exon-E00000023194;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6723483	6723644	.	-	0	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6723701	6723901	.	-	0	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6724461	6724673	.	-	0	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6724731	6724977	.	-	1	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6725036	6725491	.	-	1	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6725916	6727279	.	-	0	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6727338	6727723	.	-	2	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6733094	6733565	.	-	0	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6733622	6733896	.	-	2	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6739709	6739752	.	-	1	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	CDS	6753270	6753271	.	-	0	ID=cds-C00000004327;Parent=Dbusckii_M00000004379
-NC_046605.1	AGAT	five_prime_UTR	6753272	6753590	.	-	.	ID=five_prime_utr-F00000003649;Parent=Dbusckii_M00000004379
-NC_046605.1	AGAT	five_prime_UTR	6755178	6755587	.	-	.	ID=five_prime_utr-F00000003649;Parent=Dbusckii_M00000004379
-NC_046605.1	AGAT	three_prime_UTR	6723389	6723482	.	-	.	ID=three_prime_utr-T00000003676;Parent=Dbusckii_M00000004379
-NC_046605.1	Gnomon	gene	7732473	7740427	.	+	.	ID=gene-G00000003342;Name=LOC108596216;dbxref=GeneID:108596216;gbkey=Gene;gene=LOC108596216;gene_biotype=protein_coding;gene_id=108596216;gene_name=LOC108596216;transcript_biotype=protein_coding;transcript_id=XP_017837232.1;transcript_name=XP_017837232.1
-NC_046605.1	Gnomon	mRNA	7732473	7739078	.	+	.	ID=Dbusckii_M00000004522;Parent=gene-G00000003342;Name=XM_017981743.2;dbxref=GeneID:108596216 Genbank:XM_017981743.2;dmel_orthologs=rna-NM_136902.3;gbkey=mRNA;gene=LOC108596216;gene_biotype=protein_coding;gene_id=108596216;gene_name=LOC108596216;hog=N1.HOG0011852;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=proteasome-associated protein ECM29 homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017981743.2;transcript_name=XM_017981743.2
-NC_046605.1	Gnomon	exon	7732473	7732544	.	+	.	ID=exon-E00000023938;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7732708	7732838	.	+	.	ID=exon-E00000023939;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7732937	7733817	.	+	.	ID=exon-E00000023940;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7733879	7734364	.	+	.	ID=exon-E00000023941;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7734430	7734896	.	+	.	ID=exon-E00000023942;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7734952	7735314	.	+	.	ID=exon-E00000023943;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7735374	7736015	.	+	.	ID=exon-E00000023944;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7736075	7737324	.	+	.	ID=exon-E00000023945;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	exon	7737381	7739078	.	+	.	ID=exon-E00000023946;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7732514	7732544	.	+	0	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7732708	7732838	.	+	2	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7732937	7733817	.	+	0	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7733879	7734364	.	+	1	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7734430	7734896	.	+	1	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7734952	7735314	.	+	2	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7735374	7736015	.	+	2	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7736075	7737324	.	+	2	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	CDS	7737381	7738832	.	+	0	ID=cds-C00000004469;Parent=Dbusckii_M00000004522
-NC_046605.1	AGAT	five_prime_UTR	7732473	7732513	.	+	.	ID=five_prime_utr-F00000003775;Parent=Dbusckii_M00000004522
-NC_046605.1	AGAT	three_prime_UTR	7738833	7739078	.	+	.	ID=three_prime_utr-T00000003805;Parent=Dbusckii_M00000004522
-NC_046605.1	Gnomon	mRNA	7732473	7740427	.	+	.	ID=Dbusckii_M00000004523;Parent=gene-G00000003342;Name=XR_001915038.2;dbxref=GeneID:108596216 Genbank:XR_001915038.2;gbkey=misc_RNA;gene=LOC108596216;gene_biotype=protein_coding;gene_id=108596216;gene_name=LOC108596216;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=proteasome-associated protein ECM29 homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XR_001915038.2;transcript_name=XR_001915038.2
-NC_046605.1	Gnomon	exon	7732473	7732544	.	+	.	ID=exon-E00000023947;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7732708	7732838	.	+	.	ID=exon-E00000023948;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7732937	7733817	.	+	.	ID=exon-E00000023949;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7733879	7734364	.	+	.	ID=exon-E00000023950;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7734430	7734896	.	+	.	ID=exon-E00000023951;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7734952	7735314	.	+	.	ID=exon-E00000023952;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7735374	7736015	.	+	.	ID=exon-E00000023953;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7736075	7737324	.	+	.	ID=exon-E00000023954;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7737381	7739013	.	+	.	ID=exon-E00000023955;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7739110	7739535	.	+	.	ID=exon-E00000023956;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7739918	7739948	.	+	.	ID=exon-E00000023957;Parent=Dbusckii_M00000004523
-NC_046605.1	Gnomon	exon	7740350	7740427	.	+	.	ID=exon-E00000023958;Parent=Dbusckii_M00000004523
 NC_046605.1	BestRefSeq	gene	7740287	7741901	.	-	.	ID=gene-G00000003343;Name=LOC113002597;dbxref=GeneID:113002597;description=cytochrome P450 6t3-like;gbkey=Gene;gene=LOC113002597;gene_biotype=protein_coding;gene_id=113002597;gene_name=LOC113002597;transcript_biotype=protein_coding;transcript_id=NP_001352281.1;transcript_name=NP_001352281.1
 NC_046605.1	BestRefSeq	mRNA	7740287	7741901	.	-	.	ID=Dbusckii_M00000004524;Parent=gene-G00000003343;Name=NM_001365352.1;dbxref=GeneID:113002597 Genbank:NM_001365352.1;dmel_orthologs=rna-NM_136901.2;gbkey=mRNA;gene=LOC113002597;gene_biotype=protein_coding;gene_id=113002597;gene_name=LOC113002597;hog=N1.HOG0016885;product=cytochrome P450 6t3-like;transcript_biotype=protein_coding;transcript_id=NM_001365352.1;transcript_name=NM_001365352.1
 NC_046605.1	BestRefSeq	exon	7740287	7740612	.	-	.	ID=exon-E00000023959;Parent=Dbusckii_M00000004524
@@ -461,71 +241,6 @@ NC_046605.1	BestRefSeq	CDS	7745888	7746688	.	-	0	ID=cds-C00000004472;Parent=Dbus
 NC_046605.1	BestRefSeq	CDS	7746747	7747211	.	-	0	ID=cds-C00000004472;Parent=Dbusckii_M00000004526
 NC_046605.1	AGAT	five_prime_UTR	7747212	7747219	.	-	.	ID=five_prime_utr-F00000003777;Parent=Dbusckii_M00000004526
 NC_046605.1	AGAT	five_prime_UTR	7747384	7747521	.	-	.	ID=five_prime_utr-F00000003777;Parent=Dbusckii_M00000004526
-NC_046605.1	Gnomon	gene	7747695	7749998	.	-	.	ID=gene-G00000003346;Name=LOC108596094;dbxref=GeneID:108596094;gbkey=Gene;gene=LOC108596094;gene_biotype=protein_coding;gene_id=108596094;gene_name=LOC108596094;transcript_biotype=protein_coding;transcript_id=XP_017837003.1;transcript_name=XP_017837003.1
-NC_046605.1	Gnomon	mRNA	7747695	7749998	.	-	.	ID=Dbusckii_M00000004527;Parent=gene-G00000003346;Name=XM_017981514.2;dbxref=GeneID:108596094 Genbank:XM_017981514.2;dmel_orthologs=Dmelanogast_M00000015120;gbkey=mRNA;gene=LOC108596094;gene_biotype=protein_coding;gene_id=108596094;gene_name=LOC108596094;hog=N1.HOG0011853;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=methyltransferase-like protein 25;transcript_biotype=protein_coding;transcript_id=XM_017981514.2;transcript_name=XM_017981514.2
-NC_046605.1	Gnomon	exon	7747695	7748673	.	-	.	ID=exon-E00000023966;Parent=Dbusckii_M00000004527
-NC_046605.1	Gnomon	exon	7749274	7749474	.	-	.	ID=exon-E00000023967;Parent=Dbusckii_M00000004527
-NC_046605.1	Gnomon	exon	7749531	7749998	.	-	.	ID=exon-E00000023968;Parent=Dbusckii_M00000004527
-NC_046605.1	Gnomon	CDS	7747771	7748673	.	-	0	ID=cds-C00000004473;Parent=Dbusckii_M00000004527
-NC_046605.1	Gnomon	CDS	7749274	7749474	.	-	0	ID=cds-C00000004473;Parent=Dbusckii_M00000004527
-NC_046605.1	Gnomon	CDS	7749531	7749902	.	-	0	ID=cds-C00000004473;Parent=Dbusckii_M00000004527
-NC_046605.1	AGAT	five_prime_UTR	7749903	7749998	.	-	.	ID=five_prime_utr-F00000003778;Parent=Dbusckii_M00000004527
-NC_046605.1	AGAT	three_prime_UTR	7747695	7747770	.	-	.	ID=three_prime_utr-T00000003807;Parent=Dbusckii_M00000004527
-NC_046605.1	Gnomon	gene	7752275	7762596	.	+	.	ID=gene-G00000003350;Name=LOC108596091;dbxref=GeneID:108596091;gbkey=Gene;gene=LOC108596091;gene_biotype=protein_coding;gene_id=108596091;gene_name=LOC108596091;transcript_biotype=protein_coding;transcript_id=XP_017837000.1;transcript_name=XP_017837000.1
-NC_046605.1	Gnomon	mRNA	7752275	7762596	.	+	.	ID=Dbusckii_M00000004531;Parent=gene-G00000003350;Name=XM_017981510.2;dbxref=GeneID:108596091 Genbank:XM_017981510.2;dmel_orthologs=rna-NM_137155.5;gbkey=mRNA;gene=LOC108596091;gene_biotype=protein_coding;gene_id=108596091;gene_name=LOC108596091;hog=N1.HOG0012822;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=uncharacterized LOC108596091%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017981510.2;transcript_name=XM_017981510.2
-NC_046605.1	Gnomon	exon	7752275	7752413	.	+	.	ID=exon-E00000023972;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7753061	7753333	.	+	.	ID=exon-E00000023973;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7754403	7754528	.	+	.	ID=exon-E00000023974;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7754597	7754794	.	+	.	ID=exon-E00000023975;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7754863	7755204	.	+	.	ID=exon-E00000023976;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7755262	7755985	.	+	.	ID=exon-E00000023977;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7757799	7758036	.	+	.	ID=exon-E00000023978;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7758093	7758210	.	+	.	ID=exon-E00000023979;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7758268	7758373	.	+	.	ID=exon-E00000023980;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7758433	7760802	.	+	.	ID=exon-E00000023981;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7760856	7761320	.	+	.	ID=exon-E00000023982;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	exon	7761390	7762596	.	+	.	ID=exon-E00000023983;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7753151	7753333	.	+	0	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7754403	7754528	.	+	0	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7754597	7754794	.	+	0	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7754863	7755204	.	+	0	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7755262	7755985	.	+	0	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7757799	7758036	.	+	2	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7758093	7758210	.	+	1	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7758268	7758373	.	+	0	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7758433	7760802	.	+	2	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7760856	7761320	.	+	2	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	CDS	7761390	7762195	.	+	2	ID=cds-C00000004477;Parent=Dbusckii_M00000004531
-NC_046605.1	AGAT	five_prime_UTR	7752275	7752413	.	+	.	ID=five_prime_utr-F00000003782;Parent=Dbusckii_M00000004531
-NC_046605.1	AGAT	five_prime_UTR	7753061	7753150	.	+	.	ID=five_prime_utr-F00000003782;Parent=Dbusckii_M00000004531
-NC_046605.1	AGAT	three_prime_UTR	7762196	7762596	.	+	.	ID=three_prime_utr-T00000003811;Parent=Dbusckii_M00000004531
-NC_046605.1	Gnomon	mRNA	7752275	7762596	.	+	.	ID=Dbusckii_M00000004532;Parent=gene-G00000003350;Name=XM_017981511.2;dbxref=GeneID:108596091 Genbank:XM_017981511.2;gbkey=mRNA;gene=LOC108596091;gene_biotype=protein_coding;gene_id=108596091;gene_name=LOC108596091;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=uncharacterized LOC108596091%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017981511.2;transcript_name=XM_017981511.2
-NC_046605.1	Gnomon	exon	7752275	7752413	.	+	.	ID=exon-E00000023984;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7753061	7753333	.	+	.	ID=exon-E00000023985;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7754403	7754528	.	+	.	ID=exon-E00000023986;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7754597	7754794	.	+	.	ID=exon-E00000023987;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7754863	7755204	.	+	.	ID=exon-E00000023988;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7755262	7755985	.	+	.	ID=exon-E00000023989;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7757814	7758036	.	+	.	ID=exon-E00000023990;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7758093	7758210	.	+	.	ID=exon-E00000023991;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7758268	7758373	.	+	.	ID=exon-E00000023992;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7758433	7760802	.	+	.	ID=exon-E00000023993;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7760856	7761320	.	+	.	ID=exon-E00000023994;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	exon	7761390	7762596	.	+	.	ID=exon-E00000023995;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7753151	7753333	.	+	0	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7754403	7754528	.	+	0	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7754597	7754794	.	+	0	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7754863	7755204	.	+	0	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7755262	7755985	.	+	0	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7757814	7758036	.	+	2	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7758093	7758210	.	+	1	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7758268	7758373	.	+	0	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7758433	7760802	.	+	2	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7760856	7761320	.	+	2	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	Gnomon	CDS	7761390	7762195	.	+	2	ID=cds-C00000004478;Parent=Dbusckii_M00000004532
-NC_046605.1	AGAT	five_prime_UTR	7752275	7752413	.	+	.	ID=five_prime_utr-F00000003783;Parent=Dbusckii_M00000004532
-NC_046605.1	AGAT	five_prime_UTR	7753061	7753150	.	+	.	ID=five_prime_utr-F00000003783;Parent=Dbusckii_M00000004532
-NC_046605.1	AGAT	three_prime_UTR	7762196	7762596	.	+	.	ID=three_prime_utr-T00000003812;Parent=Dbusckii_M00000004532
 NC_046605.1	Gnomon	gene	8080519	8085230	.	+	.	ID=gene-G00000003427;Name=LOC108595142;dbxref=GeneID:108595142;gbkey=Gene;gene=LOC108595142;gene_biotype=protein_coding;gene_id=108595142;gene_name=LOC108595142;transcript_biotype=protein_coding;transcript_id=XP_033148952.1;transcript_name=XP_033148952.1
 NC_046605.1	Gnomon	mRNA	8080519	8085230	.	+	.	ID=Dbusckii_M00000004625;Parent=gene-G00000003427;Name=XM_033293060.1;dbxref=GeneID:108595142 Genbank:XM_033293060.1;dmel_orthologs=NA;gbkey=mRNA;gene=LOC108595142;gene_biotype=protein_coding;gene_id=108595142;gene_name=LOC108595142;hog=N1.HOG0002076;model_evidence=Supporting evidence includes similarity to: 14 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=cytochrome P450 CYP12A2-like%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_033293060.1;transcript_name=XM_033293060.1
 NC_046605.1	Gnomon	exon	8080519	8080692	.	+	.	ID=exon-E00000024351;Parent=Dbusckii_M00000004625
@@ -617,52 +332,6 @@ NC_046605.1	Gnomon	CDS	11799259	11800291	.	-	0	ID=cds-C00000005444;Parent=Dbusck
 NC_046605.1	AGAT	five_prime_UTR	11800292	11800508	.	-	.	ID=five_prime_utr-F00000004630;Parent=Dbusckii_M00000005507
 NC_046605.1	AGAT	five_prime_UTR	11801390	11801454	.	-	.	ID=five_prime_utr-F00000004630;Parent=Dbusckii_M00000005507
 NC_046605.1	AGAT	three_prime_UTR	11798539	11798783	.	-	.	ID=three_prime_utr-T00000004681;Parent=Dbusckii_M00000005507
-NC_046605.1	Gnomon	gene	12289590	12293420	.	+	.	ID=gene-G00000004001;Name=LOC108597388;dbxref=GeneID:108597388;gbkey=Gene;gene=LOC108597388;gene_biotype=protein_coding;gene_id=108597388;gene_name=LOC108597388;transcript_biotype=protein_coding;transcript_id=XP_017839410.1;transcript_name=XP_017839410.1
-NC_046605.1	Gnomon	mRNA	12289590	12293420	.	+	.	ID=Dbusckii_M00000005642;Parent=gene-G00000004001;Name=XM_017983923.2;dbxref=GeneID:108597388 Genbank:XM_017983923.2;gbkey=mRNA;gene=LOC108597388;gene_biotype=protein_coding;gene_id=108597388;gene_name=LOC108597388;model_evidence=Supporting evidence includes similarity to: 11 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017983923.2;transcript_name=XM_017983923.2
-NC_046605.1	Gnomon	exon	12289590	12289728	.	+	.	ID=exon-E00000031670;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	exon	12290542	12290644	.	+	.	ID=exon-E00000031671;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	exon	12290726	12291172	.	+	.	ID=exon-E00000031672;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	exon	12291232	12292821	.	+	.	ID=exon-E00000031673;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	exon	12292890	12293044	.	+	.	ID=exon-E00000031674;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	exon	12293113	12293420	.	+	.	ID=exon-E00000031675;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	CDS	12289712	12289728	.	+	0	ID=cds-C00000005576;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	CDS	12290542	12290644	.	+	1	ID=cds-C00000005576;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	CDS	12290726	12291172	.	+	0	ID=cds-C00000005576;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	CDS	12291232	12292821	.	+	0	ID=cds-C00000005576;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	CDS	12292890	12293044	.	+	0	ID=cds-C00000005576;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	CDS	12293113	12293206	.	+	1	ID=cds-C00000005576;Parent=Dbusckii_M00000005642
-NC_046605.1	AGAT	five_prime_UTR	12289590	12289711	.	+	.	ID=five_prime_utr-F00000004752;Parent=Dbusckii_M00000005642
-NC_046605.1	AGAT	three_prime_UTR	12293207	12293420	.	+	.	ID=three_prime_utr-T00000004805;Parent=Dbusckii_M00000005642
-NC_046605.1	Gnomon	mRNA	12290212	12293420	.	+	.	ID=Dbusckii_M00000005643;Parent=gene-G00000004001;Name=XM_017983922.2;dbxref=GeneID:108597388 Genbank:XM_017983922.2;gbkey=mRNA;gene=LOC108597388;gene_biotype=protein_coding;gene_id=108597388;gene_name=LOC108597388;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017983922.2;transcript_name=XM_017983922.2
-NC_046605.1	Gnomon	exon	12290212	12290463	.	+	.	ID=exon-E00000031676;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	exon	12290542	12290644	.	+	.	ID=exon-E00000031677;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	exon	12290726	12291172	.	+	.	ID=exon-E00000031678;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	exon	12291232	12292821	.	+	.	ID=exon-E00000031679;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	exon	12292893	12293044	.	+	.	ID=exon-E00000031680;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	exon	12293113	12293420	.	+	.	ID=exon-E00000031681;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	CDS	12290267	12290463	.	+	0	ID=cds-C00000005577;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	CDS	12290542	12290644	.	+	1	ID=cds-C00000005577;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	CDS	12290726	12291172	.	+	0	ID=cds-C00000005577;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	CDS	12291232	12292821	.	+	0	ID=cds-C00000005577;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	CDS	12292893	12293044	.	+	0	ID=cds-C00000005577;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	CDS	12293113	12293206	.	+	1	ID=cds-C00000005577;Parent=Dbusckii_M00000005643
-NC_046605.1	AGAT	five_prime_UTR	12290212	12290266	.	+	.	ID=five_prime_utr-F00000004753;Parent=Dbusckii_M00000005643
-NC_046605.1	AGAT	three_prime_UTR	12293207	12293420	.	+	.	ID=three_prime_utr-T00000004806;Parent=Dbusckii_M00000005643
-NC_046605.1	Gnomon	mRNA	12290214	12293420	.	+	.	ID=Dbusckii_M00000005644;Parent=gene-G00000004001;Name=XM_017983921.1;dbxref=GeneID:108597388 Genbank:XM_017983921.1;dmel_orthologs=rna-NM_001103779.2;gbkey=mRNA;gene=LOC108597388;gene_biotype=protein_coding;gene_id=108597388;gene_name=LOC108597388;hog=N1.HOG0009675;model_evidence=Supporting evidence includes similarity to: 7 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017983921.1;transcript_name=XM_017983921.1
-NC_046605.1	Gnomon	exon	12290214	12290463	.	+	.	ID=exon-E00000031682;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	exon	12290542	12290644	.	+	.	ID=exon-E00000031683;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	exon	12290726	12291172	.	+	.	ID=exon-E00000031684;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	exon	12291232	12292821	.	+	.	ID=exon-E00000031685;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	exon	12292890	12293044	.	+	.	ID=exon-E00000031686;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	exon	12293113	12293420	.	+	.	ID=exon-E00000031687;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	CDS	12290267	12290463	.	+	0	ID=cds-C00000005578;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	CDS	12290542	12290644	.	+	1	ID=cds-C00000005578;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	CDS	12290726	12291172	.	+	0	ID=cds-C00000005578;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	CDS	12291232	12292821	.	+	0	ID=cds-C00000005578;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	CDS	12292890	12293044	.	+	0	ID=cds-C00000005578;Parent=Dbusckii_M00000005644
-NC_046605.1	Gnomon	CDS	12293113	12293206	.	+	1	ID=cds-C00000005578;Parent=Dbusckii_M00000005644
-NC_046605.1	AGAT	five_prime_UTR	12290214	12290266	.	+	.	ID=five_prime_utr-F00000004754;Parent=Dbusckii_M00000005644
-NC_046605.1	AGAT	three_prime_UTR	12293207	12293420	.	+	.	ID=three_prime_utr-T00000004807;Parent=Dbusckii_M00000005644
 NC_046605.1	Gnomon	gene	13262039	13263876	.	+	.	ID=gene-G00000004117;Name=LOC108597383;dbxref=GeneID:108597383;gbkey=Gene;gene=LOC108597383;gene_biotype=protein_coding;gene_id=108597383;gene_name=LOC108597383;transcript_biotype=protein_coding;transcript_id=XP_017839405.1;transcript_name=XP_017839405.1
 NC_046605.1	Gnomon	mRNA	13262039	13263876	.	+	.	ID=Dbusckii_M00000005846;Parent=gene-G00000004117;Name=XM_017983916.1;dbxref=GeneID:108597383 Genbank:XM_017983916.1;dmel_orthologs=rna-NM_078921.4|rna-NM_078922.4;gbkey=mRNA;gene=LOC108597383;gene_biotype=protein_coding;gene_id=108597383;gene_name=LOC108597383;hog=N1.HOG0004554;model_evidence=Supporting evidence includes similarity to: 107 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=cytochrome P450 9b2;transcript_biotype=protein_coding;transcript_id=XM_017983916.1;transcript_name=XM_017983916.1
 NC_046605.1	Gnomon	exon	13262039	13262310	.	+	.	ID=exon-E00000033632;Parent=Dbusckii_M00000005846
@@ -687,18 +356,6 @@ NC_046605.1	Gnomon	CDS	15466913	15467369	.	-	2	ID=cds-C00000006085;Parent=Dbusck
 NC_046605.1	Gnomon	CDS	15467424	15467586	.	-	0	ID=cds-C00000006085;Parent=Dbusckii_M00000006160
 NC_046605.1	AGAT	five_prime_UTR	15467587	15467604	.	-	.	ID=five_prime_utr-F00000005181;Parent=Dbusckii_M00000006160
 NC_046605.1	AGAT	three_prime_UTR	15464972	15465006	.	-	.	ID=three_prime_utr-T00000005236;Parent=Dbusckii_M00000006160
-NC_046605.1	Gnomon	gene	15778824	15780656	.	-	.	ID=gene-G00000004404;Name=LOC108595685;dbxref=GeneID:108595685;gbkey=Gene;gene=LOC108595685;gene_biotype=protein_coding;gene_id=108595685;gene_name=LOC108595685;transcript_biotype=protein_coding;transcript_id=XP_017836455.1;transcript_name=XP_017836455.1
-NC_046605.1	Gnomon	mRNA	15778824	15780656	.	-	.	ID=Dbusckii_M00000006216;Parent=gene-G00000004404;Name=XM_017980966.1;dbxref=GeneID:108595685 Genbank:XM_017980966.1;dmel_orthologs=rna-NM_080264.4;gbkey=mRNA;gene=LOC108595685;gene_biotype=protein_coding;gene_id=108595685;gene_name=LOC108595685;hog=N1.HOG0012542;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=uncharacterized LOC108595685;transcript_biotype=protein_coding;transcript_id=XM_017980966.1;transcript_name=XM_017980966.1
-NC_046605.1	Gnomon	exon	15778824	15779714	.	-	.	ID=exon-E00000035309;Parent=Dbusckii_M00000006216
-NC_046605.1	Gnomon	exon	15779775	15779900	.	-	.	ID=exon-E00000035310;Parent=Dbusckii_M00000006216
-NC_046605.1	Gnomon	exon	15780144	15780509	.	-	.	ID=exon-E00000035311;Parent=Dbusckii_M00000006216
-NC_046605.1	Gnomon	exon	15780572	15780656	.	-	.	ID=exon-E00000035312;Parent=Dbusckii_M00000006216
-NC_046605.1	Gnomon	CDS	15778861	15779714	.	-	2	ID=cds-C00000006141;Parent=Dbusckii_M00000006216
-NC_046605.1	Gnomon	CDS	15779775	15779900	.	-	2	ID=cds-C00000006141;Parent=Dbusckii_M00000006216
-NC_046605.1	Gnomon	CDS	15780144	15780189	.	-	0	ID=cds-C00000006141;Parent=Dbusckii_M00000006216
-NC_046605.1	AGAT	five_prime_UTR	15780190	15780509	.	-	.	ID=five_prime_utr-F00000005227;Parent=Dbusckii_M00000006216
-NC_046605.1	AGAT	five_prime_UTR	15780572	15780656	.	-	.	ID=five_prime_utr-F00000005227;Parent=Dbusckii_M00000006216
-NC_046605.1	AGAT	three_prime_UTR	15778824	15778860	.	-	.	ID=three_prime_utr-T00000005284;Parent=Dbusckii_M00000006216
 NC_046605.1	Gnomon	gene	16111227	16112844	.	+	.	ID=gene-G00000004448;Name=LOC108594616;dbxref=GeneID:108594616;gbkey=Gene;gene=LOC108594616;gene_biotype=protein_coding;gene_id=108594616;gene_name=LOC108594616;transcript_biotype=protein_coding;transcript_id=XP_033149091.1;transcript_name=XP_033149091.1
 NC_046605.1	Gnomon	mRNA	16111227	16112844	.	+	.	ID=Dbusckii_M00000006282;Parent=gene-G00000004448;Name=XM_033293200.1;dbxref=GeneID:108594616 Genbank:XM_033293200.1;dmel_orthologs=rna-NM_078904.2;gbkey=mRNA;gene=LOC108594616;gene_biotype=protein_coding;gene_id=108594616;gene_name=LOC108594616;hog=N1.HOG0001479;model_evidence=Supporting evidence includes similarity to: 109 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=cytochrome P450 6a2;transcript_biotype=protein_coding;transcript_id=XM_033293200.1;transcript_name=XM_033293200.1
 NC_046605.1	Gnomon	exon	16111227	16112844	.	+	.	ID=exon-E00000035685;Parent=Dbusckii_M00000006282
@@ -975,42 +632,6 @@ NC_046606.1	Gnomon	CDS	8711695	8713121	.	-	2	ID=cds-C00000009335;Parent=Dbusckii
 NC_046606.1	Gnomon	CDS	8713911	8713998	.	-	0	ID=cds-C00000009335;Parent=Dbusckii_M00000009448
 NC_046606.1	AGAT	five_prime_UTR	8713999	8714018	.	-	.	ID=five_prime_utr-F00000007996;Parent=Dbusckii_M00000009448
 NC_046606.1	AGAT	three_prime_UTR	8711621	8711694	.	-	.	ID=three_prime_utr-T00000008088;Parent=Dbusckii_M00000009448
-NC_046607.1	Gnomon	gene	2713742	2738424	.	-	.	ID=gene-G00000008179;Name=LOC108603733;dbxref=GeneID:108603733;gbkey=Gene;gene=LOC108603733;gene_biotype=protein_coding;gene_id=108603733;gene_name=LOC108603733;transcript_biotype=protein_coding;transcript_id=XP_017848271.1;transcript_name=XP_017848271.1
-NC_046607.1	Gnomon	mRNA	2713742	2738424	.	-	.	ID=Dbusckii_M00000011797;Parent=gene-G00000008179;Name=XM_017992782.2;dbxref=GeneID:108603733 Genbank:XM_017992782.2;dmel_orthologs=rna-NM_142524.4;gbkey=mRNA;gene=LOC108603733;gene_biotype=protein_coding;gene_id=108603733;gene_name=LOC108603733;hog=N1.HOG0008330;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=uncharacterized LOC108603733;transcript_biotype=protein_coding;transcript_id=XM_017992782.2;transcript_name=XM_017992782.2
-NC_046607.1	Gnomon	exon	2713742	2714459	.	-	.	ID=exon-E00000066901;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2714518	2715266	.	-	.	ID=exon-E00000066902;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2715324	2715461	.	-	.	ID=exon-E00000066903;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2715521	2715666	.	-	.	ID=exon-E00000066904;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2715726	2716466	.	-	.	ID=exon-E00000066905;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2717400	2720474	.	-	.	ID=exon-E00000066906;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2727387	2727448	.	-	.	ID=exon-E00000066907;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	exon	2737504	2738424	.	-	.	ID=exon-E00000066908;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	CDS	2714039	2714459	.	-	1	ID=cds-C00000011662;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	CDS	2714518	2715266	.	-	0	ID=cds-C00000011662;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	CDS	2715324	2715461	.	-	0	ID=cds-C00000011662;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	CDS	2715521	2715666	.	-	2	ID=cds-C00000011662;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	CDS	2715726	2716466	.	-	2	ID=cds-C00000011662;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	CDS	2717400	2720424	.	-	0	ID=cds-C00000011662;Parent=Dbusckii_M00000011797
-NC_046607.1	AGAT	five_prime_UTR	2720425	2720474	.	-	.	ID=five_prime_utr-F00000009943;Parent=Dbusckii_M00000011797
-NC_046607.1	AGAT	five_prime_UTR	2727387	2727448	.	-	.	ID=five_prime_utr-F00000009943;Parent=Dbusckii_M00000011797
-NC_046607.1	AGAT	five_prime_UTR	2737504	2738424	.	-	.	ID=five_prime_utr-F00000009943;Parent=Dbusckii_M00000011797
-NC_046607.1	AGAT	three_prime_UTR	2713742	2714038	.	-	.	ID=three_prime_utr-T00000010043;Parent=Dbusckii_M00000011797
-NC_046607.1	Gnomon	gene	3340685	3344067	.	-	.	ID=gene-G00000008248;Name=LOC108604751;dbxref=GeneID:108604751;gbkey=Gene;gene=LOC108604751;gene_biotype=protein_coding;gene_id=108604751;gene_name=LOC108604751;transcript_biotype=protein_coding;transcript_id=XP_017849827.1;transcript_name=XP_017849827.1
-NC_046607.1	Gnomon	mRNA	3340685	3344067	.	-	.	ID=Dbusckii_M00000011918;Parent=gene-G00000008248;Name=XM_017994338.2;dbxref=GeneID:108604751 Genbank:XM_017994338.2;dmel_orthologs=rna-NM_141262.3;gbkey=mRNA;gene=LOC108604751;gene_biotype=protein_coding;gene_id=108604751;gene_name=LOC108604751;hog=N1.HOG0012729;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=MMS19 nucleotide excision repair protein homolog;transcript_biotype=protein_coding;transcript_id=XM_017994338.2;transcript_name=XM_017994338.2
-NC_046607.1	Gnomon	exon	3340685	3340990	.	-	.	ID=exon-E00000068139;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	exon	3341048	3341470	.	-	.	ID=exon-E00000068140;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	exon	3341530	3342984	.	-	.	ID=exon-E00000068141;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	exon	3343040	3343386	.	-	.	ID=exon-E00000068142;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	exon	3343446	3343829	.	-	.	ID=exon-E00000068143;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	exon	3343901	3344067	.	-	.	ID=exon-E00000068144;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	CDS	3340799	3340990	.	-	0	ID=cds-C00000011781;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	CDS	3341048	3341470	.	-	0	ID=cds-C00000011781;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	CDS	3341530	3342984	.	-	0	ID=cds-C00000011781;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	CDS	3343040	3343386	.	-	2	ID=cds-C00000011781;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	CDS	3343446	3343829	.	-	2	ID=cds-C00000011781;Parent=Dbusckii_M00000011918
-NC_046607.1	Gnomon	CDS	3343901	3343985	.	-	0	ID=cds-C00000011781;Parent=Dbusckii_M00000011918
-NC_046607.1	AGAT	five_prime_UTR	3343986	3344067	.	-	.	ID=five_prime_utr-F00000010052;Parent=Dbusckii_M00000011918
-NC_046607.1	AGAT	three_prime_UTR	3340685	3340798	.	-	.	ID=three_prime_utr-T00000010149;Parent=Dbusckii_M00000011918
 NC_046607.1	Gnomon	gene	8753275	8755596	.	+	.	ID=gene-G00000008919;Name=LOC108601686;dbxref=GeneID:108601686;gbkey=Gene;gene=LOC108601686;gene_biotype=protein_coding;gene_id=108601686;gene_name=LOC108601686;transcript_biotype=protein_coding;transcript_id=XP_017845085.1;transcript_name=XP_017845085.1
 NC_046607.1	Gnomon	mRNA	8753275	8755596	.	+	.	ID=Dbusckii_M00000012965;Parent=gene-G00000008919;Name=XM_017989596.1;dbxref=GeneID:108601686 Genbank:XM_017989596.1;dmel_orthologs=rna-NM_141746.4;gbkey=mRNA;gene=LOC108601686;gene_biotype=protein_coding;gene_id=108601686;gene_name=LOC108601686;hog=N1.HOG0008547;model_evidence=Supporting evidence includes similarity to: 18 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=probable cytochrome P450 12e1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017989596.1;transcript_name=XM_017989596.1
 NC_046607.1	Gnomon	exon	8753275	8753334	.	+	.	ID=exon-E00000074366;Parent=Dbusckii_M00000012965
@@ -1050,34 +671,6 @@ NC_046607.1	Gnomon	CDS	9039599	9040086	.	-	0	ID=cds-C00000012825;Parent=Dbusckii
 NC_046607.1	Gnomon	CDS	9040148	9040177	.	-	0	ID=cds-C00000012825;Parent=Dbusckii_M00000012982
 NC_046607.1	AGAT	five_prime_UTR	9040178	9040238	.	-	.	ID=five_prime_utr-F00000010950;Parent=Dbusckii_M00000012982
 NC_046607.1	AGAT	three_prime_UTR	9038175	9038475	.	-	.	ID=three_prime_utr-T00000011062;Parent=Dbusckii_M00000012982
-NC_046607.1	Gnomon	gene	9044068	9048183	.	-	.	ID=gene-G00000008935;Name=LOC108604485;dbxref=GeneID:108604485;gbkey=Gene;gene=LOC108604485;gene_biotype=protein_coding;gene_id=108604485;gene_name=LOC108604485;transcript_biotype=protein_coding;transcript_id=XP_017849463.1;transcript_name=XP_017849463.1
-NC_046607.1	Gnomon	mRNA	9044068	9048183	.	-	.	ID=Dbusckii_M00000012986;Parent=gene-G00000008935;Name=XM_017993974.1;dbxref=GeneID:108604485 Genbank:XM_017993974.1;dmel_orthologs=rna-NM_001104285.2;gbkey=mRNA;gene=LOC108604485;gene_biotype=protein_coding;gene_id=108604485;gene_name=LOC108604485;hog=N1.HOG0009596;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=GRIP and coiled-coil domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_017993974.1;transcript_name=XM_017993974.1
-NC_046607.1	Gnomon	exon	9044068	9044400	.	-	.	ID=exon-E00000074479;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	exon	9044468	9044585	.	-	.	ID=exon-E00000074480;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	exon	9044646	9047824	.	-	.	ID=exon-E00000074481;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	exon	9047877	9047976	.	-	.	ID=exon-E00000074482;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	exon	9048067	9048183	.	-	.	ID=exon-E00000074483;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	CDS	9044303	9044400	.	-	2	ID=cds-C00000012829;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	CDS	9044468	9044585	.	-	0	ID=cds-C00000012829;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	CDS	9044646	9047824	.	-	2	ID=cds-C00000012829;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	CDS	9047877	9047976	.	-	0	ID=cds-C00000012829;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	CDS	9048067	9048093	.	-	0	ID=cds-C00000012829;Parent=Dbusckii_M00000012986
-NC_046607.1	AGAT	five_prime_UTR	9048094	9048183	.	-	.	ID=five_prime_utr-F00000010954;Parent=Dbusckii_M00000012986
-NC_046607.1	AGAT	three_prime_UTR	9044068	9044302	.	-	.	ID=three_prime_utr-T00000011066;Parent=Dbusckii_M00000012986
-NC_046607.1	Gnomon	gene	10711706	10713893	.	-	.	ID=gene-G00000009181;Name=LOC108602632;dbxref=GeneID:108602632;gbkey=Gene;gene=LOC108602632;gene_biotype=protein_coding;gene_id=108602632;gene_name=LOC108602632;transcript_biotype=protein_coding;transcript_id=XP_017846265.1;transcript_name=XP_017846265.1
-NC_046607.1	Gnomon	mRNA	10711706	10713893	.	-	.	ID=Dbusckii_M00000013338;Parent=gene-G00000009181;Name=XM_017990776.1;dbxref=GeneID:108602632 Genbank:XM_017990776.1;dmel_orthologs=rna-NM_142939.2;gbkey=mRNA;gene=LOC108602632;gene_biotype=protein_coding;gene_id=108602632;gene_name=LOC108602632;hog=N1.HOG0013320;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=uncharacterized LOC108602632;transcript_biotype=protein_coding;transcript_id=XM_017990776.1;transcript_name=XM_017990776.1
-NC_046607.1	Gnomon	exon	10711706	10712673	.	-	.	ID=exon-E00000076317;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	exon	10712742	10713010	.	-	.	ID=exon-E00000076318;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	exon	10713079	10713447	.	-	.	ID=exon-E00000076319;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	exon	10713524	10713697	.	-	.	ID=exon-E00000076320;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	exon	10713773	10713893	.	-	.	ID=exon-E00000076321;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	CDS	10712404	10712673	.	-	0	ID=cds-C00000013179;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	CDS	10712742	10713010	.	-	2	ID=cds-C00000013179;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	CDS	10713079	10713447	.	-	2	ID=cds-C00000013179;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	CDS	10713524	10713697	.	-	2	ID=cds-C00000013179;Parent=Dbusckii_M00000013338
-NC_046607.1	Gnomon	CDS	10713773	10713806	.	-	0	ID=cds-C00000013179;Parent=Dbusckii_M00000013338
-NC_046607.1	AGAT	five_prime_UTR	10713807	10713893	.	-	.	ID=five_prime_utr-F00000011271;Parent=Dbusckii_M00000013338
-NC_046607.1	AGAT	three_prime_UTR	10711706	10712403	.	-	.	ID=three_prime_utr-T00000011388;Parent=Dbusckii_M00000013338
 NC_046607.1	Gnomon	gene	11122738	11125055	.	+	.	ID=gene-G00000009228;Name=LOC108602122;dbxref=GeneID:108602122;gbkey=Gene;gene=LOC108602122;gene_biotype=protein_coding;gene_id=108602122;gene_name=LOC108602122;transcript_biotype=protein_coding;transcript_id=XP_017845638.1;transcript_name=XP_017845638.1
 NC_046607.1	Gnomon	mRNA	11122738	11125055	.	+	.	ID=Dbusckii_M00000013437;Parent=gene-G00000009228;Name=XM_017990149.1;dbxref=GeneID:108602122 Genbank:XM_017990149.1;dmel_orthologs=rna-NM_141550.3;gbkey=mRNA;gene=LOC108602122;gene_biotype=protein_coding;gene_id=108602122;gene_name=LOC108602122;hog=N1.HOG0011779;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=probable cytochrome P450 313b1;transcript_biotype=protein_coding;transcript_id=XM_017990149.1;transcript_name=XM_017990149.1
 NC_046607.1	Gnomon	exon	11122738	11122931	.	+	.	ID=exon-E00000076987;Parent=Dbusckii_M00000013437
@@ -1096,21 +689,6 @@ NC_046607.1	Gnomon	CDS	11124132	11124329	.	+	0	ID=cds-C00000013277;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	11124402	11124992	.	+	0	ID=cds-C00000013277;Parent=Dbusckii_M00000013437
 NC_046607.1	AGAT	five_prime_UTR	11122738	11122777	.	+	.	ID=five_prime_utr-F00000011361;Parent=Dbusckii_M00000013437
 NC_046607.1	AGAT	three_prime_UTR	11124993	11125055	.	+	.	ID=three_prime_utr-T00000011483;Parent=Dbusckii_M00000013437
-NC_046607.1	gmst	gene	11586907	11591202	.	+	.	ID=gene-G00000009268
-NC_046607.1	gmst	mRNA	11586907	11591202	.	+	.	ID=Dbusckii_M00000013498;Parent=gene-G00000009268;dmel_orthologs=NA;hog=N1.HOG0013290
-NC_046607.1	gmst	exon	11586907	11587667	738.102482	+	0	ID=exon-E00000077328;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	exon	11587729	11587971	738.102482	+	1	ID=exon-E00000077329;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	exon	11588028	11588478	738.102482	+	1	ID=exon-E00000077330;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	exon	11588536	11591202	738.102482	+	0	ID=exon-E00000077331;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	CDS	11586907	11587667	738.102482	+	0	ID=cds-C00000013338;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	CDS	11587729	11587971	738.102482	+	1	ID=cds-C00000013338;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	CDS	11588028	11588478	738.102482	+	1	ID=cds-C00000013338;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	CDS	11588536	11591202	738.102482	+	0	ID=cds-C00000013338;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	intron	11587668	11587728	738.102482	+	0	ID=intron-I00000000945;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	intron	11587972	11588027	738.102482	+	0	ID=intron-I00000000946;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	intron	11588479	11588535	738.102482	+	0	ID=intron-I00000000947;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	start_codon	11586907	11586909	738.102482	+	0	ID=start_codon-S00000000848;Parent=Dbusckii_M00000013498
-NC_046607.1	gmst	stop_codon	11591200	11591202	738.102482	+	0	ID=stop_codon-ST00000000850;Parent=Dbusckii_M00000013498
 NC_046607.1	Gnomon	gene	11951331	11953167	.	-	.	ID=gene-G00000009343;Name=LOC108601705;dbxref=GeneID:108601705;gbkey=Gene;gene=LOC108601705;gene_biotype=protein_coding;gene_id=108601705;gene_name=LOC108601705;transcript_biotype=protein_coding;transcript_id=XP_017845108.1;transcript_name=XP_017845108.1
 NC_046607.1	Gnomon	mRNA	11951331	11953167	.	-	.	ID=Dbusckii_M00000013590;Parent=gene-G00000009343;Name=XM_017989619.1;dbxref=GeneID:108601705 Genbank:XM_017989619.1;dmel_orthologs=rna-NM_135850.3;gbkey=mRNA;gene=LOC108601705;gene_biotype=protein_coding;gene_id=108601705;gene_name=LOC108601705;hog=N1.HOG0003650;model_evidence=Supporting evidence includes similarity to: 57 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=probable cytochrome P450 28a5;transcript_biotype=protein_coding;transcript_id=XM_017989619.1;transcript_name=XM_017989619.1
 NC_046607.1	Gnomon	exon	11951331	11951518	.	-	.	ID=exon-E00000077798;Parent=Dbusckii_M00000013590
@@ -1127,12 +705,6 @@ NC_046607.1	Gnomon	CDS	11952660	11952906	.	-	1	ID=cds-C00000013430;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	11952971	11953158	.	-	0	ID=cds-C00000013430;Parent=Dbusckii_M00000013590
 NC_046607.1	AGAT	five_prime_UTR	11953159	11953167	.	-	.	ID=five_prime_utr-F00000011495;Parent=Dbusckii_M00000013590
 NC_046607.1	AGAT	three_prime_UTR	11951331	11951348	.	-	.	ID=three_prime_utr-T00000011612;Parent=Dbusckii_M00000013590
-NC_046607.1	Gnomon	gene	14728008	14729100	.	-	.	ID=gene-G00000009722;Name=LOC108602022;dbxref=GeneID:108602022;gbkey=Gene;gene=LOC108602022;gene_biotype=protein_coding;gene_id=108602022;gene_name=LOC108602022;transcript_biotype=protein_coding;transcript_id=XP_017845514.1;transcript_name=XP_017845514.1
-NC_046607.1	Gnomon	mRNA	14728008	14729100	.	-	.	ID=Dbusckii_M00000014085;Parent=gene-G00000009722;Name=XM_017990025.1;dbxref=GeneID:108602022 Genbank:XM_017990025.1;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;gbkey=mRNA;gene=LOC108602022;gene_biotype=protein_coding;gene_id=108602022;gene_name=LOC108602022;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 40 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_017990025.1;transcript_name=XM_017990025.1
-NC_046607.1	Gnomon	exon	14728008	14729100	.	-	.	ID=exon-E00000080110;Parent=Dbusckii_M00000014085
-NC_046607.1	Gnomon	CDS	14728133	14729023	.	-	0	ID=cds-C00000013917;Parent=Dbusckii_M00000014085
-NC_046607.1	AGAT	five_prime_UTR	14729024	14729100	.	-	.	ID=five_prime_utr-F00000011916;Parent=Dbusckii_M00000014085
-NC_046607.1	AGAT	three_prime_UTR	14728008	14728132	.	-	.	ID=three_prime_utr-T00000012035;Parent=Dbusckii_M00000014085
 NC_046607.1	Gnomon	gene	14764844	14766009	.	+	.	ID=gene-G00000009725;Name=LOC108601326;dbxref=GeneID:108601326;gbkey=Gene;gene=LOC108601326;gene_biotype=protein_coding;gene_id=108601326;gene_name=LOC108601326;transcript_biotype=protein_coding;transcript_id=XP_017844713.1;transcript_name=XP_017844713.1
 NC_046607.1	Gnomon	mRNA	14764844	14766009	.	+	.	ID=Dbusckii_M00000014088;Parent=gene-G00000009725;Name=XM_017989224.1;dbxref=GeneID:108601326 Genbank:XM_017989224.1;dmel_orthologs=rna-NM_141913.3|rna-NM_141912.3|rna-NM_142111.2|rna-NM_141911.3;gbkey=mRNA;gene=LOC108601326;gene_biotype=protein_coding;gene_id=108601326;gene_name=LOC108601326;hog=N1.HOG0002059;model_evidence=Supporting evidence includes similarity to: 18 Proteins;product=probable cytochrome P450 313a4;transcript_biotype=protein_coding;transcript_id=XM_017989224.1;transcript_name=XM_017989224.1
 NC_046607.1	Gnomon	exon	14764844	14764853	.	+	.	ID=exon-E00000080113;Parent=Dbusckii_M00000014088
@@ -1145,16 +717,6 @@ NC_046607.1	Gnomon	CDS	14764910	14764982	.	+	2	ID=cds-C00000013920;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	14765034	14765160	.	+	1	ID=cds-C00000013920;Parent=Dbusckii_M00000014088
 NC_046607.1	Gnomon	CDS	14765215	14765785	.	+	0	ID=cds-C00000013920;Parent=Dbusckii_M00000014088
 NC_046607.1	Gnomon	CDS	14765849	14766009	.	+	2	ID=cds-C00000013920;Parent=Dbusckii_M00000014088
-NC_046607.1	Gnomon	gene	14831141	14833095	.	-	.	ID=gene-G00000009732;Name=LOC108604355;dbxref=GeneID:108604355;gbkey=Gene;gene=LOC108604355;gene_biotype=protein_coding;gene_id=108604355;gene_name=LOC108604355;transcript_biotype=protein_coding;transcript_id=XP_017849279.1;transcript_name=XP_017849279.1
-NC_046607.1	Gnomon	mRNA	14831141	14833095	.	-	.	ID=Dbusckii_M00000014095;Parent=gene-G00000009732;Name=XM_017993790.1;dbxref=GeneID:108604355 Genbank:XM_017993790.1;dmel_orthologs=rna-NM_001260119.2;gbkey=mRNA;gene=LOC108604355;gene_biotype=protein_coding;gene_id=108604355;gene_name=LOC108604355;hog=N1.HOG0009819;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=exonuclease 3'-5' domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_017993790.1;transcript_name=XM_017993790.1
-NC_046607.1	Gnomon	exon	14831141	14831586	.	-	.	ID=exon-E00000080131;Parent=Dbusckii_M00000014095
-NC_046607.1	Gnomon	exon	14831645	14832778	.	-	.	ID=exon-E00000080132;Parent=Dbusckii_M00000014095
-NC_046607.1	Gnomon	exon	14832830	14833095	.	-	.	ID=exon-E00000080133;Parent=Dbusckii_M00000014095
-NC_046607.1	Gnomon	CDS	14831163	14831586	.	-	1	ID=cds-C00000013927;Parent=Dbusckii_M00000014095
-NC_046607.1	Gnomon	CDS	14831645	14832778	.	-	1	ID=cds-C00000013927;Parent=Dbusckii_M00000014095
-NC_046607.1	Gnomon	CDS	14832830	14833041	.	-	0	ID=cds-C00000013927;Parent=Dbusckii_M00000014095
-NC_046607.1	AGAT	five_prime_UTR	14833042	14833095	.	-	.	ID=five_prime_utr-F00000011921;Parent=Dbusckii_M00000014095
-NC_046607.1	AGAT	three_prime_UTR	14831141	14831162	.	-	.	ID=three_prime_utr-T00000012040;Parent=Dbusckii_M00000014095
 NC_046607.1	Gnomon	gene	15317015	15318732	.	+	.	ID=gene-G00000009794;Name=LOC108601674;dbxref=GeneID:108601674;gbkey=Gene;gene=LOC108601674;gene_biotype=protein_coding;gene_id=108601674;gene_name=LOC108601674;transcript_biotype=protein_coding;transcript_id=XP_017845069.1;transcript_name=XP_017845069.1
 NC_046607.1	Gnomon	mRNA	15317015	15318732	.	+	.	ID=Dbusckii_M00000014181;Parent=gene-G00000009794;Name=XM_017989579.1;dbxref=GeneID:108601674 Genbank:XM_017989579.1;dmel_orthologs=rna-NM_169484.2;gbkey=mRNA;gene=LOC108601674;gene_biotype=protein_coding;gene_id=108601674;gene_name=LOC108601674;hog=N1.HOG0005967;model_evidence=Supporting evidence includes similarity to: 42 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=probable cytochrome P450 304a1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017989579.1;transcript_name=XM_017989579.1
 NC_046607.1	Gnomon	exon	15317015	15317380	.	+	.	ID=exon-E00000080556;Parent=Dbusckii_M00000014181
@@ -1174,43 +736,6 @@ NC_046607.1	Gnomon	CDS	15317454	15318338	.	+	0	ID=cds-C00000014014;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	15318394	15318726	.	+	0	ID=cds-C00000014014;Parent=Dbusckii_M00000014182
 NC_046607.1	AGAT	five_prime_UTR	15317233	15317323	.	+	.	ID=five_prime_utr-F00000011999;Parent=Dbusckii_M00000014182
 NC_046607.1	AGAT	three_prime_UTR	15318727	15318732	.	+	.	ID=three_prime_utr-T00000012121;Parent=Dbusckii_M00000014182
-NC_046607.1	Gnomon	gene	15338753	15342356	.	+	.	ID=gene-G00000009801;Name=LOC108604758;dbxref=GeneID:108604758;gbkey=Gene;gene=LOC108604758;gene_biotype=protein_coding;gene_id=108604758;gene_name=LOC108604758;transcript_biotype=protein_coding;transcript_id=XP_017849837.1;transcript_name=XP_017849837.1
-NC_046607.1	Gnomon	mRNA	15338753	15342356	.	+	.	ID=Dbusckii_M00000014189;Parent=gene-G00000009801;Name=XM_017994347.1;dbxref=GeneID:108604758 Genbank:XM_017994347.1;dmel_orthologs=NA;gbkey=mRNA;gene=LOC108604758;gene_biotype=protein_coding;gene_id=108604758;gene_name=LOC108604758;hog=N1.HOG0007314;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=protein UBASH3A homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017994347.1;transcript_name=XM_017994347.1
-NC_046607.1	Gnomon	exon	15338753	15338957	.	+	.	ID=exon-E00000080591;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15339146	15339386	.	+	.	ID=exon-E00000080592;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15339451	15339646	.	+	.	ID=exon-E00000080593;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15339852	15339953	.	+	.	ID=exon-E00000080594;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15340183	15340352	.	+	.	ID=exon-E00000080595;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15340421	15340748	.	+	.	ID=exon-E00000080596;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15340810	15341682	.	+	.	ID=exon-E00000080597;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	exon	15341748	15342356	.	+	.	ID=exon-E00000080598;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15338845	15338957	.	+	0	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15339146	15339386	.	+	1	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15339451	15339646	.	+	0	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15339852	15339953	.	+	2	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15340183	15340352	.	+	2	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15340421	15340748	.	+	0	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15340810	15341682	.	+	2	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	CDS	15341748	15341986	.	+	2	ID=cds-C00000014021;Parent=Dbusckii_M00000014189
-NC_046607.1	AGAT	five_prime_UTR	15338753	15338844	.	+	.	ID=five_prime_utr-F00000012004;Parent=Dbusckii_M00000014189
-NC_046607.1	AGAT	three_prime_UTR	15341987	15342356	.	+	.	ID=three_prime_utr-T00000012126;Parent=Dbusckii_M00000014189
-NC_046607.1	Gnomon	mRNA	15338753	15342356	.	+	.	ID=Dbusckii_M00000014190;Parent=gene-G00000009801;Name=XM_017994348.1;dbxref=GeneID:108604758 Genbank:XM_017994348.1;gbkey=mRNA;gene=LOC108604758;gene_biotype=protein_coding;gene_id=108604758;gene_name=LOC108604758;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=protein UBASH3A homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017994348.1;transcript_name=XM_017994348.1
-NC_046607.1	Gnomon	exon	15338753	15338957	.	+	.	ID=exon-E00000080599;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	exon	15339146	15339386	.	+	.	ID=exon-E00000080600;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	exon	15339451	15339646	.	+	.	ID=exon-E00000080601;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	exon	15340183	15340352	.	+	.	ID=exon-E00000080602;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	exon	15340421	15340748	.	+	.	ID=exon-E00000080603;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	exon	15340810	15341682	.	+	.	ID=exon-E00000080604;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	exon	15341748	15342356	.	+	.	ID=exon-E00000080605;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15338845	15338957	.	+	0	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15339146	15339386	.	+	1	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15339451	15339646	.	+	0	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15340183	15340352	.	+	2	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15340421	15340748	.	+	0	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15340810	15341682	.	+	2	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	Gnomon	CDS	15341748	15341986	.	+	2	ID=cds-C00000014022;Parent=Dbusckii_M00000014190
-NC_046607.1	AGAT	five_prime_UTR	15338753	15338844	.	+	.	ID=five_prime_utr-F00000012005;Parent=Dbusckii_M00000014190
-NC_046607.1	AGAT	three_prime_UTR	15341987	15342356	.	+	.	ID=three_prime_utr-T00000012127;Parent=Dbusckii_M00000014190
 NC_046607.1	Gnomon	gene	15755441	15757228	.	-	.	ID=gene-G00000009880;Name=LOC108601638;dbxref=GeneID:108601638;gbkey=Gene;gene=LOC108601638;gene_biotype=protein_coding;gene_id=108601638;gene_name=LOC108601638;transcript_biotype=protein_coding;transcript_id=XP_017845027.1;transcript_name=XP_017845027.1
 NC_046607.1	Gnomon	mRNA	15755441	15757228	.	-	.	ID=Dbusckii_M00000014305;Parent=gene-G00000009880;Name=XM_017989538.1;dbxref=GeneID:108601638 Genbank:XM_017989538.1;dmel_orthologs=rna-NM_142825.4;gbkey=mRNA;gene=LOC108601638;gene_biotype=protein_coding;gene_id=108601638;gene_name=LOC108601638;hog=N1.HOG0002015;model_evidence=Supporting evidence includes similarity to: 33 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=probable cytochrome P450 6d4;transcript_biotype=protein_coding;transcript_id=XM_017989538.1;transcript_name=XM_017989538.1
 NC_046607.1	Gnomon	exon	15755441	15756227	.	-	.	ID=exon-E00000081231;Parent=Dbusckii_M00000014305
@@ -1220,36 +745,6 @@ NC_046607.1	Gnomon	CDS	15755578	15756227	.	-	2	ID=cds-C00000014137;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	15756279	15756481	.	-	1	ID=cds-C00000014137;Parent=Dbusckii_M00000014305
 NC_046607.1	Gnomon	CDS	15756540	15757228	.	-	0	ID=cds-C00000014137;Parent=Dbusckii_M00000014305
 NC_046607.1	AGAT	three_prime_UTR	15755441	15755577	.	-	.	ID=three_prime_utr-T00000012235;Parent=Dbusckii_M00000014305
-NC_046607.1	Gnomon	gene	15757559	15764835	.	-	.	ID=gene-G00000009881;Name=LOC108601646;dbxref=GeneID:108601646;gbkey=Gene;gene=LOC108601646;gene_biotype=protein_coding;gene_id=108601646;gene_name=LOC108601646;transcript_biotype=protein_coding;transcript_id=XP_017845034.1;transcript_name=XP_017845034.1
-NC_046607.1	Gnomon	mRNA	15757559	15764835	.	-	.	ID=Dbusckii_M00000014306;Parent=gene-G00000009881;Name=XM_017989545.1;dbxref=GeneID:108601646 Genbank:XM_017989545.1;dmel_orthologs=rna-NM_142215.3;gbkey=mRNA;gene=LOC108601646;gene_biotype=protein_coding;gene_id=108601646;gene_name=LOC108601646;hog=N1.HOG0010604;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments;product=activating signal cointegrator 1 complex subunit 3;transcript_biotype=protein_coding;transcript_id=XM_017989545.1;transcript_name=XM_017989545.1
-NC_046607.1	Gnomon	exon	15757559	15758372	.	-	.	ID=exon-E00000081234;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	exon	15758429	15761317	.	-	.	ID=exon-E00000081235;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	exon	15761371	15761779	.	-	.	ID=exon-E00000081236;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	exon	15761836	15762811	.	-	.	ID=exon-E00000081237;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	exon	15762862	15764546	.	-	.	ID=exon-E00000081238;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	exon	15764631	15764835	.	-	.	ID=exon-E00000081239;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	CDS	15757914	15758372	.	-	0	ID=cds-C00000014138;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	CDS	15758429	15761317	.	-	0	ID=cds-C00000014138;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	CDS	15761371	15761779	.	-	1	ID=cds-C00000014138;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	CDS	15761836	15762811	.	-	2	ID=cds-C00000014138;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	CDS	15762862	15764546	.	-	1	ID=cds-C00000014138;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	CDS	15764631	15764788	.	-	0	ID=cds-C00000014138;Parent=Dbusckii_M00000014306
-NC_046607.1	AGAT	five_prime_UTR	15764789	15764835	.	-	.	ID=five_prime_utr-F00000012115;Parent=Dbusckii_M00000014306
-NC_046607.1	AGAT	three_prime_UTR	15757559	15757913	.	-	.	ID=three_prime_utr-T00000012236;Parent=Dbusckii_M00000014306
-NC_046607.1	Gnomon	gene	16136151	16139407	.	+	.	ID=gene-G00000009921;Name=LOC108602944;dbxref=GeneID:108602944;gbkey=Gene;gene=LOC108602944;gene_biotype=protein_coding;gene_id=108602944;gene_name=LOC108602944;transcript_biotype=protein_coding;transcript_id=XP_017846781.1;transcript_name=XP_017846781.1
-NC_046607.1	Gnomon	mRNA	16136151	16139407	.	+	.	ID=Dbusckii_M00000014370;Parent=gene-G00000009921;Name=XM_017991292.1;dbxref=GeneID:108602944 Genbank:XM_017991292.1;dmel_orthologs=rna-NM_141930.3;gbkey=mRNA;gene=LOC108602944;gene_biotype=protein_coding;gene_id=108602944;gene_name=LOC108602944;hog=N1.HOG0007917;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=DNA ligase 3;transcript_biotype=protein_coding;transcript_id=XM_017991292.1;transcript_name=XM_017991292.1
-NC_046607.1	Gnomon	exon	16136151	16136235	.	+	.	ID=exon-E00000081721;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	exon	16136465	16136794	.	+	.	ID=exon-E00000081722;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	exon	16136850	16137642	.	+	.	ID=exon-E00000081723;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	exon	16137697	16138902	.	+	.	ID=exon-E00000081724;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	exon	16138963	16139407	.	+	.	ID=exon-E00000081725;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	CDS	16136503	16136794	.	+	0	ID=cds-C00000014202;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	CDS	16136850	16137642	.	+	2	ID=cds-C00000014202;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	CDS	16137697	16138902	.	+	1	ID=cds-C00000014202;Parent=Dbusckii_M00000014370
-NC_046607.1	Gnomon	CDS	16138963	16139074	.	+	1	ID=cds-C00000014202;Parent=Dbusckii_M00000014370
-NC_046607.1	AGAT	five_prime_UTR	16136151	16136235	.	+	.	ID=five_prime_utr-F00000012172;Parent=Dbusckii_M00000014370
-NC_046607.1	AGAT	five_prime_UTR	16136465	16136502	.	+	.	ID=five_prime_utr-F00000012172;Parent=Dbusckii_M00000014370
-NC_046607.1	AGAT	three_prime_UTR	16139075	16139407	.	+	.	ID=three_prime_utr-T00000012293;Parent=Dbusckii_M00000014370
 NC_046607.1	Gnomon	gene	16139428	16141671	.	+	.	ID=gene-G00000009922;Name=LOC108602947;dbxref=GeneID:108602947;gbkey=Gene;gene=LOC108602947;gene_biotype=protein_coding;gene_id=108602947;gene_name=LOC108602947;transcript_biotype=protein_coding;transcript_id=XP_017846786.1;transcript_name=XP_017846786.1
 NC_046607.1	Gnomon	mRNA	16139428	16141671	.	+	.	ID=Dbusckii_M00000014371;Parent=gene-G00000009922;Name=XM_017991297.1;dbxref=GeneID:108602947 Genbank:XM_017991297.1;dmel_orthologs=rna-NM_001363930.1|rna-NM_141932.3;gbkey=mRNA;gene=LOC108602947;gene_biotype=protein_coding;gene_id=108602947;gene_name=LOC108602947;hog=N1.HOG0005278;model_evidence=Supporting evidence includes similarity to: 91 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=probable cytochrome P450 9f2;transcript_biotype=protein_coding;transcript_id=XM_017991297.1;transcript_name=XM_017991297.1
 NC_046607.1	Gnomon	exon	16139428	16139630	.	+	.	ID=exon-E00000081726;Parent=Dbusckii_M00000014371
@@ -1279,41 +774,6 @@ NC_046607.1	Gnomon	CDS	19044391	19044670	.	+	0	ID=cds-C00000014796;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	19044736	19045076	.	+	2	ID=cds-C00000014796;Parent=Dbusckii_M00000014970
 NC_046607.1	AGAT	five_prime_UTR	19040153	19040256	.	+	.	ID=five_prime_utr-F00000012670;Parent=Dbusckii_M00000014970
 NC_046607.1	AGAT	three_prime_UTR	19045077	19045172	.	+	.	ID=three_prime_utr-T00000012804;Parent=Dbusckii_M00000014970
-NC_046607.1	Gnomon	gene	19356982	19364623	.	+	.	ID=gene-G00000010347;Name=LOC108603518;dbxref=GeneID:108603518;gbkey=Gene;gene=LOC108603518;gene_biotype=protein_coding;gene_id=108603518;gene_name=LOC108603518;transcript_biotype=protein_coding;transcript_id=XP_017847898.1;transcript_name=XP_017847898.1
-NC_046607.1	Gnomon	mRNA	19356982	19364164	.	+	.	ID=Dbusckii_M00000015023;Parent=gene-G00000010347;Name=XM_017992410.1;dbxref=GeneID:108603518 Genbank:XM_017992410.1;gbkey=mRNA;gene=LOC108603518;gene_biotype=protein_coding;gene_id=108603518;gene_name=LOC108603518;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=monocarboxylate transporter 10%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017992410.1;transcript_name=XM_017992410.1
-NC_046607.1	Gnomon	exon	19356982	19357185	.	+	.	ID=exon-E00000085825;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	exon	19358348	19358744	.	+	.	ID=exon-E00000085826;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	exon	19362095	19362459	.	+	.	ID=exon-E00000085827;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	exon	19362696	19363470	.	+	.	ID=exon-E00000085828;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	exon	19363526	19363585	.	+	.	ID=exon-E00000085829;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	exon	19363643	19363744	.	+	.	ID=exon-E00000085830;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	exon	19364004	19364164	.	+	.	ID=exon-E00000085831;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	CDS	19358369	19358744	.	+	0	ID=cds-C00000014847;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	CDS	19362095	19362459	.	+	2	ID=cds-C00000014847;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	CDS	19362696	19363470	.	+	0	ID=cds-C00000014847;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	CDS	19363526	19363585	.	+	2	ID=cds-C00000014847;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	CDS	19363643	19363744	.	+	2	ID=cds-C00000014847;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	CDS	19364004	19364026	.	+	2	ID=cds-C00000014847;Parent=Dbusckii_M00000015023
-NC_046607.1	AGAT	five_prime_UTR	19356982	19357185	.	+	.	ID=five_prime_utr-F00000012716;Parent=Dbusckii_M00000015023
-NC_046607.1	AGAT	five_prime_UTR	19358348	19358368	.	+	.	ID=five_prime_utr-F00000012716;Parent=Dbusckii_M00000015023
-NC_046607.1	AGAT	three_prime_UTR	19364027	19364164	.	+	.	ID=three_prime_utr-T00000012849;Parent=Dbusckii_M00000015023
-NC_046607.1	Gnomon	mRNA	19356982	19364623	.	+	.	ID=Dbusckii_M00000015024;Parent=gene-G00000010347;Name=XM_017992409.1;dbxref=GeneID:108603518 Genbank:XM_017992409.1;dmel_orthologs=rna-NM_001202284.1;gbkey=mRNA;gene=LOC108603518;gene_biotype=protein_coding;gene_id=108603518;gene_name=LOC108603518;hog=N1.HOG0008774;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=monocarboxylate transporter 10%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017992409.1;transcript_name=XM_017992409.1
-NC_046607.1	Gnomon	exon	19356982	19357185	.	+	.	ID=exon-E00000085832;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	exon	19358348	19358744	.	+	.	ID=exon-E00000085833;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	exon	19362095	19362459	.	+	.	ID=exon-E00000085834;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	exon	19362696	19363470	.	+	.	ID=exon-E00000085835;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	exon	19363526	19363585	.	+	.	ID=exon-E00000085836;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	exon	19363643	19363744	.	+	.	ID=exon-E00000085837;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	exon	19364331	19364623	.	+	.	ID=exon-E00000085838;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	CDS	19358369	19358744	.	+	0	ID=cds-C00000014848;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	CDS	19362095	19362459	.	+	2	ID=cds-C00000014848;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	CDS	19362696	19363470	.	+	0	ID=cds-C00000014848;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	CDS	19363526	19363585	.	+	2	ID=cds-C00000014848;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	CDS	19363643	19363744	.	+	2	ID=cds-C00000014848;Parent=Dbusckii_M00000015024
-NC_046607.1	Gnomon	CDS	19364331	19364362	.	+	2	ID=cds-C00000014848;Parent=Dbusckii_M00000015024
-NC_046607.1	AGAT	five_prime_UTR	19356982	19357185	.	+	.	ID=five_prime_utr-F00000012717;Parent=Dbusckii_M00000015024
-NC_046607.1	AGAT	five_prime_UTR	19358348	19358368	.	+	.	ID=five_prime_utr-F00000012717;Parent=Dbusckii_M00000015024
-NC_046607.1	AGAT	three_prime_UTR	19364363	19364623	.	+	.	ID=three_prime_utr-T00000012850;Parent=Dbusckii_M00000015024
 NC_046607.1	Gnomon	gene	19365000	19366875	.	+	.	ID=gene-G00000010348;Name=LOC108603519;dbxref=GeneID:108603519;gbkey=Gene;gene=LOC108603519;gene_biotype=protein_coding;gene_id=108603519;gene_name=LOC108603519;transcript_biotype=protein_coding;transcript_id=XP_017847902.1;transcript_name=XP_017847902.1
 NC_046607.1	Gnomon	mRNA	19365000	19366875	.	+	.	ID=Dbusckii_M00000015025;Parent=gene-G00000010348;Name=XM_017992412.1;dbxref=GeneID:108603519 Genbank:XM_017992412.1;dmel_orthologs=rna-NM_141967.4;gbkey=mRNA;gene=LOC108603519;gene_biotype=protein_coding;gene_id=108603519;gene_name=LOC108603519;hog=N1.HOG0002060;model_evidence=Supporting evidence includes similarity to: 26 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=probable cytochrome P450 313a4%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017992412.1;transcript_name=XM_017992412.1
 NC_046607.1	Gnomon	exon	19365000	19365197	.	+	.	ID=exon-E00000085839;Parent=Dbusckii_M00000015025
@@ -1343,22 +803,6 @@ NC_046607.1	Gnomon	CDS	19366700	19366863	.	+	2	ID=cds-C00000014850;Parent=Dbusck
 NC_046607.1	AGAT	five_prime_UTR	19365784	19365829	.	+	.	ID=five_prime_utr-F00000012719;Parent=Dbusckii_M00000015026
 NC_046607.1	AGAT	five_prime_UTR	19365899	19365900	.	+	.	ID=five_prime_utr-F00000012719;Parent=Dbusckii_M00000015026
 NC_046607.1	AGAT	three_prime_UTR	19366864	19366875	.	+	.	ID=three_prime_utr-T00000012852;Parent=Dbusckii_M00000015026
-NC_046607.1	Gnomon	gene	19367128	19369323	.	+	.	ID=gene-G00000010349;Name=LOC108604604;dbxref=GeneID:108604604;gbkey=Gene;gene=LOC108604604;gene_biotype=protein_coding;gene_id=108604604;gene_name=LOC108604604;transcript_biotype=protein_coding;transcript_id=XP_017849630.1;transcript_name=XP_017849630.1
-NC_046607.1	Gnomon	mRNA	19367128	19369323	.	+	.	ID=Dbusckii_M00000015027;Parent=gene-G00000010349;Name=XM_017994141.1;dbxref=GeneID:108604604 Genbank:XM_017994141.1;dmel_orthologs=rna-NM_079606.4;gbkey=mRNA;gene=LOC108604604;gene_biotype=protein_coding;gene_id=108604604;gene_name=LOC108604604;hog=N1.HOG0009687;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=nuclear pore complex protein Nup88;transcript_biotype=protein_coding;transcript_id=XM_017994141.1;transcript_name=XM_017994141.1
-NC_046607.1	Gnomon	exon	19367128	19369323	.	+	.	ID=exon-E00000085850;Parent=Dbusckii_M00000015027
-NC_046607.1	Gnomon	CDS	19367132	19369231	.	+	0	ID=cds-C00000014851;Parent=Dbusckii_M00000015027
-NC_046607.1	AGAT	five_prime_UTR	19367128	19367131	.	+	.	ID=five_prime_utr-F00000012720;Parent=Dbusckii_M00000015027
-NC_046607.1	AGAT	three_prime_UTR	19369232	19369323	.	+	.	ID=three_prime_utr-T00000012853;Parent=Dbusckii_M00000015027
-NC_046607.1	Gnomon	gene	19497583	19498707	.	-	.	ID=gene-G00000010372;Name=LOC108603904;dbxref=GeneID:108603904;gbkey=Gene;gene=LOC108603904;gene_biotype=protein_coding;gene_id=108603904;gene_name=LOC108603904;transcript_biotype=protein_coding;transcript_id=XP_017848574.1;transcript_name=XP_017848574.1
-NC_046607.1	Gnomon	mRNA	19497583	19498707	.	-	.	ID=Dbusckii_M00000015061;Parent=gene-G00000010372;Name=XM_017993085.1;dbxref=GeneID:108603904 Genbank:XM_017993085.1;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;gbkey=mRNA;gene=LOC108603904;gene_biotype=protein_coding;gene_id=108603904;gene_name=LOC108603904;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 46 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_017993085.1;transcript_name=XM_017993085.1
-NC_046607.1	Gnomon	exon	19497583	19497905	.	-	.	ID=exon-E00000086025;Parent=Dbusckii_M00000015061
-NC_046607.1	Gnomon	exon	19497965	19498462	.	-	.	ID=exon-E00000086026;Parent=Dbusckii_M00000015061
-NC_046607.1	Gnomon	exon	19498533	19498707	.	-	.	ID=exon-E00000086027;Parent=Dbusckii_M00000015061
-NC_046607.1	Gnomon	CDS	19497739	19497905	.	-	2	ID=cds-C00000014885;Parent=Dbusckii_M00000015061
-NC_046607.1	Gnomon	CDS	19497965	19498462	.	-	2	ID=cds-C00000014885;Parent=Dbusckii_M00000015061
-NC_046607.1	Gnomon	CDS	19498533	19498635	.	-	0	ID=cds-C00000014885;Parent=Dbusckii_M00000015061
-NC_046607.1	AGAT	five_prime_UTR	19498636	19498707	.	-	.	ID=five_prime_utr-F00000012747;Parent=Dbusckii_M00000015061
-NC_046607.1	AGAT	three_prime_UTR	19497583	19497738	.	-	.	ID=three_prime_utr-T00000012885;Parent=Dbusckii_M00000015061
 NC_046607.1	Gnomon	gene	22647514	22649617	.	-	.	ID=gene-G00000010798;Name=LOC108602121;dbxref=GeneID:108602121;gbkey=Gene;gene=LOC108602121;gene_biotype=protein_coding;gene_id=108602121;gene_name=LOC108602121;transcript_biotype=protein_coding;transcript_id=XP_017845637.1;transcript_name=XP_017845637.1
 NC_046607.1	Gnomon	mRNA	22647514	22649617	.	-	.	ID=Dbusckii_M00000015703;Parent=gene-G00000010798;Name=XM_017990148.1;dbxref=GeneID:108602121 Genbank:XM_017990148.1;dmel_orthologs=rna-NM_141866.2;gbkey=mRNA;gene=LOC108602121;gene_biotype=protein_coding;gene_id=108602121;gene_name=LOC108602121;hog=N1.HOG0014015;model_evidence=Supporting evidence includes similarity to: 24 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=cytochrome P450 315a1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017990148.1;transcript_name=XM_017990148.1
 NC_046607.1	Gnomon	exon	22647514	22647991	.	-	.	ID=exon-E00000089790;Parent=Dbusckii_M00000015703
@@ -1389,38 +833,6 @@ NC_046607.1	Gnomon	CDS	23194802	23195050	.	+	2	ID=cds-C00000015655;Parent=Dbusck
 NC_046607.1	Gnomon	CDS	23195108	23195271	.	+	2	ID=cds-C00000015655;Parent=Dbusckii_M00000015852
 NC_046607.1	AGAT	five_prime_UTR	23193332	23193364	.	+	.	ID=five_prime_utr-F00000013427;Parent=Dbusckii_M00000015852
 NC_046607.1	AGAT	three_prime_UTR	23195272	23195482	.	+	.	ID=three_prime_utr-T00000013570;Parent=Dbusckii_M00000015852
-NC_046607.1	Gnomon	gene	23196693	23198442	.	+	.	ID=gene-G00000010881;Name=LOC108602839;dbxref=GeneID:108602839;gbkey=Gene;gene=LOC108602839;gene_biotype=protein_coding;gene_id=108602839;gene_name=LOC108602839;transcript_biotype=protein_coding;transcript_id=XP_017846579.1;transcript_name=XP_017846579.1
-NC_046607.1	Gnomon	mRNA	23196693	23198442	.	+	.	ID=Dbusckii_M00000015853;Parent=gene-G00000010881;Name=XM_017991090.1;dbxref=GeneID:108602839 Genbank:XM_017991090.1;dmel_orthologs=rna-NM_142071.3;gbkey=mRNA;gene=LOC108602839;gene_biotype=protein_coding;gene_id=108602839;gene_name=LOC108602839;hog=N1.HOG0008107;model_evidence=Supporting evidence includes similarity to: 5 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=dnaJ homolog subfamily B member 12;transcript_biotype=protein_coding;transcript_id=XM_017991090.1;transcript_name=XM_017991090.1
-NC_046607.1	Gnomon	exon	23196693	23196825	.	+	.	ID=exon-E00000090872;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	exon	23196880	23197051	.	+	.	ID=exon-E00000090873;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	exon	23197111	23197513	.	+	.	ID=exon-E00000090874;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	exon	23197575	23197687	.	+	.	ID=exon-E00000090875;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	exon	23197750	23197913	.	+	.	ID=exon-E00000090876;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	exon	23197972	23198442	.	+	.	ID=exon-E00000090877;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	CDS	23196693	23196825	.	+	0	ID=cds-C00000015656;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	CDS	23196880	23197051	.	+	2	ID=cds-C00000015656;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	CDS	23197111	23197513	.	+	1	ID=cds-C00000015656;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	CDS	23197575	23197687	.	+	0	ID=cds-C00000015656;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	CDS	23197750	23197913	.	+	1	ID=cds-C00000015656;Parent=Dbusckii_M00000015853
-NC_046607.1	Gnomon	CDS	23197972	23198084	.	+	2	ID=cds-C00000015656;Parent=Dbusckii_M00000015853
-NC_046607.1	AGAT	three_prime_UTR	23198085	23198442	.	+	.	ID=three_prime_utr-T00000013571;Parent=Dbusckii_M00000015853
-NC_046608.1	Gnomon	gene	517181	521309	.	-	.	ID=gene-G00000010974;Name=LOC108605403;dbxref=GeneID:108605403;gbkey=Gene;gene=LOC108605403;gene_biotype=protein_coding;gene_id=108605403;gene_name=LOC108605403;transcript_biotype=protein_coding;transcript_id=XP_017850562.1;transcript_name=XP_017850562.1
-NC_046608.1	Gnomon	mRNA	517181	521309	.	-	.	ID=Dbusckii_M00000015987;Parent=gene-G00000010974;Name=XM_017995073.1;dbxref=GeneID:108605403 Genbank:XM_017995073.1;dmel_orthologs=rna-NM_080314.3;gbkey=mRNA;gene=LOC108605403;gene_biotype=protein_coding;gene_id=108605403;gene_name=LOC108605403;hog=N1.HOG0005092;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=chromosome-associated kinesin KIF4;transcript_biotype=protein_coding;transcript_id=XM_017995073.1;transcript_name=XM_017995073.1
-NC_046608.1	Gnomon	exon	517181	517424	.	-	.	ID=exon-E00000091520;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	exon	517492	517584	.	-	.	ID=exon-E00000091521;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	exon	517645	517991	.	-	.	ID=exon-E00000091522;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	exon	518062	518899	.	-	.	ID=exon-E00000091523;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	exon	518974	520360	.	-	.	ID=exon-E00000091524;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	exon	520427	520578	.	-	.	ID=exon-E00000091525;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	exon	520639	521309	.	-	.	ID=exon-E00000091526;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	517352	517424	.	-	1	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	517492	517584	.	-	1	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	517645	517991	.	-	0	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	518062	518899	.	-	1	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	518974	520360	.	-	2	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	520427	520578	.	-	1	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	Gnomon	CDS	520639	521309	.	-	0	ID=cds-C00000015790;Parent=Dbusckii_M00000015987
-NC_046608.1	AGAT	three_prime_UTR	517181	517351	.	-	.	ID=three_prime_utr-T00000013698;Parent=Dbusckii_M00000015987
 NC_046608.1	Gnomon	gene	734745	736890	.	+	.	ID=gene-G00000010997;Name=LOC108605799;dbxref=GeneID:108605799;gbkey=Gene;gene=LOC108605799;gene_biotype=protein_coding;gene_id=108605799;gene_name=LOC108605799;transcript_biotype=protein_coding;transcript_id=XP_017851091.1;transcript_name=XP_017851091.1
 NC_046608.1	Gnomon	mRNA	734745	736890	.	+	.	ID=Dbusckii_M00000016018;Parent=gene-G00000010997;Name=XM_017995602.1;dbxref=GeneID:108605799 Genbank:XM_017995602.1;dmel_orthologs=rna-NM_132524.2;gbkey=mRNA;gene=LOC108605799;gene_biotype=protein_coding;gene_id=108605799;gene_name=LOC108605799;hog=N1.HOG0008727;model_evidence=Supporting evidence includes similarity to: 10 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=probable cytochrome P450 28c1;transcript_biotype=protein_coding;transcript_id=XM_017995602.1;transcript_name=XM_017995602.1
 NC_046608.1	Gnomon	exon	734745	735014	.	+	.	ID=exon-E00000091658;Parent=Dbusckii_M00000016018
@@ -1435,22 +847,6 @@ NC_046608.1	Gnomon	CDS	735935	736061	.	+	0	ID=cds-C00000015821;Parent=Dbusckii_M
 NC_046608.1	Gnomon	CDS	736376	736818	.	+	2	ID=cds-C00000015821;Parent=Dbusckii_M00000016018
 NC_046608.1	AGAT	five_prime_UTR	734745	734835	.	+	.	ID=five_prime_utr-F00000013575;Parent=Dbusckii_M00000016018
 NC_046608.1	AGAT	three_prime_UTR	736819	736890	.	+	.	ID=three_prime_utr-T00000013724;Parent=Dbusckii_M00000016018
-NC_046608.1	Gnomon	gene	1623704	1629030	.	-	.	ID=gene-G00000011071;Name=LOC108606665;dbxref=GeneID:108606665;gbkey=Gene;gene=LOC108606665;gene_biotype=protein_coding;gene_id=108606665;gene_name=LOC108606665;transcript_biotype=protein_coding;transcript_id=XP_017852483.1;transcript_name=XP_017852483.1
-NC_046608.1	Gnomon	mRNA	1623704	1629030	.	-	.	ID=Dbusckii_M00000016126;Parent=gene-G00000011071;Name=XM_017996994.1;dbxref=GeneID:108606665 Genbank:XM_017996994.1;dmel_orthologs=rna-NM_001298169.1;gbkey=mRNA;gene=LOC108606665;gene_biotype=protein_coding;gene_id=108606665;gene_name=LOC108606665;hog=N1.HOG0007844;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=putative ATP-dependent RNA helicase DHX57;transcript_biotype=protein_coding;transcript_id=XM_017996994.1;transcript_name=XM_017996994.1
-NC_046608.1	Gnomon	exon	1623704	1624394	.	-	.	ID=exon-E00000092227;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	exon	1625024	1625225	.	-	.	ID=exon-E00000092228;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	exon	1625284	1626245	.	-	.	ID=exon-E00000092229;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	exon	1626661	1627953	.	-	.	ID=exon-E00000092230;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	exon	1628014	1628810	.	-	.	ID=exon-E00000092231;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	exon	1628892	1629030	.	-	.	ID=exon-E00000092232;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	CDS	1623829	1624394	.	-	2	ID=cds-C00000015926;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	CDS	1625024	1625225	.	-	0	ID=cds-C00000015926;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	CDS	1625284	1626245	.	-	2	ID=cds-C00000015926;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	CDS	1626661	1627953	.	-	2	ID=cds-C00000015926;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	CDS	1628014	1628810	.	-	1	ID=cds-C00000015926;Parent=Dbusckii_M00000016126
-NC_046608.1	Gnomon	CDS	1628892	1628959	.	-	0	ID=cds-C00000015926;Parent=Dbusckii_M00000016126
-NC_046608.1	AGAT	five_prime_UTR	1628960	1629030	.	-	.	ID=five_prime_utr-F00000013666;Parent=Dbusckii_M00000016126
-NC_046608.1	AGAT	three_prime_UTR	1623704	1623828	.	-	.	ID=three_prime_utr-T00000013818;Parent=Dbusckii_M00000016126
 NC_046608.1	Gnomon	gene	1630534	1634690	.	-	.	ID=gene-G00000011073;Name=LOC108606666;dbxref=GeneID:108606666;gbkey=Gene;gene=LOC108606666;gene_biotype=protein_coding;gene_id=108606666;gene_name=LOC108606666;transcript_biotype=protein_coding;transcript_id=XP_017852484.1;transcript_name=XP_017852484.1
 NC_046608.1	Gnomon	mRNA	1630534	1632840	.	-	.	ID=Dbusckii_M00000016128;Parent=gene-G00000011073;Name=XM_017996996.1;dbxref=GeneID:108606666 Genbank:XM_017996996.1;dmel_orthologs=rna-NM_057559.4;gbkey=mRNA;gene=LOC108606666;gene_biotype=protein_coding;gene_id=108606666;gene_name=LOC108606666;hog=N1.HOG0005882;model_evidence=Supporting evidence includes similarity to: 66 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=cytochrome P450 4d1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017996996.1;transcript_name=XM_017996996.1
 NC_046608.1	Gnomon	exon	1630534	1630948	.	-	.	ID=exon-E00000092237;Parent=Dbusckii_M00000016128
@@ -1491,44 +887,6 @@ NC_046608.1	Gnomon	CDS	5753519	5754228	.	+	1	ID=cds-C00000016421;Parent=Dbusckii
 NC_046608.1	Gnomon	CDS	5754288	5754454	.	+	2	ID=cds-C00000016421;Parent=Dbusckii_M00000016631
 NC_046608.1	AGAT	five_prime_UTR	5751966	5752055	.	+	.	ID=five_prime_utr-F00000014079;Parent=Dbusckii_M00000016631
 NC_046608.1	AGAT	three_prime_UTR	5754455	5754522	.	+	.	ID=three_prime_utr-T00000014235;Parent=Dbusckii_M00000016631
-NC_046608.1	Gnomon	gene	5803482	5809590	.	+	.	ID=gene-G00000011441;Name=LOC108605378;dbxref=GeneID:108605378;gbkey=Gene;gene=LOC108605378;gene_biotype=protein_coding;gene_id=108605378;gene_name=LOC108605378;transcript_biotype=protein_coding;transcript_id=XP_017850536.1;transcript_name=XP_017850536.1
-NC_046608.1	Gnomon	mRNA	5803482	5809590	.	+	.	ID=Dbusckii_M00000016647;Parent=gene-G00000011441;Name=XM_017995047.1;dbxref=GeneID:108605378 Genbank:XM_017995047.1;dmel_orthologs=rna-NM_206710.2;gbkey=mRNA;gene=LOC108605378;gene_biotype=protein_coding;gene_id=108605378;gene_name=LOC108605378;hog=N1.HOG0007327;model_evidence=Supporting evidence includes similarity to: 12 Proteins%2C and 95%25 coverage of the annotated genomic feature by RNAseq alignments;product=putative vitellogenin receptor;transcript_biotype=protein_coding;transcript_id=XM_017995047.1;transcript_name=XM_017995047.1
-NC_046608.1	Gnomon	exon	5803482	5803665	.	+	.	ID=exon-E00000094897;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	exon	5803793	5804185	.	+	.	ID=exon-E00000094898;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	exon	5804298	5806895	.	+	.	ID=exon-E00000094899;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	exon	5806960	5809193	.	+	.	ID=exon-E00000094900;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	exon	5809252	5809590	.	+	.	ID=exon-E00000094901;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	CDS	5803482	5803665	.	+	0	ID=cds-C00000016437;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	CDS	5803793	5804185	.	+	2	ID=cds-C00000016437;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	CDS	5804298	5806895	.	+	2	ID=cds-C00000016437;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	CDS	5806960	5809193	.	+	2	ID=cds-C00000016437;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	CDS	5809252	5809407	.	+	0	ID=cds-C00000016437;Parent=Dbusckii_M00000016647
-NC_046608.1	AGAT	three_prime_UTR	5809408	5809590	.	+	.	ID=three_prime_utr-T00000014248;Parent=Dbusckii_M00000016647
-NC_046608.1	Gnomon	gene	8107168	8119606	.	+	.	ID=gene-G00000011731;Name=LOC108605040;dbxref=GeneID:108605040;gbkey=Gene;gene=LOC108605040;gene_biotype=protein_coding;gene_id=108605040;gene_name=LOC108605040;transcript_biotype=protein_coding;transcript_id=XP_033150281.1;transcript_name=XP_033150281.1
-NC_046608.1	Gnomon	mRNA	8107168	8119606	.	+	.	ID=Dbusckii_M00000017154;Parent=gene-G00000011731;Name=XM_033294390.1;dbxref=GeneID:108605040 Genbank:XM_033294390.1;dmel_orthologs=rna-NM_167193.2;gbkey=mRNA;gene=LOC108605040;gene_biotype=protein_coding;gene_id=108605040;gene_name=LOC108605040;hog=N1.HOG0009146;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 87%25 coverage of the annotated genomic feature by RNAseq alignments;product=cubilin homolog;transcript_biotype=protein_coding;transcript_id=XM_033294390.1;transcript_name=XM_033294390.1
-NC_046608.1	Gnomon	exon	8107168	8107253	.	+	.	ID=exon-E00000099044;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8107313	8107609	.	+	.	ID=exon-E00000099045;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8107721	8107877	.	+	.	ID=exon-E00000099046;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8108274	8109014	.	+	.	ID=exon-E00000099047;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8109080	8109835	.	+	.	ID=exon-E00000099048;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8109907	8112402	.	+	.	ID=exon-E00000099049;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8112471	8112633	.	+	.	ID=exon-E00000099050;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8112701	8113789	.	+	.	ID=exon-E00000099051;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8113854	8118481	.	+	.	ID=exon-E00000099052;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8118556	8119240	.	+	.	ID=exon-E00000099053;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	exon	8119300	8119606	.	+	.	ID=exon-E00000099054;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8107168	8107253	.	+	0	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8107313	8107609	.	+	1	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8107721	8107877	.	+	1	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8108274	8109014	.	+	0	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8109080	8109835	.	+	0	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8109907	8112402	.	+	0	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8112471	8112633	.	+	0	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8112701	8113789	.	+	2	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8113854	8118481	.	+	2	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8118556	8119240	.	+	0	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	Gnomon	CDS	8119300	8119547	.	+	2	ID=cds-C00000016944;Parent=Dbusckii_M00000017154
-NC_046608.1	AGAT	three_prime_UTR	8119548	8119606	.	+	.	ID=three_prime_utr-T00000014706;Parent=Dbusckii_M00000017154
 NC_046608.1	Gnomon	gene	8164011	8169190	.	-	.	ID=gene-G00000011736;Name=LOC108606670;dbxref=GeneID:108606670;gbkey=Gene;gene=LOC108606670;gene_biotype=protein_coding;gene_id=108606670;gene_name=LOC108606670;transcript_biotype=protein_coding;transcript_id=XP_017852492.1;transcript_name=XP_017852492.1
 NC_046608.1	Gnomon	mRNA	8164011	8169190	.	-	.	ID=Dbusckii_M00000017161;Parent=gene-G00000011736;Name=XM_017997002.1;dbxref=GeneID:108606670 Genbank:XM_017997002.1;dmel_orthologs=rna-NM_132493.3;gbkey=mRNA;gene=LOC108606670;gene_biotype=protein_coding;gene_id=108606670;gene_name=LOC108606670;hog=N1.HOG0012222;model_evidence=Supporting evidence includes similarity to: 70 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=cytochrome P450 4g15%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017997002.1;transcript_name=XM_017997002.1
 NC_046608.1	Gnomon	exon	8164011	8164422	.	-	.	ID=exon-E00000099079;Parent=Dbusckii_M00000017161
@@ -1578,26 +936,6 @@ NC_046608.1	Gnomon	exon	9078178	9078547	.	-	.	ID=exon-E00000099846;Parent=Dbusck
 NC_046608.1	Gnomon	CDS	9076006	9077079	.	-	0	ID=cds-C00000017084;Parent=Dbusckii_M00000017295
 NC_046608.1	Gnomon	CDS	9077974	9078122	.	-	2	ID=cds-C00000017084;Parent=Dbusckii_M00000017295
 NC_046608.1	Gnomon	CDS	9078178	9078547	.	-	0	ID=cds-C00000017084;Parent=Dbusckii_M00000017295
-NC_046608.1	Gnomon	gene	9739954	9753854	.	-	.	ID=gene-G00000011880;Name=LOC108606254;dbxref=GeneID:108606254;gbkey=Gene;gene=LOC108606254;gene_biotype=protein_coding;gene_id=108606254;gene_name=LOC108606254;transcript_biotype=protein_coding;transcript_id=XP_017851692.1;transcript_name=XP_017851692.1
-NC_046608.1	Gnomon	mRNA	9739954	9753854	.	-	.	ID=Dbusckii_M00000017360;Parent=gene-G00000011880;Name=XM_017996203.2;dbxref=GeneID:108606254 Genbank:XM_017996203.2;dmel_orthologs=NA;gbkey=mRNA;gene=LOC108606254;gene_biotype=protein_coding;gene_id=108606254;gene_name=LOC108606254;hog=N1.HOG0009865;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=breast carcinoma-amplified sequence 3 homolog;transcript_biotype=protein_coding;transcript_id=XM_017996203.2;transcript_name=XM_017996203.2
-NC_046608.1	Gnomon	exon	9739954	9740988	.	-	.	ID=exon-E00000100175;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9746896	9747045	.	-	.	ID=exon-E00000100176;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9747109	9747341	.	-	.	ID=exon-E00000100177;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9747416	9747722	.	-	.	ID=exon-E00000100178;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9747788	9748727	.	-	.	ID=exon-E00000100179;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9748794	9749100	.	-	.	ID=exon-E00000100180;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9749170	9750341	.	-	.	ID=exon-E00000100181;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	exon	9753704	9753854	.	-	.	ID=exon-E00000100182;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9740483	9740988	.	-	2	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9746896	9747045	.	-	2	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9747109	9747341	.	-	1	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9747416	9747722	.	-	2	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9747788	9748727	.	-	0	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9748794	9749100	.	-	1	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	Gnomon	CDS	9749170	9750110	.	-	0	ID=cds-C00000017149;Parent=Dbusckii_M00000017360
-NC_046608.1	AGAT	five_prime_UTR	9750111	9750341	.	-	.	ID=five_prime_utr-F00000014734;Parent=Dbusckii_M00000017360
-NC_046608.1	AGAT	five_prime_UTR	9753704	9753854	.	-	.	ID=five_prime_utr-F00000014734;Parent=Dbusckii_M00000017360
-NC_046608.1	AGAT	three_prime_UTR	9739954	9740482	.	-	.	ID=three_prime_utr-T00000014888;Parent=Dbusckii_M00000017360
 NC_046608.1	Gnomon	gene	11461960	11463881	.	+	.	ID=gene-G00000012114;Name=LOC108606941;dbxref=GeneID:108606941;gbkey=Gene;gene=LOC108606941;gene_biotype=protein_coding;gene_id=108606941;gene_name=LOC108606941;transcript_biotype=protein_coding;transcript_id=XP_017852982.1;transcript_name=XP_017852982.1
 NC_046608.1	Gnomon	mRNA	11461960	11463881	.	+	.	ID=Dbusckii_M00000017697;Parent=gene-G00000012114;Name=XM_017997493.1;dbxref=GeneID:108606941 Genbank:XM_017997493.1;dmel_orthologs=rna-NM_080292.4;gbkey=mRNA;gene=LOC108606941;gene_biotype=protein_coding;gene_id=108606941;gene_name=LOC108606941;hog=N1.HOG0009381;model_evidence=Supporting evidence includes similarity to: 78 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=cytochrome P450 4g1;transcript_biotype=protein_coding;transcript_id=XM_017997493.1;transcript_name=XM_017997493.1
 NC_046608.1	Gnomon	exon	11461960	11463881	.	+	.	ID=exon-E00000101796;Parent=Dbusckii_M00000017697
@@ -1661,36 +999,6 @@ NC_046608.1	Gnomon	CDS	14750423	14750809	.	-	2	ID=cds-C00000017927;Parent=Dbusck
 NC_046608.1	Gnomon	CDS	14750878	14751037	.	-	0	ID=cds-C00000017927;Parent=Dbusckii_M00000018150
 NC_046608.1	AGAT	five_prime_UTR	14751038	14751126	.	-	.	ID=five_prime_utr-F00000015399;Parent=Dbusckii_M00000018150
 NC_046608.1	AGAT	three_prime_UTR	14749013	14749243	.	-	.	ID=three_prime_utr-T00000015551;Parent=Dbusckii_M00000018150
-NC_046608.1	Gnomon	gene	15525552	15531998	.	+	.	ID=gene-G00000012525;Name=LOC108606439;dbxref=GeneID:108606439;gbkey=Gene;gene=LOC108606439;gene_biotype=protein_coding;gene_id=108606439;gene_name=LOC108606439;transcript_biotype=protein_coding;transcript_id=XP_017852040.1;transcript_name=XP_017852040.1
-NC_046608.1	Gnomon	mRNA	15525552	15531998	.	+	.	ID=Dbusckii_M00000018261;Parent=gene-G00000012525;Name=XM_017996551.2;dbxref=GeneID:108606439 Genbank:XM_017996551.2;dmel_orthologs=rna-NM_130604.4;gbkey=mRNA;gene=LOC108606439;gene_biotype=protein_coding;gene_id=108606439;gene_name=LOC108606439;hog=N1.HOG0010065;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=WD repeat-containing protein 7;transcript_biotype=protein_coding;transcript_id=XM_017996551.2;transcript_name=XM_017996551.2
-NC_046608.1	Gnomon	exon	15525552	15526109	.	+	.	ID=exon-E00000104537;Parent=Dbusckii_M00000018261
-NC_046608.1	Gnomon	exon	15526995	15531998	.	+	.	ID=exon-E00000104538;Parent=Dbusckii_M00000018261
-NC_046608.1	Gnomon	CDS	15527085	15531647	.	+	0	ID=cds-C00000018038;Parent=Dbusckii_M00000018261
-NC_046608.1	AGAT	five_prime_UTR	15525552	15526109	.	+	.	ID=five_prime_utr-F00000015497;Parent=Dbusckii_M00000018261
-NC_046608.1	AGAT	five_prime_UTR	15526995	15527084	.	+	.	ID=five_prime_utr-F00000015497;Parent=Dbusckii_M00000018261
-NC_046608.1	AGAT	three_prime_UTR	15531648	15531998	.	+	.	ID=three_prime_utr-T00000015649;Parent=Dbusckii_M00000018261
-NC_046608.1	Gnomon	gene	15539435	15543239	.	+	.	ID=gene-G00000012527;Name=LOC108607188;dbxref=GeneID:108607188;gbkey=Gene;gene=LOC108607188;gene_biotype=protein_coding;gene_id=108607188;gene_name=LOC108607188;transcript_biotype=protein_coding;transcript_id=XP_017853336.1;transcript_name=XP_017853336.1
-NC_046608.1	Gnomon	mRNA	15539435	15543239	.	+	.	ID=Dbusckii_M00000018263;Parent=gene-G00000012527;Name=XM_017997847.1;dbxref=GeneID:108607188 Genbank:XM_017997847.1;dmel_orthologs=rna-NM_130606.3;gbkey=mRNA;gene=LOC108607188;gene_biotype=protein_coding;gene_id=108607188;gene_name=LOC108607188;hog=N1.HOG0008785;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase;transcript_biotype=protein_coding;transcript_id=XM_017997847.1;transcript_name=XM_017997847.1
-NC_046608.1	Gnomon	exon	15539435	15540041	.	+	.	ID=exon-E00000104544;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15540233	15540419	.	+	.	ID=exon-E00000104545;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15540483	15540762	.	+	.	ID=exon-E00000104546;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15540820	15541008	.	+	.	ID=exon-E00000104547;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15541071	15541409	.	+	.	ID=exon-E00000104548;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15541466	15542330	.	+	.	ID=exon-E00000104549;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15542384	15542570	.	+	.	ID=exon-E00000104550;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15542638	15542862	.	+	.	ID=exon-E00000104551;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	exon	15542941	15543239	.	+	.	ID=exon-E00000104552;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15539916	15540041	.	+	0	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15540233	15540419	.	+	0	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15540483	15540762	.	+	2	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15540820	15541008	.	+	1	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15541071	15541409	.	+	1	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15541466	15542330	.	+	1	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15542384	15542570	.	+	0	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15542638	15542862	.	+	2	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	Gnomon	CDS	15542941	15543113	.	+	2	ID=cds-C00000018040;Parent=Dbusckii_M00000018263
-NC_046608.1	AGAT	five_prime_UTR	15539435	15539915	.	+	.	ID=five_prime_utr-F00000015499;Parent=Dbusckii_M00000018263
-NC_046608.1	AGAT	three_prime_UTR	15543114	15543239	.	+	.	ID=three_prime_utr-T00000015651;Parent=Dbusckii_M00000018263
 NC_046608.1	Gnomon	gene	21321516	21331394	.	+	.	ID=gene-G00000013119;Name=LOC108607113;dbxref=GeneID:108607113;gbkey=Gene;gene=LOC108607113;gene_biotype=protein_coding;gene_id=108607113;gene_name=LOC108607113;transcript_biotype=protein_coding;transcript_id=XP_017853233.1;transcript_name=XP_017853233.1
 NC_046608.1	Gnomon	mRNA	21321516	21331394	.	+	.	ID=Dbusckii_M00000019108;Parent=gene-G00000013119;Name=XM_017997745.1;dbxref=GeneID:108607113 Genbank:XM_017997745.1;gbkey=mRNA;gene=LOC108607113;gene_biotype=protein_coding;gene_id=108607113;gene_name=LOC108607113;model_evidence=Supporting evidence includes similarity to: 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=probable cytochrome P450 318a1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017997745.1;transcript_name=XM_017997745.1
 NC_046608.1	Gnomon	exon	21321516	21321560	.	+	.	ID=exon-E00000109622;Parent=Dbusckii_M00000019108
@@ -1726,15 +1034,6 @@ NC_046608.1	Gnomon	CDS	21329951	21330452	.	+	0	ID=cds-C00000018879;Parent=Dbusck
 NC_046608.1	Gnomon	CDS	21330511	21330689	.	+	2	ID=cds-C00000018879;Parent=Dbusckii_M00000019109
 NC_046608.1	AGAT	five_prime_UTR	21325691	21325826	.	+	.	ID=five_prime_utr-F00000016234;Parent=Dbusckii_M00000019109
 NC_046608.1	AGAT	three_prime_UTR	21330690	21331394	.	+	.	ID=three_prime_utr-T00000016403;Parent=Dbusckii_M00000019109
-NW_022872723.1	Gnomon	gene	345079	351733	.	-	.	ID=gene-G00000013469;Name=LOC108595222;dbxref=GeneID:108595222;gbkey=Gene;gene=LOC108595222;gene_biotype=protein_coding;gene_id=108595222;gene_name=LOC108595222;transcript_biotype=protein_coding;transcript_id=XP_033150642.1;transcript_name=XP_033150642.1
-NW_022872723.1	Gnomon	mRNA	345079	351733	.	-	.	ID=Dbusckii_M00000019707;Parent=gene-G00000013469;Name=XM_033294751.1;dbxref=GeneID:108595222 Genbank:XM_033294751.1;dmel_orthologs=rna-NM_001298169.1;gbkey=mRNA;gene=LOC108595222;gene_biotype=protein_coding;gene_id=108595222;gene_name=LOC108595222;hog=N1.HOG0007844;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 13%25 coverage of the annotated genomic feature by RNAseq alignments;product=putative ATP-dependent RNA helicase DHX57;transcript_biotype=protein_coding;transcript_id=XM_033294751.1;transcript_name=XM_033294751.1
-NW_022872723.1	Gnomon	exon	345079	348894	.	-	.	ID=exon-E00000113824;Parent=Dbusckii_M00000019707
-NW_022872723.1	Gnomon	exon	349099	349198	.	-	.	ID=exon-E00000113825;Parent=Dbusckii_M00000019707
-NW_022872723.1	Gnomon	exon	351643	351733	.	-	.	ID=exon-E00000113826;Parent=Dbusckii_M00000019707
-NW_022872723.1	Gnomon	CDS	345079	348894	.	-	0	ID=cds-C00000019470;Parent=Dbusckii_M00000019707
-NW_022872723.1	Gnomon	CDS	349099	349191	.	-	0	ID=cds-C00000019470;Parent=Dbusckii_M00000019707
-NW_022872723.1	AGAT	five_prime_UTR	349192	349198	.	-	.	ID=five_prime_utr-F00000016710;Parent=Dbusckii_M00000019707
-NW_022872723.1	AGAT	five_prime_UTR	351643	351733	.	-	.	ID=five_prime_utr-F00000016710;Parent=Dbusckii_M00000019707
 NW_022872743.1	Gnomon	gene	69033	70907	.	-	.	ID=gene-G00000013737;Name=LOC108606418;dbxref=GeneID:108606418;gbkey=Gene;gene=LOC108606418;gene_biotype=protein_coding;gene_id=108606418;gene_name=LOC108606418;transcript_biotype=protein_coding;transcript_id=XP_017852007.1;transcript_name=XP_017852007.1
 NW_022872743.1	Gnomon	mRNA	69033	70907	.	-	.	ID=Dbusckii_M00000020091;Parent=gene-G00000013737;Name=XM_017996518.2;dbxref=GeneID:108606418 Genbank:XM_017996518.2;dmel_orthologs=rna-NM_135067.3|rna-NM_135068.4;gbkey=mRNA;gene=LOC108606418;gene_biotype=protein_coding;gene_id=108606418;gene_name=LOC108606418;hog=N1.HOG0008383;model_evidence=Supporting evidence includes similarity to: 21 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=probable cytochrome P450 28d1;transcript_biotype=protein_coding;transcript_id=XM_017996518.2;transcript_name=XM_017996518.2
 NW_022872743.1	Gnomon	exon	69033	69221	.	-	.	ID=exon-E00000115571;Parent=Dbusckii_M00000020091

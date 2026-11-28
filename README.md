@@ -15,8 +15,8 @@ genome, is a HOG CYP; purity says how far the HOG can be trusted.
 |---|---|---|
 | 1 | `build_hog_table.py` | `results/hog_table/<STEM>.tsv.zst` (every mRNA: gene, HOG, product label), `results/annotation_cyp_genes/<STEM>.tsv` (genes the annotation names a CYP) |
 | 2 | `find_hog_cyps.py` | `results/hog_genes/<STEM>.tsv` (every mRNA carrying a seed HOG, with `hog_status`), `results/hog-purity.tsv` |
-| 3 | `make_hog_cyp_gff.py` | `/fly-data/<STEM>/cypome-hog/<STEM>.gff` (gene lines and everything below them, verbatim), `results/cypome-hog-summary.tsv` |
-| 4 | `make_true_hog_gff.py` | `/fly-data/<STEM>/cypome-hog/true-hog/<STEM>.gff` (pure HOGs only), `results/true_hog_genes/<STEM>.tsv`, `results/cypome-true-hog-summary.tsv` |
+| 3 | `make_hog_cyp_gff.py` | `results/unfiltered_hog_gff/<STEM>.gff` (every seed-HOG gene, pure or not: gene lines and everything below them, verbatim), `results/cypome-hog-summary.tsv` |
+| 4 | `make_true_hog_gff.py` | `/fly-data/<STEM>/cypome-hog/<STEM>.gff`, the final HOG cypome (pure HOGs only), `results/true_hog_genes/<STEM>.tsv`, `results/cypome-true-hog-summary.tsv` |
 
 Input: `/fly-data/<STEM>/genome/<STEM>_final.gff` (the annotation) only.
 Step 1 takes about 4 min, step 2 about 2 min and step 3 about 45 min.
@@ -32,5 +32,5 @@ Step 1 takes about 4 min, step 2 about 2 min and step 3 about 45 min.
 Steps 1–4 reproduce the database-built via-hog and via-true-hog files on the T7
 exactly: 36,409 HOG mRNAs, all 301 GFFs byte-identical. DROSOPHILA_MELANOGASTER has no HOG codes in its annotation.
 
-Only the GFFs go to `/fly-data/<STEM>/cypome-hog/`; every table, per genome and all-genome, is in `results/`.
-`cypome-hog/` in this repo is a copy of the `/fly-data/<STEM>/cypome-hog/<STEM>.gff` files.
+Only the final GFF (pure HOGs) goes to `/fly-data/<STEM>/cypome-hog/`; the unfiltered GFFs and every
+table are in `results/`. `cypome-hog/` in this repo is a copy of the `/fly-data/<STEM>/cypome-hog/<STEM>.gff` files.

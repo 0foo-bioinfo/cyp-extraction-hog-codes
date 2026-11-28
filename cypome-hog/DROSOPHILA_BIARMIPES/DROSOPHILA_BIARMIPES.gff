@@ -97,45 +97,6 @@ NC_066611.1	Gnomon	CDS	6374816	6375000	.	+	2	ID=cds-C00000000870;Parent=Dbiarmip
 NC_066611.1	AGAT	five_prime_UTR	6370723	6370757	.	+	.	ID=five_prime_utr-F00000000785;Parent=Dbiarmipes_M00000000901
 NC_066611.1	AGAT	five_prime_UTR	6371255	6371262	.	+	.	ID=five_prime_utr-F00000000785;Parent=Dbiarmipes_M00000000901
 NC_066611.1	AGAT	three_prime_UTR	6375001	6375139	.	+	.	ID=three_prime_utr-T00000000809;Parent=Dbiarmipes_M00000000901
-NC_066611.1	Gnomon	gene	8628018	8648614	.	+	.	ID=gene-G00000000770;Name=LOC108031292;dbxref=GeneID:108031292;description=breast carcinoma-amplified sequence 3 homolog;gbkey=Gene;gene=LOC108031292;gene_biotype=protein_coding;gene_id=108031292;gene_name=LOC108031292;transcript_biotype=protein_coding;transcript_id=XP_016960143.1;transcript_name=XP_016960143.1
-NC_066611.1	Gnomon	mRNA	8628018	8645573	.	+	.	ID=Dbiarmipes_M00000001194;Parent=gene-G00000000770;Name=XM_017104570.3;dbxref=GeneID:108031292 Genbank:XM_017104570.3;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031292;gene_biotype=protein_coding;gene_id=108031292;gene_name=LOC108031292;hog=N1.HOG0009865;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017104570.3;transcript_name=XM_017104570.3
-NC_066611.1	Gnomon	exon	8628018	8629091	.	+	.	ID=exon-E00000008238;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8634546	8635710	.	+	.	ID=exon-E00000008239;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8636015	8636318	.	+	.	ID=exon-E00000008240;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8636380	8637307	.	+	.	ID=exon-E00000008241;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8637373	8637679	.	+	.	ID=exon-E00000008242;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8637761	8638014	.	+	.	ID=exon-E00000008243;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8638077	8638229	.	+	.	ID=exon-E00000008244;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	exon	8640593	8645573	.	+	.	ID=exon-E00000008245;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8634833	8635710	.	+	0	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8636015	8636318	.	+	1	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8636380	8637307	.	+	0	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8637373	8637679	.	+	2	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8637761	8638014	.	+	1	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8638077	8638229	.	+	2	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	CDS	8640593	8644062	.	+	2	ID=cds-C00000001159;Parent=Dbiarmipes_M00000001194
-NC_066611.1	AGAT	five_prime_UTR	8628018	8629091	.	+	.	ID=five_prime_utr-F00000001049;Parent=Dbiarmipes_M00000001194
-NC_066611.1	AGAT	five_prime_UTR	8634546	8634832	.	+	.	ID=five_prime_utr-F00000001049;Parent=Dbiarmipes_M00000001194
-NC_066611.1	AGAT	three_prime_UTR	8644063	8645573	.	+	.	ID=three_prime_utr-T00000001077;Parent=Dbiarmipes_M00000001194
-NC_066611.1	Gnomon	mRNA	8628018	8648614	.	+	.	ID=Dbiarmipes_M00000001195;Parent=gene-G00000000770;Name=XM_017104654.3;dbxref=GeneID:108031292 Genbank:XM_017104654.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031292;gene_biotype=protein_coding;gene_id=108031292;gene_name=LOC108031292;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017104654.3;transcript_name=XM_017104654.3
-NC_066611.1	Gnomon	exon	8628018	8629091	.	+	.	ID=exon-E00000008246;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8634546	8635710	.	+	.	ID=exon-E00000008247;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8636015	8636318	.	+	.	ID=exon-E00000008248;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8636380	8637307	.	+	.	ID=exon-E00000008249;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8637373	8637679	.	+	.	ID=exon-E00000008250;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8637761	8638014	.	+	.	ID=exon-E00000008251;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8638077	8638229	.	+	.	ID=exon-E00000008252;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	exon	8646192	8648614	.	+	.	ID=exon-E00000008253;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8634833	8635710	.	+	0	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8636015	8636318	.	+	1	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8636380	8637307	.	+	0	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8637373	8637679	.	+	2	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8637761	8638014	.	+	1	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8638077	8638229	.	+	2	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	Gnomon	CDS	8646192	8646709	.	+	2	ID=cds-C00000001160;Parent=Dbiarmipes_M00000001195
-NC_066611.1	AGAT	five_prime_UTR	8628018	8629091	.	+	.	ID=five_prime_utr-F00000001050;Parent=Dbiarmipes_M00000001195
-NC_066611.1	AGAT	five_prime_UTR	8634546	8634832	.	+	.	ID=five_prime_utr-F00000001050;Parent=Dbiarmipes_M00000001195
-NC_066611.1	AGAT	three_prime_UTR	8646710	8648614	.	+	.	ID=three_prime_utr-T00000001078;Parent=Dbiarmipes_M00000001195
 NC_066611.1	Gnomon	gene	8656634	8659066	.	+	.	ID=gene-G00000000775;Name=LOC108029158;dbxref=GeneID:108029158;description=probable cytochrome P450 28c1;gbkey=Gene;gene=LOC108029158;gene_biotype=protein_coding;gene_id=108029158;gene_name=LOC108029158;transcript_biotype=protein_coding;transcript_id=XP_016956827.1;transcript_name=XP_016956827.1
 NC_066611.1	Gnomon	mRNA	8656634	8659066	.	+	.	ID=Dbiarmipes_M00000001203;Parent=gene-G00000000775;Name=XM_017101338.2;dbxref=GeneID:108029158 Genbank:XM_017101338.2;dmel_orthologs=rna-NM_132524.2;gbkey=mRNA;gene=LOC108029158;gene_biotype=protein_coding;gene_id=108029158;gene_name=LOC108029158;hog=N1.HOG0008727;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=probable cytochrome P450 28c1;transcript_biotype=protein_coding;transcript_id=XM_017101338.2;transcript_name=XM_017101338.2
 NC_066611.1	Gnomon	exon	8656634	8656821	.	+	.	ID=exon-E00000008268;Parent=Dbiarmipes_M00000001203
@@ -161,79 +122,6 @@ NC_066611.1	Gnomon	CDS	9017586	9018039	.	-	2	ID=cds-C00000001265;Parent=Dbiarmip
 NC_066611.1	Gnomon	CDS	9018616	9018766	.	-	0	ID=cds-C00000001265;Parent=Dbiarmipes_M00000001302
 NC_066611.1	AGAT	five_prime_UTR	9018767	9018922	.	-	.	ID=five_prime_utr-F00000001147;Parent=Dbiarmipes_M00000001302
 NC_066611.1	AGAT	three_prime_UTR	9014724	9014937	.	-	.	ID=three_prime_utr-T00000001179;Parent=Dbiarmipes_M00000001302
-NC_066611.1	Gnomon	gene	10610840	10618408	.	+	.	ID=gene-G00000001006;Name=LOC108024001;dbxref=GeneID:108024001;description=putative vitellogenin receptor;gbkey=Gene;gene=LOC108024001;gene_biotype=protein_coding;gene_id=108024001;gene_name=LOC108024001;transcript_biotype=protein_coding;transcript_id=XP_043949240.1;transcript_name=XP_043949240.1
-NC_066611.1	Gnomon	mRNA	10610840	10618408	.	+	.	ID=Dbiarmipes_M00000001602;Parent=gene-G00000001006;Name=XM_044093301.2;dbxref=GeneID:108024001 Genbank:XM_044093301.2;dmel_orthologs=rna-NM_206710.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108024001;gene_biotype=protein_coding;gene_id=108024001;gene_name=LOC108024001;hog=N1.HOG0007327;model_evidence=Supporting evidence includes similarity to: 16 Proteins;product=putative vitellogenin receptor%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_044093301.2;transcript_name=XM_044093301.2
-NC_066611.1	Gnomon	exon	10610840	10611383	.	+	.	ID=exon-E00000010702;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	exon	10612333	10612752	.	+	.	ID=exon-E00000010703;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	exon	10612965	10615514	.	+	.	ID=exon-E00000010704;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	exon	10615592	10618020	.	+	.	ID=exon-E00000010705;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	exon	10618078	10618408	.	+	.	ID=exon-E00000010706;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	CDS	10611002	10611383	.	+	0	ID=cds-C00000001559;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	CDS	10612333	10612752	.	+	2	ID=cds-C00000001559;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	CDS	10612965	10615514	.	+	2	ID=cds-C00000001559;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	CDS	10615592	10618020	.	+	2	ID=cds-C00000001559;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	CDS	10618078	10618239	.	+	0	ID=cds-C00000001559;Parent=Dbiarmipes_M00000001602
-NC_066611.1	AGAT	five_prime_UTR	10610840	10611001	.	+	.	ID=five_prime_utr-F00000001420;Parent=Dbiarmipes_M00000001602
-NC_066611.1	AGAT	three_prime_UTR	10618240	10618408	.	+	.	ID=three_prime_utr-T00000001455;Parent=Dbiarmipes_M00000001602
-NC_066611.1	Gnomon	mRNA	10610840	10618408	.	+	.	ID=Dbiarmipes_M00000001603;Parent=gene-G00000001006;Name=XM_044093302.2;dbxref=GeneID:108024001 Genbank:XM_044093302.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108024001;gene_biotype=protein_coding;gene_id=108024001;gene_name=LOC108024001;model_evidence=Supporting evidence includes similarity to: 13 Proteins;product=putative vitellogenin receptor%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_044093302.2;transcript_name=XM_044093302.2
-NC_066611.1	Gnomon	exon	10610840	10611383	.	+	.	ID=exon-E00000010707;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	exon	10612333	10612752	.	+	.	ID=exon-E00000010708;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	exon	10612965	10615514	.	+	.	ID=exon-E00000010709;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	exon	10615592	10618020	.	+	.	ID=exon-E00000010710;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	exon	10618081	10618408	.	+	.	ID=exon-E00000010711;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	CDS	10611002	10611383	.	+	0	ID=cds-C00000001560;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	CDS	10612333	10612752	.	+	2	ID=cds-C00000001560;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	CDS	10612965	10615514	.	+	2	ID=cds-C00000001560;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	CDS	10615592	10618020	.	+	2	ID=cds-C00000001560;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	CDS	10618081	10618239	.	+	0	ID=cds-C00000001560;Parent=Dbiarmipes_M00000001603
-NC_066611.1	AGAT	five_prime_UTR	10610840	10611001	.	+	.	ID=five_prime_utr-F00000001421;Parent=Dbiarmipes_M00000001603
-NC_066611.1	AGAT	three_prime_UTR	10618240	10618408	.	+	.	ID=three_prime_utr-T00000001456;Parent=Dbiarmipes_M00000001603
-NC_066611.1	Gnomon	mRNA	10610840	10618408	.	+	.	ID=Dbiarmipes_M00000001604;Parent=gene-G00000001006;Name=XM_044093304.2;dbxref=GeneID:108024001 Genbank:XM_044093304.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108024001;gene_biotype=protein_coding;gene_id=108024001;gene_name=LOC108024001;model_evidence=Supporting evidence includes similarity to: 10 Proteins;product=putative vitellogenin receptor%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_044093304.2;transcript_name=XM_044093304.2
-NC_066611.1	Gnomon	exon	10610840	10611383	.	+	.	ID=exon-E00000010712;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	exon	10612333	10612752	.	+	.	ID=exon-E00000010713;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	exon	10612965	10615514	.	+	.	ID=exon-E00000010714;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	exon	10615592	10617695	.	+	.	ID=exon-E00000010715;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	exon	10617760	10618020	.	+	.	ID=exon-E00000010716;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	exon	10618078	10618408	.	+	.	ID=exon-E00000010717;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	CDS	10611002	10611383	.	+	0	ID=cds-C00000001561;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	CDS	10612333	10612752	.	+	2	ID=cds-C00000001561;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	CDS	10612965	10615514	.	+	2	ID=cds-C00000001561;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	CDS	10615592	10617695	.	+	2	ID=cds-C00000001561;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	CDS	10617760	10618020	.	+	1	ID=cds-C00000001561;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	CDS	10618078	10618243	.	+	1	ID=cds-C00000001561;Parent=Dbiarmipes_M00000001604
-NC_066611.1	AGAT	five_prime_UTR	10610840	10611001	.	+	.	ID=five_prime_utr-F00000001422;Parent=Dbiarmipes_M00000001604
-NC_066611.1	AGAT	three_prime_UTR	10618244	10618408	.	+	.	ID=three_prime_utr-T00000001457;Parent=Dbiarmipes_M00000001604
-NC_066611.1	Gnomon	mRNA	10610840	10618408	.	+	.	ID=Dbiarmipes_M00000001605;Parent=gene-G00000001006;Name=XM_044093305.2;dbxref=GeneID:108024001 Genbank:XM_044093305.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108024001;gene_biotype=protein_coding;gene_id=108024001;gene_name=LOC108024001;model_evidence=Supporting evidence includes similarity to: 10 Proteins;product=putative vitellogenin receptor%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_044093305.2;transcript_name=XM_044093305.2
-NC_066611.1	Gnomon	exon	10610840	10611383	.	+	.	ID=exon-E00000010718;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	exon	10612333	10612752	.	+	.	ID=exon-E00000010719;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	exon	10612965	10615514	.	+	.	ID=exon-E00000010720;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	exon	10615592	10617695	.	+	.	ID=exon-E00000010721;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	exon	10617760	10618020	.	+	.	ID=exon-E00000010722;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	exon	10618081	10618408	.	+	.	ID=exon-E00000010723;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	CDS	10611002	10611383	.	+	0	ID=cds-C00000001562;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	CDS	10612333	10612752	.	+	2	ID=cds-C00000001562;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	CDS	10612965	10615514	.	+	2	ID=cds-C00000001562;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	CDS	10615592	10617695	.	+	2	ID=cds-C00000001562;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	CDS	10617760	10618020	.	+	1	ID=cds-C00000001562;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	CDS	10618081	10618243	.	+	1	ID=cds-C00000001562;Parent=Dbiarmipes_M00000001605
-NC_066611.1	AGAT	five_prime_UTR	10610840	10611001	.	+	.	ID=five_prime_utr-F00000001423;Parent=Dbiarmipes_M00000001605
-NC_066611.1	AGAT	three_prime_UTR	10618244	10618408	.	+	.	ID=three_prime_utr-T00000001458;Parent=Dbiarmipes_M00000001605
-NC_066611.1	Gnomon	gene	14685479	14690226	.	-	.	ID=gene-G00000001362;Name=LOC108025689;dbxref=GeneID:108025689;description=putative ATP-dependent RNA helicase DHX57;gbkey=Gene;gene=LOC108025689;gene_biotype=protein_coding;gene_id=108025689;gene_name=LOC108025689;transcript_biotype=protein_coding;transcript_id=XP_016951711.1;transcript_name=XP_016951711.1
-NC_066611.1	Gnomon	mRNA	14685479	14690226	.	-	.	ID=Dbiarmipes_M00000002269;Parent=gene-G00000001362;Name=XM_017096222.3;dbxref=GeneID:108025689 Genbank:XM_017096222.3;dmel_orthologs=rna-NM_001298169.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108025689;gene_biotype=protein_coding;gene_id=108025689;gene_name=LOC108025689;hog=N1.HOG0007844;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=putative ATP-dependent RNA helicase DHX57;transcript_biotype=protein_coding;transcript_id=XM_017096222.3;transcript_name=XM_017096222.3
-NC_066611.1	Gnomon	exon	14685479	14686531	.	-	.	ID=exon-E00000015782;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	exon	14686589	14686790	.	-	.	ID=exon-E00000015783;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	exon	14686847	14687808	.	-	.	ID=exon-E00000015784;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	exon	14687873	14689159	.	-	.	ID=exon-E00000015785;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	exon	14689222	14690006	.	-	.	ID=exon-E00000015786;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	exon	14690085	14690226	.	-	.	ID=exon-E00000015787;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	CDS	14685966	14686531	.	-	2	ID=cds-C00000002209;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	CDS	14686589	14686790	.	-	0	ID=cds-C00000002209;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	CDS	14686847	14687808	.	-	2	ID=cds-C00000002209;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	CDS	14687873	14689159	.	-	2	ID=cds-C00000002209;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	CDS	14689222	14690006	.	-	1	ID=cds-C00000002209;Parent=Dbiarmipes_M00000002269
-NC_066611.1	Gnomon	CDS	14690085	14690152	.	-	0	ID=cds-C00000002209;Parent=Dbiarmipes_M00000002269
-NC_066611.1	AGAT	five_prime_UTR	14690153	14690226	.	-	.	ID=five_prime_utr-F00000002013;Parent=Dbiarmipes_M00000002269
-NC_066611.1	AGAT	three_prime_UTR	14685479	14685965	.	-	.	ID=three_prime_utr-T00000002062;Parent=Dbiarmipes_M00000002269
 NC_066611.1	Gnomon	gene	18217153	18224634	.	+	.	ID=gene-G00000001665;Name=LOC108023612;dbxref=GeneID:108023612;description=cytochrome P450 4g15;gbkey=Gene;gene=LOC108023612;gene_biotype=protein_coding;gene_id=108023612;gene_name=LOC108023612;transcript_biotype=protein_coding;transcript_id=XP_016948708.1;transcript_name=XP_016948708.1
 NC_066611.1	Gnomon	mRNA	18217153	18224634	.	+	.	ID=Dbiarmipes_M00000002775;Parent=gene-G00000001665;Name=XM_017093219.3;dbxref=GeneID:108023612 Genbank:XM_017093219.3;dmel_orthologs=rna-NM_132493.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023612;gene_biotype=protein_coding;gene_id=108023612;gene_name=LOC108023612;hog=N1.HOG0012222;model_evidence=Supporting evidence includes similarity to: 64 Proteins;product=cytochrome P450 4g15;transcript_biotype=protein_coding;transcript_id=XM_017093219.3;transcript_name=XM_017093219.3
 NC_066611.1	Gnomon	exon	18217153	18217830	.	+	.	ID=exon-E00000019380;Parent=Dbiarmipes_M00000002775
@@ -371,85 +259,6 @@ NC_066611.1	Gnomon	CDS	19875883	19876415	.	+	1	ID=cds-C00000002995;Parent=Dbiarm
 NC_066611.1	Gnomon	CDS	19876469	19876806	.	+	2	ID=cds-C00000002995;Parent=Dbiarmipes_M00000003079
 NC_066611.1	AGAT	five_prime_UTR	19875668	19875785	.	+	.	ID=five_prime_utr-F00000002728;Parent=Dbiarmipes_M00000003079
 NC_066611.1	AGAT	three_prime_UTR	19876807	19877043	.	+	.	ID=three_prime_utr-T00000002770;Parent=Dbiarmipes_M00000003079
-NC_066611.1	Gnomon	gene	22312404	22320326	.	+	.	ID=gene-G00000002092;Name=LOC108023341;dbxref=GeneID:108023341;description=WD repeat-containing protein 7;gbkey=Gene;gene=LOC108023341;gene_biotype=protein_coding;gene_id=108023341;gene_name=LOC108023341;transcript_biotype=protein_coding;transcript_id=XP_016948171.1;transcript_name=XP_016948171.1
-NC_066611.1	Gnomon	mRNA	22312404	22320326	.	+	.	ID=Dbiarmipes_M00000003551;Parent=gene-G00000002092;Name=XM_017092682.3;dbxref=GeneID:108023341 Genbank:XM_017092682.3;dmel_orthologs=rna-NM_130604.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023341;gene_biotype=protein_coding;gene_id=108023341;gene_name=LOC108023341;hog=N1.HOG0010065;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=WD repeat-containing protein 7;transcript_biotype=protein_coding;transcript_id=XM_017092682.3;transcript_name=XM_017092682.3
-NC_066611.1	Gnomon	exon	22312404	22313066	.	+	.	ID=exon-E00000024067;Parent=Dbiarmipes_M00000003551
-NC_066611.1	Gnomon	exon	22314136	22320326	.	+	.	ID=exon-E00000024068;Parent=Dbiarmipes_M00000003551
-NC_066611.1	Gnomon	CDS	22314276	22318856	.	+	0	ID=cds-C00000003452;Parent=Dbiarmipes_M00000003551
-NC_066611.1	AGAT	five_prime_UTR	22312404	22313066	.	+	.	ID=five_prime_utr-F00000003160;Parent=Dbiarmipes_M00000003551
-NC_066611.1	AGAT	five_prime_UTR	22314136	22314275	.	+	.	ID=five_prime_utr-F00000003160;Parent=Dbiarmipes_M00000003551
-NC_066611.1	AGAT	three_prime_UTR	22318857	22320326	.	+	.	ID=three_prime_utr-T00000003205;Parent=Dbiarmipes_M00000003551
-NC_066611.1	Gnomon	gene	22326352	22331900	.	+	.	ID=gene-G00000002096;Name=LOC108023607;dbxref=GeneID:108023607;description=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase;gbkey=Gene;gene=LOC108023607;gene_biotype=protein_coding;gene_id=108023607;gene_name=LOC108023607;transcript_biotype=protein_coding;transcript_id=XP_016948703.1;transcript_name=XP_016948703.1
-NC_066611.1	Gnomon	mRNA	22326352	22331900	.	+	.	ID=Dbiarmipes_M00000003555;Parent=gene-G00000002096;Name=XM_017093214.3;dbxref=GeneID:108023607 Genbank:XM_017093214.3;dmel_orthologs=rna-NM_130606.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023607;gene_biotype=protein_coding;gene_id=108023607;gene_name=LOC108023607;hog=N1.HOG0008785;model_evidence=Supporting evidence includes similarity to: 9 Proteins;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase;transcript_biotype=protein_coding;transcript_id=XM_017093214.3;transcript_name=XM_017093214.3
-NC_066611.1	Gnomon	exon	22326352	22327138	.	+	.	ID=exon-E00000024077;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22327765	22327951	.	+	.	ID=exon-E00000024078;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22328320	22328581	.	+	.	ID=exon-E00000024079;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22328639	22328824	.	+	.	ID=exon-E00000024080;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22328885	22329217	.	+	.	ID=exon-E00000024081;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22329633	22330509	.	+	.	ID=exon-E00000024082;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22330665	22330851	.	+	.	ID=exon-E00000024083;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22330910	22331134	.	+	.	ID=exon-E00000024084;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	exon	22331202	22331900	.	+	.	ID=exon-E00000024085;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22327025	22327138	.	+	0	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22327765	22327951	.	+	0	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22328320	22328581	.	+	2	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22328639	22328824	.	+	1	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22328885	22329217	.	+	1	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22329633	22330509	.	+	1	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22330665	22330851	.	+	0	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22330910	22331134	.	+	2	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	CDS	22331202	22331389	.	+	2	ID=cds-C00000003456;Parent=Dbiarmipes_M00000003555
-NC_066611.1	AGAT	five_prime_UTR	22326352	22327024	.	+	.	ID=five_prime_utr-F00000003162;Parent=Dbiarmipes_M00000003555
-NC_066611.1	AGAT	three_prime_UTR	22331390	22331900	.	+	.	ID=three_prime_utr-T00000003208;Parent=Dbiarmipes_M00000003555
-NC_066611.1	Gnomon	gene	22556896	22561486	.	+	.	ID=gene-G00000002134;Name=LOC108023590;dbxref=GeneID:108023590;description=chromosome-associated kinesin KIF4;gbkey=Gene;gene=LOC108023590;gene_biotype=protein_coding;gene_id=108023590;gene_name=LOC108023590;transcript_biotype=protein_coding;transcript_id=XP_016948681.1;transcript_name=XP_016948681.1
-NC_066611.1	Gnomon	mRNA	22556896	22561486	.	+	.	ID=Dbiarmipes_M00000003634;Parent=gene-G00000002134;Name=XM_017093192.3;dbxref=GeneID:108023590 Genbank:XM_017093192.3;dmel_orthologs=rna-NM_080314.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023590;gene_biotype=protein_coding;gene_id=108023590;gene_name=LOC108023590;hog=N1.HOG0005092;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=chromosome-associated kinesin KIF4;transcript_biotype=protein_coding;transcript_id=XM_017093192.3;transcript_name=XM_017093192.3
-NC_066611.1	Gnomon	exon	22556896	22557195	.	+	.	ID=exon-E00000024560;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	exon	22557262	22557941	.	+	.	ID=exon-E00000024561;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	exon	22558010	22558161	.	+	.	ID=exon-E00000024562;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	exon	22558217	22560510	.	+	.	ID=exon-E00000024563;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	exon	22560608	22561122	.	+	.	ID=exon-E00000024564;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	exon	22561183	22561486	.	+	.	ID=exon-E00000024565;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	CDS	22557262	22557941	.	+	0	ID=cds-C00000003534;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	CDS	22558010	22558161	.	+	1	ID=cds-C00000003534;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	CDS	22558217	22560510	.	+	2	ID=cds-C00000003534;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	CDS	22560608	22561122	.	+	0	ID=cds-C00000003534;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	CDS	22561183	22561228	.	+	1	ID=cds-C00000003534;Parent=Dbiarmipes_M00000003634
-NC_066611.1	AGAT	five_prime_UTR	22556896	22557195	.	+	.	ID=five_prime_utr-F00000003236;Parent=Dbiarmipes_M00000003634
-NC_066611.1	AGAT	three_prime_UTR	22561229	22561486	.	+	.	ID=three_prime_utr-T00000003282;Parent=Dbiarmipes_M00000003634
-NC_066611.1	Gnomon	gene	23348530	23363596	.	-	.	ID=gene-G00000002205;Name=LOC108023429;dbxref=GeneID:108023429;description=cubilin homolog;gbkey=Gene;gene=LOC108023429;gene_biotype=protein_coding;gene_id=108023429;gene_name=LOC108023429;transcript_biotype=protein_coding;transcript_id=XP_016948406.2;transcript_name=XP_016948406.2
-NC_066611.1	Gnomon	mRNA	23348530	23363596	.	-	.	ID=Dbiarmipes_M00000003768;Parent=gene-G00000002205;Name=XM_017092917.3;dbxref=GeneID:108023429 Genbank:XM_017092917.3;dmel_orthologs=rna-NM_167193.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023429;gene_biotype=protein_coding;gene_id=108023429;gene_name=LOC108023429;hog=N1.HOG0009146;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=cubilin homolog;transcript_biotype=protein_coding;transcript_id=XM_017092917.3;transcript_name=XM_017092917.3
-NC_066611.1	Gnomon	exon	23348530	23348873	.	-	.	ID=exon-E00000026033;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23348937	23349612	.	-	.	ID=exon-E00000026034;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23350237	23352033	.	-	.	ID=exon-E00000026035;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23352382	23352876	.	-	.	ID=exon-E00000026036;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23353098	23355445	.	-	.	ID=exon-E00000026037;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23355556	23356237	.	-	.	ID=exon-E00000026038;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23356553	23356917	.	-	.	ID=exon-E00000026039;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23357216	23357378	.	-	.	ID=exon-E00000026040;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23357442	23359172	.	-	.	ID=exon-E00000026041;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23359476	23360168	.	-	.	ID=exon-E00000026042;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23360275	23361030	.	-	.	ID=exon-E00000026043;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23361439	23362191	.	-	.	ID=exon-E00000026044;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23362515	23362698	.	-	.	ID=exon-E00000026045;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23363030	23363323	.	-	.	ID=exon-E00000026046;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	exon	23363377	23363596	.	-	.	ID=exon-E00000026047;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23348623	23348873	.	-	2	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23348937	23349612	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23350237	23352033	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23352382	23352876	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23353098	23355445	.	-	2	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23355556	23356237	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23356553	23356917	.	-	2	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23357216	23357378	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23357442	23359172	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23359476	23360168	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23360275	23361030	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23361439	23362191	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23362515	23362698	.	-	1	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23363030	23363323	.	-	1	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	Gnomon	CDS	23363377	23363468	.	-	0	ID=cds-C00000003667;Parent=Dbiarmipes_M00000003768
-NC_066611.1	AGAT	five_prime_UTR	23363469	23363596	.	-	.	ID=five_prime_utr-F00000003369;Parent=Dbiarmipes_M00000003768
-NC_066611.1	AGAT	three_prime_UTR	23348530	23348622	.	-	.	ID=three_prime_utr-T00000003412;Parent=Dbiarmipes_M00000003768
 NC_066611.1	Gnomon	gene	24423967	24427812	.	+	.	ID=gene-G00000002281;Name=LOC108027593;dbxref=GeneID:108027593;description=probable cytochrome P450 6v1;gbkey=Gene;gene=LOC108027593;gene_biotype=protein_coding;gene_id=108027593;gene_name=LOC108027593;transcript_biotype=protein_coding;transcript_id=XP_050744328.1;transcript_name=XP_050744328.1
 NC_066611.1	Gnomon	mRNA	24423967	24427812	.	+	.	ID=Dbiarmipes_M00000003917;Parent=gene-G00000002281;Name=XM_017099111.3;dbxref=GeneID:108027593 Genbank:XM_017099111.3;dmel_orthologs=rna-NM_134559.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108027593;gene_biotype=protein_coding;gene_id=108027593;gene_name=LOC108027593;hog=N1.HOG0014870;model_evidence=Supporting evidence includes similarity to: 50 Proteins;product=probable cytochrome P450 6v1%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_017099111.3;transcript_name=XM_017099111.3
 NC_066611.1	Gnomon	exon	24423967	24424033	.	+	.	ID=exon-E00000027020;Parent=Dbiarmipes_M00000003917
@@ -593,12 +402,6 @@ NC_066612.1	Gnomon	CDS	3278309	3278447	.	-	1	ID=cds-C00000004803;Parent=Dbiarmip
 NC_066612.1	Gnomon	CDS	3278501	3278694	.	-	0	ID=cds-C00000004803;Parent=Dbiarmipes_M00000004940
 NC_066612.1	AGAT	five_prime_UTR	3278695	3278729	.	-	.	ID=five_prime_utr-F00000004422;Parent=Dbiarmipes_M00000004940
 NC_066612.1	AGAT	three_prime_UTR	3276163	3276896	.	-	.	ID=three_prime_utr-T00000004478;Parent=Dbiarmipes_M00000004940
-NC_066612.1	Gnomon	gene	3394490	3396661	.	-	.	ID=gene-G00000002887;Name=LOC108029272;dbxref=GeneID:108029272;description=4'-phosphopantetheine phosphatase;gbkey=Gene;gene=LOC108029272;gene_biotype=protein_coding;gene_id=108029272;gene_name=LOC108029272;transcript_biotype=protein_coding;transcript_id=XP_016956960.1;transcript_name=XP_016956960.1
-NC_066612.1	Gnomon	mRNA	3394490	3396661	.	-	.	ID=Dbiarmipes_M00000004969;Parent=gene-G00000002887;Name=XM_017101471.3;dbxref=GeneID:108029272 Genbank:XM_017101471.3;dmel_orthologs=rna-NM_001273156.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029272;gene_biotype=protein_coding;gene_id=108029272;gene_name=LOC108029272;hog=N1.HOG0009196;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=4'-phosphopantetheine phosphatase;transcript_biotype=protein_coding;transcript_id=XM_017101471.3;transcript_name=XM_017101471.3
-NC_066612.1	Gnomon	exon	3394490	3396661	.	-	.	ID=exon-E00000034153;Parent=Dbiarmipes_M00000004969
-NC_066612.1	Gnomon	CDS	3395241	3396428	.	-	0	ID=cds-C00000004832;Parent=Dbiarmipes_M00000004969
-NC_066612.1	AGAT	five_prime_UTR	3396429	3396661	.	-	.	ID=five_prime_utr-F00000004451;Parent=Dbiarmipes_M00000004969
-NC_066612.1	AGAT	three_prime_UTR	3394490	3395240	.	-	.	ID=three_prime_utr-T00000004507;Parent=Dbiarmipes_M00000004969
 NC_066612.1	Gnomon	gene	3547749	3549866	.	+	.	ID=gene-G00000002927;Name=LOC108029241;dbxref=GeneID:108029241;description=probable cytochrome P450 309a2;gbkey=Gene;gene=LOC108029241;gene_biotype=protein_coding;gene_id=108029241;gene_name=LOC108029241;transcript_biotype=protein_coding;transcript_id=XP_016956925.1;transcript_name=XP_016956925.1
 NC_066612.1	Gnomon	mRNA	3547749	3549866	.	+	.	ID=Dbiarmipes_M00000005035;Parent=gene-G00000002927;Name=XM_017101436.3;dbxref=GeneID:108029241 Genbank:XM_017101436.3;dmel_orthologs=rna-NM_001273014.1|rna-NM_134845.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029241;gene_biotype=protein_coding;gene_id=108029241;gene_name=LOC108029241;hog=N1.HOG0003831;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=probable cytochrome P450 309a2;transcript_biotype=protein_coding;transcript_id=XM_017101436.3;transcript_name=XM_017101436.3
 NC_066612.1	Gnomon	exon	3547749	3548174	.	+	.	ID=exon-E00000034506;Parent=Dbiarmipes_M00000005035
@@ -766,14 +569,6 @@ NC_066613.1	Gnomon	CDS	9858723	9859066	.	-	2	ID=cds-C00000010846;Parent=Dbiarmip
 NC_066613.1	Gnomon	CDS	9859164	9859726	.	-	1	ID=cds-C00000010846;Parent=Dbiarmipes_M00000011126
 NC_066613.1	Gnomon	CDS	9860065	9860693	.	-	0	ID=cds-C00000010846;Parent=Dbiarmipes_M00000011126
 NC_066613.1	AGAT	three_prime_UTR	9858563	9858722	.	-	.	ID=three_prime_utr-T00000009316;Parent=Dbiarmipes_M00000011126
-NC_066613.1	Gnomon	gene	10441294	10442234	.	-	.	ID=gene-G00000007116;Name=LOC108028793;dbxref=GeneID:108028793;description=charged multivesicular body protein 1b;gbkey=Gene;gene=LOC108028793;gene_biotype=protein_coding;gene_id=108028793;gene_name=LOC108028793;transcript_biotype=protein_coding;transcript_id=XP_016956263.1;transcript_name=XP_016956263.1
-NC_066613.1	Gnomon	mRNA	10441294	10442234	.	-	.	ID=Dbiarmipes_M00000011182;Parent=gene-G00000007116;Name=XM_017100774.3;dbxref=GeneID:108028793 Genbank:XM_017100774.3;dmel_orthologs=rna-NM_001300179.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108028793;gene_biotype=protein_coding;gene_id=108028793;gene_name=LOC108028793;hog=N1.HOG0010876;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=charged multivesicular body protein 1b;transcript_biotype=protein_coding;transcript_id=XM_017100774.3;transcript_name=XM_017100774.3
-NC_066613.1	Gnomon	exon	10441294	10441979	.	-	.	ID=exon-E00000066293;Parent=Dbiarmipes_M00000011182
-NC_066613.1	Gnomon	exon	10442059	10442234	.	-	.	ID=exon-E00000066294;Parent=Dbiarmipes_M00000011182
-NC_066613.1	Gnomon	CDS	10441390	10441979	.	-	2	ID=cds-C00000010902;Parent=Dbiarmipes_M00000011182
-NC_066613.1	Gnomon	CDS	10442059	10442080	.	-	0	ID=cds-C00000010902;Parent=Dbiarmipes_M00000011182
-NC_066613.1	AGAT	five_prime_UTR	10442081	10442234	.	-	.	ID=five_prime_utr-F00000009285;Parent=Dbiarmipes_M00000011182
-NC_066613.1	AGAT	three_prime_UTR	10441294	10441389	.	-	.	ID=three_prime_utr-T00000009370;Parent=Dbiarmipes_M00000011182
 NC_066613.1	Gnomon	gene	10442737	10444747	.	-	.	ID=gene-G00000007117;Name=LOC108027981;dbxref=GeneID:108027981;description=probable cytochrome P450 12c1%2C mitochondrial;gbkey=Gene;gene=LOC108027981;gene_biotype=protein_coding;gene_id=108027981;gene_name=LOC108027981;transcript_biotype=protein_coding;transcript_id=XP_016955096.1;transcript_name=XP_016955096.1
 NC_066613.1	Gnomon	mRNA	10442737	10444747	.	-	.	ID=Dbiarmipes_M00000011183;Parent=gene-G00000007117;Name=XM_017099607.1;dbxref=GeneID:108027981 Genbank:XM_017099607.1;dmel_orthologs=rna-NM_001300180.1;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC108027981;gene_biotype=protein_coding;gene_id=108027981;gene_name=LOC108027981;hog=N1.HOG0002077;model_evidence=Supporting evidence includes similarity to: 12 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 6 bases in 4 codons%3B deleted 1 base in 1 codon;product=probable cytochrome P450 12c1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017099607.1;transcript_name=XM_017099607.1
 NC_066613.1	Gnomon	exon	10442737	10443333	.	-	.	ID=exon-E00000066295;Parent=Dbiarmipes_M00000011183
@@ -935,76 +730,6 @@ NC_066615.1	Gnomon	CDS	4231059	4231209	.	-	1	ID=cds-C00000015602;Parent=Dbiarmip
 NC_066615.1	Gnomon	CDS	4231758	4232020	.	-	0	ID=cds-C00000015602;Parent=Dbiarmipes_M00000016003
 NC_066615.1	AGAT	five_prime_UTR	4232021	4232187	.	-	.	ID=five_prime_utr-F00000013613;Parent=Dbiarmipes_M00000016003
 NC_066615.1	AGAT	three_prime_UTR	4229350	4229443	.	-	.	ID=three_prime_utr-T00000013733;Parent=Dbiarmipes_M00000016003
-NC_066615.1	Gnomon	gene	4233719	4271390	.	-	.	ID=gene-G00000009786;Name=LOC108029572;dbxref=GeneID:108029572;description=neogenin;gbkey=Gene;gene=LOC108029572;gene_biotype=protein_coding;gene_id=108029572;gene_name=LOC108029572;transcript_biotype=protein_coding;transcript_id=XP_016957420.1;transcript_name=XP_016957420.1
-NC_066615.1	Gnomon	mRNA	4233719	4271390	.	-	.	ID=Dbiarmipes_M00000016005;Parent=gene-G00000009786;Name=XM_017101931.3;dbxref=GeneID:108029572 Genbank:XM_017101931.3;dmel_orthologs=rna-NM_078992.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029572;gene_biotype=protein_coding;gene_id=108029572;gene_name=LOC108029572;hog=N1.HOG0007960;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=neogenin%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017101931.3;transcript_name=XM_017101931.3
-NC_066615.1	Gnomon	exon	4233719	4234763	.	-	.	ID=exon-E00000099005;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4234861	4234991	.	-	.	ID=exon-E00000099006;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4235648	4235828	.	-	.	ID=exon-E00000099007;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4235890	4236137	.	-	.	ID=exon-E00000099008;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4236193	4237523	.	-	.	ID=exon-E00000099009;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4237588	4237797	.	-	.	ID=exon-E00000099010;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4237863	4238145	.	-	.	ID=exon-E00000099011;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4238575	4239232	.	-	.	ID=exon-E00000099012;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4239785	4240987	.	-	.	ID=exon-E00000099013;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	exon	4270657	4271390	.	-	.	ID=exon-E00000099014;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4234534	4234763	.	-	2	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4234861	4234991	.	-	1	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4235648	4235828	.	-	2	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4235890	4236137	.	-	1	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4236193	4237523	.	-	0	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4237588	4237797	.	-	0	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4237863	4238145	.	-	1	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4238575	4239232	.	-	2	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4239785	4240987	.	-	2	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	CDS	4270657	4270753	.	-	0	ID=cds-C00000015603;Parent=Dbiarmipes_M00000016005
-NC_066615.1	AGAT	five_prime_UTR	4270754	4271390	.	-	.	ID=five_prime_utr-F00000013614;Parent=Dbiarmipes_M00000016005
-NC_066615.1	AGAT	three_prime_UTR	4233719	4234533	.	-	.	ID=three_prime_utr-T00000013734;Parent=Dbiarmipes_M00000016005
-NC_066615.1	Gnomon	mRNA	4233719	4271390	.	-	.	ID=Dbiarmipes_M00000016006;Parent=gene-G00000009786;Name=XM_017101932.3;dbxref=GeneID:108029572 Genbank:XM_017101932.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029572;gene_biotype=protein_coding;gene_id=108029572;gene_name=LOC108029572;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=neogenin%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017101932.3;transcript_name=XM_017101932.3
-NC_066615.1	Gnomon	exon	4233719	4234763	.	-	.	ID=exon-E00000099015;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4234861	4234991	.	-	.	ID=exon-E00000099016;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4235648	4235828	.	-	.	ID=exon-E00000099017;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4235890	4236137	.	-	.	ID=exon-E00000099018;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4236193	4237523	.	-	.	ID=exon-E00000099019;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4237588	4237797	.	-	.	ID=exon-E00000099020;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4237863	4238145	.	-	.	ID=exon-E00000099021;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4238575	4239205	.	-	.	ID=exon-E00000099022;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4239785	4240987	.	-	.	ID=exon-E00000099023;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	exon	4270657	4271390	.	-	.	ID=exon-E00000099024;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4234534	4234763	.	-	2	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4234861	4234991	.	-	1	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4235648	4235828	.	-	2	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4235890	4236137	.	-	1	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4236193	4237523	.	-	0	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4237588	4237797	.	-	0	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4237863	4238145	.	-	1	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4238575	4239205	.	-	2	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4239785	4240987	.	-	2	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	CDS	4270657	4270753	.	-	0	ID=cds-C00000015604;Parent=Dbiarmipes_M00000016006
-NC_066615.1	AGAT	five_prime_UTR	4270754	4271390	.	-	.	ID=five_prime_utr-F00000013615;Parent=Dbiarmipes_M00000016006
-NC_066615.1	AGAT	three_prime_UTR	4233719	4234533	.	-	.	ID=three_prime_utr-T00000013735;Parent=Dbiarmipes_M00000016006
-NC_066615.1	Gnomon	mRNA	4233719	4271390	.	-	.	ID=Dbiarmipes_M00000016007;Parent=gene-G00000009786;Name=XM_017101933.3;dbxref=GeneID:108029572 Genbank:XM_017101933.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029572;gene_biotype=protein_coding;gene_id=108029572;gene_name=LOC108029572;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=neogenin%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017101933.3;transcript_name=XM_017101933.3
-NC_066615.1	Gnomon	exon	4233719	4234763	.	-	.	ID=exon-E00000099025;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4234861	4234991	.	-	.	ID=exon-E00000099026;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4235648	4235828	.	-	.	ID=exon-E00000099027;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4235890	4236137	.	-	.	ID=exon-E00000099028;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4236193	4237523	.	-	.	ID=exon-E00000099029;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4237588	4237797	.	-	.	ID=exon-E00000099030;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4237863	4238145	.	-	.	ID=exon-E00000099031;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4238575	4238782	.	-	.	ID=exon-E00000099032;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4239785	4240987	.	-	.	ID=exon-E00000099033;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	exon	4270657	4271390	.	-	.	ID=exon-E00000099034;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4234534	4234763	.	-	2	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4234861	4234991	.	-	1	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4235648	4235828	.	-	2	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4235890	4236137	.	-	1	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4236193	4237523	.	-	0	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4237588	4237797	.	-	0	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4237863	4238145	.	-	1	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4238575	4238782	.	-	2	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4239785	4240987	.	-	2	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	Gnomon	CDS	4270657	4270753	.	-	0	ID=cds-C00000015605;Parent=Dbiarmipes_M00000016007
-NC_066615.1	AGAT	five_prime_UTR	4270754	4271390	.	-	.	ID=five_prime_utr-F00000013616;Parent=Dbiarmipes_M00000016007
-NC_066615.1	AGAT	three_prime_UTR	4233719	4234533	.	-	.	ID=three_prime_utr-T00000013736;Parent=Dbiarmipes_M00000016007
 NC_066615.1	Gnomon	gene	4856415	4860433	.	-	.	ID=gene-G00000009885;Name=LOC108029738;dbxref=GeneID:108029738;description=probable cytochrome P450 4ad1;gbkey=Gene;gene=LOC108029738;gene_biotype=protein_coding;gene_id=108029738;gene_name=LOC108029738;transcript_biotype=protein_coding;transcript_id=XP_043947719.1;transcript_name=XP_043947719.1
 NC_066615.1	Gnomon	mRNA	4856415	4858174	.	-	.	ID=Dbiarmipes_M00000016149;Parent=gene-G00000009885;Name=XM_044091785.2;dbxref=GeneID:108029738 Genbank:XM_044091785.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029738;gene_biotype=protein_coding;gene_id=108029738;gene_name=LOC108029738;model_evidence=Supporting evidence includes similarity to: 97 Proteins;product=probable cytochrome P450 4ad1%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XM_044091785.2;transcript_name=XM_044091785.2
 NC_066615.1	Gnomon	exon	4856415	4856741	.	-	.	ID=exon-E00000099729;Parent=Dbiarmipes_M00000016149
@@ -1159,22 +884,6 @@ NC_066615.1	Gnomon	exon	4998873	5000468	.	+	.	ID=exon-E00000099845;Parent=Dbiarm
 NC_066615.1	Gnomon	CDS	4998883	5000364	.	+	0	ID=cds-C00000015766;Parent=Dbiarmipes_M00000016169
 NC_066615.1	AGAT	five_prime_UTR	4998873	4998882	.	+	.	ID=five_prime_utr-F00000013762;Parent=Dbiarmipes_M00000016169
 NC_066615.1	AGAT	three_prime_UTR	5000365	5000468	.	+	.	ID=three_prime_utr-T00000013887;Parent=Dbiarmipes_M00000016169
-NC_066615.1	Gnomon	gene	5096711	5112691	.	+	.	ID=gene-G00000009916;Name=LOC108029659;dbxref=GeneID:108029659;description=protein patched;gbkey=Gene;gene=LOC108029659;gene_biotype=protein_coding;gene_id=108029659;gene_name=LOC108029659;transcript_biotype=protein_coding;transcript_id=XP_016957575.2;transcript_name=XP_016957575.2
-NC_066615.1	Gnomon	mRNA	5096711	5112691	.	+	.	ID=Dbiarmipes_M00000016187;Parent=gene-G00000009916;Name=XM_017102086.3;dbxref=GeneID:108029659 Genbank:XM_017102086.3;dmel_orthologs=rna-NM_078937.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029659;gene_biotype=protein_coding;gene_id=108029659;gene_name=LOC108029659;hog=N1.HOG0007465;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=protein patched;transcript_biotype=protein_coding;transcript_id=XM_017102086.3;transcript_name=XM_017102086.3
-NC_066615.1	Gnomon	exon	5096711	5097577	.	+	.	ID=exon-E00000099955;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	exon	5107069	5107622	.	+	.	ID=exon-E00000099956;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	exon	5108109	5110038	.	+	.	ID=exon-E00000099957;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	exon	5110213	5110420	.	+	.	ID=exon-E00000099958;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	exon	5110485	5110756	.	+	.	ID=exon-E00000099959;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	exon	5111000	5112691	.	+	.	ID=exon-E00000099960;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	CDS	5097449	5097577	.	+	0	ID=cds-C00000015783;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	CDS	5107069	5107622	.	+	0	ID=cds-C00000015783;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	CDS	5108109	5110038	.	+	1	ID=cds-C00000015783;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	CDS	5110213	5110420	.	+	0	ID=cds-C00000015783;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	CDS	5110485	5110756	.	+	2	ID=cds-C00000015783;Parent=Dbiarmipes_M00000016187
-NC_066615.1	Gnomon	CDS	5111000	5111764	.	+	0	ID=cds-C00000015783;Parent=Dbiarmipes_M00000016187
-NC_066615.1	AGAT	five_prime_UTR	5096711	5097448	.	+	.	ID=five_prime_utr-F00000013779;Parent=Dbiarmipes_M00000016187
-NC_066615.1	AGAT	three_prime_UTR	5111765	5112691	.	+	.	ID=three_prime_utr-T00000013904;Parent=Dbiarmipes_M00000016187
 NC_066615.1	Gnomon	gene	5862850	5864890	.	-	.	ID=gene-G00000010027;Name=LOC108029375;dbxref=GeneID:108029375;description=probable cytochrome P450 28a5;gbkey=Gene;gene=LOC108029375;gene_biotype=protein_coding;gene_id=108029375;gene_name=LOC108029375;transcript_biotype=protein_coding;transcript_id=XP_016957092.1;transcript_name=XP_016957092.1
 NC_066615.1	Gnomon	mRNA	5862850	5864890	.	-	.	ID=Dbiarmipes_M00000016362;Parent=gene-G00000010027;Name=XM_017101603.3;dbxref=GeneID:108029375 Genbank:XM_017101603.3;dmel_orthologs=rna-NM_135850.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108029375;gene_biotype=protein_coding;gene_id=108029375;gene_name=LOC108029375;hog=N1.HOG0003650;model_evidence=Supporting evidence includes similarity to: 18 Proteins;product=probable cytochrome P450 28a5;transcript_biotype=protein_coding;transcript_id=XM_017101603.3;transcript_name=XM_017101603.3
 NC_066615.1	Gnomon	exon	5862850	5863177	.	-	.	ID=exon-E00000101304;Parent=Dbiarmipes_M00000016362
@@ -1284,264 +993,6 @@ NC_066615.1	Gnomon	CDS	12020522	12020705	.	-	0	ID=cds-C00000017492;Parent=Dbiarm
 NC_066615.1	Gnomon	CDS	12023024	12023041	.	-	0	ID=cds-C00000017492;Parent=Dbiarmipes_M00000017941
 NC_066615.1	AGAT	five_prime_UTR	12023042	12023217	.	-	.	ID=five_prime_utr-F00000015361;Parent=Dbiarmipes_M00000017941
 NC_066615.1	AGAT	three_prime_UTR	12018708	12018788	.	-	.	ID=three_prime_utr-T00000015503;Parent=Dbiarmipes_M00000017941
-NC_066615.1	Gnomon	gene	12233826	12276539	.	+	.	ID=gene-G00000011259;Name=LOC108030328;dbxref=GeneID:108030328;description=uncharacterized LOC108030328;gbkey=Gene;gene=LOC108030328;gene_biotype=protein_coding;gene_id=108030328;gene_name=LOC108030328;transcript_biotype=protein_coding;transcript_id=XP_050743053.1;transcript_name=XP_050743053.1
-NC_066615.1	Gnomon	mRNA	12233826	12242905	.	+	.	ID=Dbiarmipes_M00000017967;Parent=gene-G00000011259;Name=XR_007763914.1;dbxref=GeneID:108030328 Genbank:XR_007763914.1;gbkey=misc_RNA;gene=LOC108030328;gene_biotype=protein_coding;gene_id=108030328;gene_name=LOC108030328;product=uncharacterized LOC108030328%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XR_007763914.1;transcript_name=XR_007763914.1
-NC_066615.1	Gnomon	exon	12233826	12234250	.	+	.	ID=exon-E00000114275;Parent=Dbiarmipes_M00000017967
-NC_066615.1	Gnomon	exon	12234462	12234736	.	+	.	ID=exon-E00000114276;Parent=Dbiarmipes_M00000017967
-NC_066615.1	Gnomon	exon	12242860	12242905	.	+	.	ID=exon-E00000114277;Parent=Dbiarmipes_M00000017967
-NC_066615.1	Gnomon	mRNA	12233826	12276539	.	+	.	ID=Dbiarmipes_M00000017968;Parent=gene-G00000011259;Name=XM_044092526.2;dbxref=GeneID:108030328 Genbank:XM_044092526.2;dmel_orthologs=rna-NM_176229.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030328;gene_biotype=protein_coding;gene_id=108030328;gene_name=LOC108030328;hog=N1.HOG0014356;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC108030328%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_044092526.2;transcript_name=XM_044092526.2
-NC_066615.1	Gnomon	exon	12233826	12234250	.	+	.	ID=exon-E00000114278;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12234462	12234736	.	+	.	ID=exon-E00000114279;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12250490	12250519	.	+	.	ID=exon-E00000114280;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12265741	12266675	.	+	.	ID=exon-E00000114281;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12268710	12269142	.	+	.	ID=exon-E00000114282;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12269901	12270116	.	+	.	ID=exon-E00000114283;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12272400	12272821	.	+	.	ID=exon-E00000114284;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12273182	12273375	.	+	.	ID=exon-E00000114285;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	exon	12273885	12276539	.	+	.	ID=exon-E00000114286;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	CDS	12266350	12266675	.	+	0	ID=cds-C00000017518;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	CDS	12268710	12269142	.	+	1	ID=cds-C00000017518;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	CDS	12269901	12270116	.	+	0	ID=cds-C00000017518;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	CDS	12272400	12272821	.	+	0	ID=cds-C00000017518;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	CDS	12273182	12273375	.	+	1	ID=cds-C00000017518;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	CDS	12273885	12274108	.	+	2	ID=cds-C00000017518;Parent=Dbiarmipes_M00000017968
-NC_066615.1	AGAT	five_prime_UTR	12233826	12234250	.	+	.	ID=five_prime_utr-F00000015385;Parent=Dbiarmipes_M00000017968
-NC_066615.1	AGAT	five_prime_UTR	12234462	12234736	.	+	.	ID=five_prime_utr-F00000015385;Parent=Dbiarmipes_M00000017968
-NC_066615.1	AGAT	five_prime_UTR	12250490	12250519	.	+	.	ID=five_prime_utr-F00000015385;Parent=Dbiarmipes_M00000017968
-NC_066615.1	AGAT	five_prime_UTR	12265741	12266349	.	+	.	ID=five_prime_utr-F00000015385;Parent=Dbiarmipes_M00000017968
-NC_066615.1	AGAT	three_prime_UTR	12274109	12276539	.	+	.	ID=three_prime_utr-T00000015529;Parent=Dbiarmipes_M00000017968
-NC_066615.1	Gnomon	mRNA	12233826	12276539	.	+	.	ID=Dbiarmipes_M00000017969;Parent=gene-G00000011259;Name=XM_044092529.2;dbxref=GeneID:108030328 Genbank:XM_044092529.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030328;gene_biotype=protein_coding;gene_id=108030328;gene_name=LOC108030328;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC108030328%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_044092529.2;transcript_name=XM_044092529.2
-NC_066615.1	Gnomon	exon	12233826	12234250	.	+	.	ID=exon-E00000114287;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12234508	12234736	.	+	.	ID=exon-E00000114288;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12250490	12250519	.	+	.	ID=exon-E00000114289;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12265741	12266675	.	+	.	ID=exon-E00000114290;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12268710	12269142	.	+	.	ID=exon-E00000114291;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12269901	12270116	.	+	.	ID=exon-E00000114292;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12272400	12272821	.	+	.	ID=exon-E00000114293;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12273182	12273375	.	+	.	ID=exon-E00000114294;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	exon	12273885	12276539	.	+	.	ID=exon-E00000114295;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	CDS	12266350	12266675	.	+	0	ID=cds-C00000017519;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	CDS	12268710	12269142	.	+	1	ID=cds-C00000017519;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	CDS	12269901	12270116	.	+	0	ID=cds-C00000017519;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	CDS	12272400	12272821	.	+	0	ID=cds-C00000017519;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	CDS	12273182	12273375	.	+	1	ID=cds-C00000017519;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	CDS	12273885	12274108	.	+	2	ID=cds-C00000017519;Parent=Dbiarmipes_M00000017969
-NC_066615.1	AGAT	five_prime_UTR	12233826	12234250	.	+	.	ID=five_prime_utr-F00000015386;Parent=Dbiarmipes_M00000017969
-NC_066615.1	AGAT	five_prime_UTR	12234508	12234736	.	+	.	ID=five_prime_utr-F00000015386;Parent=Dbiarmipes_M00000017969
-NC_066615.1	AGAT	five_prime_UTR	12250490	12250519	.	+	.	ID=five_prime_utr-F00000015386;Parent=Dbiarmipes_M00000017969
-NC_066615.1	AGAT	five_prime_UTR	12265741	12266349	.	+	.	ID=five_prime_utr-F00000015386;Parent=Dbiarmipes_M00000017969
-NC_066615.1	AGAT	three_prime_UTR	12274109	12276539	.	+	.	ID=three_prime_utr-T00000015530;Parent=Dbiarmipes_M00000017969
-NC_066615.1	Gnomon	mRNA	12233826	12276539	.	+	.	ID=Dbiarmipes_M00000017970;Parent=gene-G00000011259;Name=XM_050887095.1;dbxref=GeneID:108030328 Genbank:XM_050887095.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030328;gene_biotype=protein_coding;gene_id=108030328;gene_name=LOC108030328;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC108030328%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_050887095.1;transcript_name=XM_050887095.1
-NC_066615.1	Gnomon	exon	12233826	12234250	.	+	.	ID=exon-E00000114296;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12250490	12250519	.	+	.	ID=exon-E00000114297;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12265741	12266675	.	+	.	ID=exon-E00000114298;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12268710	12269142	.	+	.	ID=exon-E00000114299;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12269901	12270116	.	+	.	ID=exon-E00000114300;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12272400	12272821	.	+	.	ID=exon-E00000114301;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12273182	12273375	.	+	.	ID=exon-E00000114302;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	exon	12273885	12276539	.	+	.	ID=exon-E00000114303;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	CDS	12266350	12266675	.	+	0	ID=cds-C00000017520;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	CDS	12268710	12269142	.	+	1	ID=cds-C00000017520;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	CDS	12269901	12270116	.	+	0	ID=cds-C00000017520;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	CDS	12272400	12272821	.	+	0	ID=cds-C00000017520;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	CDS	12273182	12273375	.	+	1	ID=cds-C00000017520;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	CDS	12273885	12274108	.	+	2	ID=cds-C00000017520;Parent=Dbiarmipes_M00000017970
-NC_066615.1	AGAT	five_prime_UTR	12233826	12234250	.	+	.	ID=five_prime_utr-F00000015387;Parent=Dbiarmipes_M00000017970
-NC_066615.1	AGAT	five_prime_UTR	12250490	12250519	.	+	.	ID=five_prime_utr-F00000015387;Parent=Dbiarmipes_M00000017970
-NC_066615.1	AGAT	five_prime_UTR	12265741	12266349	.	+	.	ID=five_prime_utr-F00000015387;Parent=Dbiarmipes_M00000017970
-NC_066615.1	AGAT	three_prime_UTR	12274109	12276539	.	+	.	ID=three_prime_utr-T00000015531;Parent=Dbiarmipes_M00000017970
-NC_066615.1	Gnomon	mRNA	12243144	12276539	.	+	.	ID=Dbiarmipes_M00000017971;Parent=gene-G00000011259;Name=XM_050887096.1;dbxref=GeneID:108030328 Genbank:XM_050887096.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030328;gene_biotype=protein_coding;gene_id=108030328;gene_name=LOC108030328;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC108030328%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_050887096.1;transcript_name=XM_050887096.1
-NC_066615.1	Gnomon	exon	12243144	12243160	.	+	.	ID=exon-E00000114304;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12250490	12250519	.	+	.	ID=exon-E00000114305;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12265741	12266675	.	+	.	ID=exon-E00000114306;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12268710	12269142	.	+	.	ID=exon-E00000114307;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12269901	12270116	.	+	.	ID=exon-E00000114308;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12272400	12272821	.	+	.	ID=exon-E00000114309;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12273182	12273375	.	+	.	ID=exon-E00000114310;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	exon	12273885	12276539	.	+	.	ID=exon-E00000114311;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	CDS	12266350	12266675	.	+	0	ID=cds-C00000017521;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	CDS	12268710	12269142	.	+	1	ID=cds-C00000017521;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	CDS	12269901	12270116	.	+	0	ID=cds-C00000017521;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	CDS	12272400	12272821	.	+	0	ID=cds-C00000017521;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	CDS	12273182	12273375	.	+	1	ID=cds-C00000017521;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	CDS	12273885	12274108	.	+	2	ID=cds-C00000017521;Parent=Dbiarmipes_M00000017971
-NC_066615.1	AGAT	five_prime_UTR	12243144	12243160	.	+	.	ID=five_prime_utr-F00000015388;Parent=Dbiarmipes_M00000017971
-NC_066615.1	AGAT	five_prime_UTR	12250490	12250519	.	+	.	ID=five_prime_utr-F00000015388;Parent=Dbiarmipes_M00000017971
-NC_066615.1	AGAT	five_prime_UTR	12265741	12266349	.	+	.	ID=five_prime_utr-F00000015388;Parent=Dbiarmipes_M00000017971
-NC_066615.1	AGAT	three_prime_UTR	12274109	12276539	.	+	.	ID=three_prime_utr-T00000015532;Parent=Dbiarmipes_M00000017971
-NC_066615.1	Gnomon	gene	13081179	13110896	.	+	.	ID=gene-G00000011367;Name=LOC108030028;dbxref=GeneID:108030028;description=KN motif and ankyrin repeat domain-containing protein 1;gbkey=Gene;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;transcript_biotype=protein_coding;transcript_id=XP_016958061.1;transcript_name=XP_016958061.1
-NC_066615.1	Gnomon	mRNA	13081179	13110896	.	+	.	ID=Dbiarmipes_M00000018199;Parent=gene-G00000011367;Name=XM_044092431.2;dbxref=GeneID:108030028 Genbank:XM_044092431.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_044092431.2;transcript_name=XM_044092431.2
-NC_066615.1	Gnomon	exon	13081179	13081368	.	+	.	ID=exon-E00000115965;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13082917	13083345	.	+	.	ID=exon-E00000115966;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13095930	13095973	.	+	.	ID=exon-E00000115967;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13099744	13100003	.	+	.	ID=exon-E00000115968;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13100453	13100948	.	+	.	ID=exon-E00000115969;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000115970;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000115971;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000115972;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000115973;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000115974;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000115975;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000115976;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13083344	13083345	.	+	0	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13095930	13095973	.	+	1	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13099744	13100003	.	+	2	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13100453	13100948	.	+	0	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017736;Parent=Dbiarmipes_M00000018199
-NC_066615.1	AGAT	five_prime_UTR	13081179	13081368	.	+	.	ID=five_prime_utr-F00000015592;Parent=Dbiarmipes_M00000018199
-NC_066615.1	AGAT	five_prime_UTR	13082917	13083343	.	+	.	ID=five_prime_utr-F00000015592;Parent=Dbiarmipes_M00000018199
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015731;Parent=Dbiarmipes_M00000018199
-NC_066615.1	Gnomon	mRNA	13093180	13110896	.	+	.	ID=Dbiarmipes_M00000018200;Parent=gene-G00000011367;Name=XM_017102573.3;dbxref=GeneID:108030028 Genbank:XM_017102573.3;dmel_orthologs=rna-NM_001103848.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;hog=N1.HOG0011065;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017102573.3;transcript_name=XM_017102573.3
-NC_066615.1	Gnomon	exon	13093180	13093850	.	+	.	ID=exon-E00000115977;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13095930	13095973	.	+	.	ID=exon-E00000115978;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13099735	13100003	.	+	.	ID=exon-E00000115979;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13100453	13100948	.	+	.	ID=exon-E00000115980;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000115981;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000115982;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000115983;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000115984;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000115985;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000115986;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000115987;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13093714	13093850	.	+	0	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13095930	13095973	.	+	1	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13099735	13100003	.	+	2	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13100453	13100948	.	+	0	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017737;Parent=Dbiarmipes_M00000018200
-NC_066615.1	AGAT	five_prime_UTR	13093180	13093713	.	+	.	ID=five_prime_utr-F00000015593;Parent=Dbiarmipes_M00000018200
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015732;Parent=Dbiarmipes_M00000018200
-NC_066615.1	Gnomon	mRNA	13093181	13110896	.	+	.	ID=Dbiarmipes_M00000018201;Parent=gene-G00000011367;Name=XM_044092426.2;dbxref=GeneID:108030028 Genbank:XM_044092426.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_044092426.2;transcript_name=XM_044092426.2
-NC_066615.1	Gnomon	exon	13093181	13093850	.	+	.	ID=exon-E00000115988;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13095930	13095973	.	+	.	ID=exon-E00000115989;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13099744	13100003	.	+	.	ID=exon-E00000115990;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13100453	13100948	.	+	.	ID=exon-E00000115991;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000115992;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000115993;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000115994;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000115995;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000115996;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000115997;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000115998;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13093714	13093850	.	+	0	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13095930	13095973	.	+	1	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13099744	13100003	.	+	2	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13100453	13100948	.	+	0	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017738;Parent=Dbiarmipes_M00000018201
-NC_066615.1	AGAT	five_prime_UTR	13093181	13093713	.	+	.	ID=five_prime_utr-F00000015594;Parent=Dbiarmipes_M00000018201
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015733;Parent=Dbiarmipes_M00000018201
-NC_066615.1	Gnomon	mRNA	13098978	13110896	.	+	.	ID=Dbiarmipes_M00000018202;Parent=gene-G00000011367;Name=XM_050887846.1;dbxref=GeneID:108030028 Genbank:XM_050887846.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_050887846.1;transcript_name=XM_050887846.1
-NC_066615.1	Gnomon	exon	13098978	13099185	.	+	.	ID=exon-E00000115999;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13099744	13100003	.	+	.	ID=exon-E00000116000;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13100453	13100948	.	+	.	ID=exon-E00000116001;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000116002;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000116003;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000116004;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000116005;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000116006;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000116007;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000116008;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13099119	13099185	.	+	0	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13099744	13100003	.	+	2	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13100453	13100948	.	+	0	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017739;Parent=Dbiarmipes_M00000018202
-NC_066615.1	AGAT	five_prime_UTR	13098978	13099118	.	+	.	ID=five_prime_utr-F00000015595;Parent=Dbiarmipes_M00000018202
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015734;Parent=Dbiarmipes_M00000018202
-NC_066615.1	Gnomon	mRNA	13103198	13110896	.	+	.	ID=Dbiarmipes_M00000018203;Parent=gene-G00000011367;Name=XM_017102570.3;dbxref=GeneID:108030028 Genbank:XM_017102570.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X7;transcript_biotype=protein_coding;transcript_id=XM_017102570.3;transcript_name=XM_017102570.3
-NC_066615.1	Gnomon	exon	13103198	13103611	.	+	.	ID=exon-E00000116009;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000116010;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000116011;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000116012;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000116013;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000116014;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000116015;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000116016;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13103569	13103611	.	+	0	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017740;Parent=Dbiarmipes_M00000018203
-NC_066615.1	AGAT	five_prime_UTR	13103198	13103568	.	+	.	ID=five_prime_utr-F00000015596;Parent=Dbiarmipes_M00000018203
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015735;Parent=Dbiarmipes_M00000018203
-NC_066615.1	Gnomon	mRNA	13103667	13110896	.	+	.	ID=Dbiarmipes_M00000018204;Parent=gene-G00000011367;Name=XM_044092432.2;dbxref=GeneID:108030028 Genbank:XM_044092432.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XM_044092432.2;transcript_name=XM_044092432.2
-NC_066615.1	Gnomon	exon	13103667	13104062	.	+	.	ID=exon-E00000116017;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000116018;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000116019;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000116020;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000116021;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000116022;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000116023;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000116024;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13103948	13104062	.	+	0	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017741;Parent=Dbiarmipes_M00000018204
-NC_066615.1	AGAT	five_prime_UTR	13103667	13103947	.	+	.	ID=five_prime_utr-F00000015597;Parent=Dbiarmipes_M00000018204
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015736;Parent=Dbiarmipes_M00000018204
-NC_066615.1	Gnomon	mRNA	13105106	13110896	.	+	.	ID=Dbiarmipes_M00000018205;Parent=gene-G00000011367;Name=XM_017102569.3;dbxref=GeneID:108030028 Genbank:XM_017102569.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X6;transcript_biotype=protein_coding;transcript_id=XM_017102569.3;transcript_name=XM_017102569.3
-NC_066615.1	Gnomon	exon	13105106	13105299	.	+	.	ID=exon-E00000116025;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13105356	13105801	.	+	.	ID=exon-E00000116026;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13106374	13107758	.	+	.	ID=exon-E00000116027;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000116028;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000116029;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000116030;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000116031;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000116032;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13105248	13105299	.	+	0	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13105356	13105801	.	+	2	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13106374	13107758	.	+	0	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017742;Parent=Dbiarmipes_M00000018205
-NC_066615.1	AGAT	five_prime_UTR	13105106	13105247	.	+	.	ID=five_prime_utr-F00000015598;Parent=Dbiarmipes_M00000018205
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015737;Parent=Dbiarmipes_M00000018205
-NC_066615.1	Gnomon	mRNA	13108166	13110896	.	+	.	ID=Dbiarmipes_M00000018206;Parent=gene-G00000011367;Name=XM_017102572.3;dbxref=GeneID:108030028 Genbank:XM_017102572.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030028;gene_biotype=protein_coding;gene_id=108030028;gene_name=LOC108030028;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X8;transcript_biotype=protein_coding;transcript_id=XM_017102572.3;transcript_name=XM_017102572.3
-NC_066615.1	Gnomon	exon	13108166	13108364	.	+	.	ID=exon-E00000116033;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	exon	13108430	13108858	.	+	.	ID=exon-E00000116034;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	exon	13108956	13109202	.	+	.	ID=exon-E00000116035;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	exon	13109268	13109480	.	+	.	ID=exon-E00000116036;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	exon	13109596	13109796	.	+	.	ID=exon-E00000116037;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	exon	13110178	13110896	.	+	.	ID=exon-E00000116038;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	CDS	13108282	13108364	.	+	0	ID=cds-C00000017743;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	CDS	13108430	13108858	.	+	1	ID=cds-C00000017743;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	CDS	13108956	13109202	.	+	1	ID=cds-C00000017743;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	CDS	13109268	13109480	.	+	0	ID=cds-C00000017743;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	CDS	13109596	13109796	.	+	0	ID=cds-C00000017743;Parent=Dbiarmipes_M00000018206
-NC_066615.1	Gnomon	CDS	13110178	13110345	.	+	0	ID=cds-C00000017743;Parent=Dbiarmipes_M00000018206
-NC_066615.1	AGAT	five_prime_UTR	13108166	13108281	.	+	.	ID=five_prime_utr-F00000015599;Parent=Dbiarmipes_M00000018206
-NC_066615.1	AGAT	three_prime_UTR	13110346	13110896	.	+	.	ID=three_prime_utr-T00000015738;Parent=Dbiarmipes_M00000018206
 NC_066615.1	Gnomon	gene	13110504	13113249	.	-	.	ID=gene-G00000011368;Name=LOC108030022;dbxref=GeneID:108030022;description=probable cytochrome P450 317a1;gbkey=Gene;gene=LOC108030022;gene_biotype=protein_coding;gene_id=108030022;gene_name=LOC108030022;transcript_biotype=protein_coding;transcript_id=XP_050743804.1;transcript_name=XP_050743804.1
 NC_066615.1	Gnomon	mRNA	13110504	13113249	.	-	.	ID=Dbiarmipes_M00000018207;Parent=gene-G00000011368;Name=XM_050887847.1;dbxref=GeneID:108030022 Genbank:XM_050887847.1;dmel_orthologs=rna-NM_001299506.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108030022;gene_biotype=protein_coding;gene_id=108030022;gene_name=LOC108030022;hog=N1.HOG0011883;model_evidence=Supporting evidence includes similarity to: 20 Proteins;product=probable cytochrome P450 317a1;transcript_biotype=protein_coding;transcript_id=XM_050887847.1;transcript_name=XM_050887847.1
 NC_066615.1	Gnomon	exon	13110504	13113249	.	-	.	ID=exon-E00000116039;Parent=Dbiarmipes_M00000018207
@@ -1729,33 +1180,6 @@ NC_066615.1	Gnomon	CDS	15918234	15918334	.	+	1	ID=cds-C00000018431;Parent=Dbiarm
 NC_066615.1	Gnomon	CDS	15918388	15918641	.	+	2	ID=cds-C00000018431;Parent=Dbiarmipes_M00000018916
 NC_066615.1	AGAT	five_prime_UTR	15917468	15917564	.	+	.	ID=five_prime_utr-F00000016238;Parent=Dbiarmipes_M00000018916
 NC_066615.1	AGAT	three_prime_UTR	15918642	15918678	.	+	.	ID=three_prime_utr-T00000016377;Parent=Dbiarmipes_M00000018916
-NC_066615.1	Gnomon	gene	16697146	16701708	.	+	.	ID=gene-G00000011879;Name=LOC108036589;dbxref=GeneID:108036589;description=transitional endoplasmic reticulum ATPase TER94;gbkey=Gene;gene=LOC108036589;gene_biotype=protein_coding;gene_id=108036589;gene_name=LOC108036589;transcript_biotype=protein_coding;transcript_id=XP_016968334.1;transcript_name=XP_016968334.1
-NC_066615.1	Gnomon	mRNA	16697146	16701708	.	+	.	ID=Dbiarmipes_M00000019104;Parent=gene-G00000011879;Name=XM_017112848.3;dbxref=GeneID:108036589 Genbank:XM_017112848.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108036589;gene_biotype=protein_coding;gene_id=108036589;gene_name=LOC108036589;model_evidence=Supporting evidence includes similarity to: 13 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017112848.3;transcript_name=XM_017112848.3
-NC_066615.1	Gnomon	exon	16697146	16697313	.	+	.	ID=exon-E00000121939;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	exon	16698613	16698715	.	+	.	ID=exon-E00000121940;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	exon	16698804	16700840	.	+	.	ID=exon-E00000121941;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	exon	16700905	16701059	.	+	.	ID=exon-E00000121942;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	exon	16701126	16701708	.	+	.	ID=exon-E00000121943;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	CDS	16697297	16697313	.	+	0	ID=cds-C00000018615;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	CDS	16698613	16698715	.	+	1	ID=cds-C00000018615;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	CDS	16698804	16700840	.	+	0	ID=cds-C00000018615;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	CDS	16700905	16701059	.	+	0	ID=cds-C00000018615;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	CDS	16701126	16701219	.	+	1	ID=cds-C00000018615;Parent=Dbiarmipes_M00000019104
-NC_066615.1	AGAT	five_prime_UTR	16697146	16697296	.	+	.	ID=five_prime_utr-F00000016412;Parent=Dbiarmipes_M00000019104
-NC_066615.1	AGAT	three_prime_UTR	16701220	16701708	.	+	.	ID=three_prime_utr-T00000016552;Parent=Dbiarmipes_M00000019104
-NC_066615.1	Gnomon	mRNA	16698356	16701708	.	+	.	ID=Dbiarmipes_M00000019105;Parent=gene-G00000011879;Name=XM_017112845.3;dbxref=GeneID:108036589 Genbank:XM_017112845.3;dmel_orthologs=rna-NM_001103779.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108036589;gene_biotype=protein_coding;gene_id=108036589;gene_name=LOC108036589;hog=N1.HOG0009675;model_evidence=Supporting evidence includes similarity to: 11 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017112845.3;transcript_name=XM_017112845.3
-NC_066615.1	Gnomon	exon	16698356	16698549	.	+	.	ID=exon-E00000121944;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	exon	16698613	16698715	.	+	.	ID=exon-E00000121945;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	exon	16698804	16700840	.	+	.	ID=exon-E00000121946;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	exon	16700905	16701059	.	+	.	ID=exon-E00000121947;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	exon	16701126	16701708	.	+	.	ID=exon-E00000121948;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	CDS	16698434	16698549	.	+	0	ID=cds-C00000018616;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	CDS	16698613	16698715	.	+	1	ID=cds-C00000018616;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	CDS	16698804	16700840	.	+	0	ID=cds-C00000018616;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	CDS	16700905	16701059	.	+	0	ID=cds-C00000018616;Parent=Dbiarmipes_M00000019105
-NC_066615.1	Gnomon	CDS	16701126	16701219	.	+	1	ID=cds-C00000018616;Parent=Dbiarmipes_M00000019105
-NC_066615.1	AGAT	five_prime_UTR	16698356	16698433	.	+	.	ID=five_prime_utr-F00000016413;Parent=Dbiarmipes_M00000019105
-NC_066615.1	AGAT	three_prime_UTR	16701220	16701708	.	+	.	ID=three_prime_utr-T00000016553;Parent=Dbiarmipes_M00000019105
 NC_066615.1	Gnomon	gene	17485627	17498171	.	+	.	ID=gene-G00000011967;Name=LOC108036364;dbxref=GeneID:108036364;description=probable cytochrome P450 49a1;gbkey=Gene;gene=LOC108036364;gene_biotype=protein_coding;gene_id=108036364;gene_name=LOC108036364;transcript_biotype=protein_coding;transcript_id=XP_043948137.1;transcript_name=XP_043948137.1
 NC_066615.1	Gnomon	mRNA	17485627	17498171	.	+	.	ID=Dbiarmipes_M00000019310;Parent=gene-G00000011967;Name=XM_017112445.3;dbxref=GeneID:108036364 Genbank:XM_017112445.3;dmel_orthologs=rna-NM_206081.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108036364;gene_biotype=protein_coding;gene_id=108036364;gene_name=LOC108036364;hog=N1.HOG0014912;model_evidence=Supporting evidence includes similarity to: 21 Proteins;product=probable cytochrome P450 49a1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017112445.3;transcript_name=XM_017112445.3
 NC_066615.1	Gnomon	exon	17485627	17486028	.	+	.	ID=exon-E00000123288;Parent=Dbiarmipes_M00000019310
@@ -1839,28 +1263,6 @@ NC_066615.1	Gnomon	CDS	18862136	18862252	.	+	1	ID=cds-C00000019240;Parent=Dbiarm
 NC_066615.1	Gnomon	CDS	18862305	18863325	.	+	1	ID=cds-C00000019240;Parent=Dbiarmipes_M00000019742
 NC_066615.1	AGAT	five_prime_UTR	18858841	18858875	.	+	.	ID=five_prime_utr-F00000016966;Parent=Dbiarmipes_M00000019742
 NC_066615.1	AGAT	three_prime_UTR	18863326	18863412	.	+	.	ID=three_prime_utr-T00000017125;Parent=Dbiarmipes_M00000019742
-NC_066615.1	Gnomon	gene	19408123	19414612	.	+	.	ID=gene-G00000012303;Name=LOC108022608;dbxref=GeneID:108022608;description=proteasome-associated protein ECM29 homolog;gbkey=Gene;gene=LOC108022608;gene_biotype=protein_coding;gene_id=108022608;gene_name=LOC108022608;transcript_biotype=protein_coding;transcript_id=XP_016947133.1;transcript_name=XP_016947133.1
-NC_066615.1	Gnomon	mRNA	19408123	19414612	.	+	.	ID=Dbiarmipes_M00000019878;Parent=gene-G00000012303;Name=XM_017091644.3;dbxref=GeneID:108022608 Genbank:XM_017091644.3;dmel_orthologs=rna-NM_136902.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022608;gene_biotype=protein_coding;gene_id=108022608;gene_name=LOC108022608;hog=N1.HOG0011852;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=proteasome-associated protein ECM29 homolog;transcript_biotype=protein_coding;transcript_id=XM_017091644.3;transcript_name=XM_017091644.3
-NC_066615.1	Gnomon	exon	19408123	19408195	.	+	.	ID=exon-E00000126740;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19408325	19408455	.	+	.	ID=exon-E00000126741;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19408562	19409442	.	+	.	ID=exon-E00000126742;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19409500	19409985	.	+	.	ID=exon-E00000126743;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19410042	19410508	.	+	.	ID=exon-E00000126744;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19410563	19410925	.	+	.	ID=exon-E00000126745;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19410982	19411617	.	+	.	ID=exon-E00000126746;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19411678	19412909	.	+	.	ID=exon-E00000126747;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	exon	19412970	19414612	.	+	.	ID=exon-E00000126748;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19408168	19408195	.	+	0	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19408325	19408455	.	+	2	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19408562	19409442	.	+	0	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19409500	19409985	.	+	1	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19410042	19410508	.	+	1	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19410563	19410925	.	+	2	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19410982	19411617	.	+	2	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19411678	19412909	.	+	2	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	Gnomon	CDS	19412970	19414409	.	+	0	ID=cds-C00000019374;Parent=Dbiarmipes_M00000019878
-NC_066615.1	AGAT	five_prime_UTR	19408123	19408167	.	+	.	ID=five_prime_utr-F00000017083;Parent=Dbiarmipes_M00000019878
-NC_066615.1	AGAT	three_prime_UTR	19414410	19414612	.	+	.	ID=three_prime_utr-T00000017244;Parent=Dbiarmipes_M00000019878
 NC_066615.1	Gnomon	gene	19414683	19420523	.	-	.	ID=gene-G00000012304;Name=LOC108022610;dbxref=GeneID:108022610;description=uncharacterized LOC108022610;gbkey=Gene;gene=LOC108022610;gene_biotype=protein_coding;gene_id=108022610;gene_name=LOC108022610;transcript_biotype=protein_coding;transcript_id=XP_016947135.3;transcript_name=XP_016947135.3
 NC_066615.1	Gnomon	mRNA	19414683	19420523	.	-	.	ID=Dbiarmipes_M00000019879;Parent=gene-G00000012304;Name=XM_017091646.3;dbxref=GeneID:108022610 Genbank:XM_017091646.3;dmel_orthologs=rna-NM_136901.2;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC108022610;gene_biotype=protein_coding;gene_id=108022610;gene_name=LOC108022610;hog=N1.HOG0016885;model_evidence=Supporting evidence includes similarity to: 107 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 1 base in 1 codon;product=uncharacterized LOC108022610;transcript_biotype=protein_coding;transcript_id=XM_017091646.3;transcript_name=XM_017091646.3
 NC_066615.1	Gnomon	exon	19414683	19414972	.	-	.	ID=exon-E00000126749;Parent=Dbiarmipes_M00000019879
@@ -1893,15 +1295,6 @@ NC_066615.1	AUGUSTUS	CDS	19418030	19418317	1	+	0	ID=cds-C00000019376;Parent=Dbia
 NC_066615.1	AUGUSTUS	intron	19417970	19418029	1	+	.	ID=intron-I00000000644;Parent=Dbiarmipes_M00000019880
 NC_066615.1	AUGUSTUS	start_codon	19416701	19416703	.	+	0	ID=start_codon-S00000001493;Parent=Dbiarmipes_M00000019880
 NC_066615.1	AUGUSTUS	stop_codon	19418315	19418317	.	+	0	ID=stop_codon-ST00000001493;Parent=Dbiarmipes_M00000019880
-NC_066615.1	Gnomon	gene	19421711	19424077	.	-	.	ID=gene-G00000012306;Name=LOC108023028;dbxref=GeneID:108023028;description=probable methyltransferase-like protein 25;gbkey=Gene;gene=LOC108023028;gene_biotype=protein_coding;gene_id=108023028;gene_name=LOC108023028;transcript_biotype=protein_coding;transcript_id=XP_050743671.1;transcript_name=XP_050743671.1
-NC_066615.1	Gnomon	mRNA	19421711	19424077	.	-	.	ID=Dbiarmipes_M00000019881;Parent=gene-G00000012306;Name=XM_050887714.1;dbxref=GeneID:108023028 Genbank:XM_050887714.1;dmel_orthologs=Dmelanogast_M00000015120;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023028;gene_biotype=protein_coding;gene_id=108023028;gene_name=LOC108023028;hog=N1.HOG0011853;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=probable methyltransferase-like protein 25;transcript_biotype=protein_coding;transcript_id=XM_050887714.1;transcript_name=XM_050887714.1
-NC_066615.1	Gnomon	exon	19421711	19422895	.	-	.	ID=exon-E00000126761;Parent=Dbiarmipes_M00000019881
-NC_066615.1	Gnomon	exon	19423445	19423632	.	-	.	ID=exon-E00000126762;Parent=Dbiarmipes_M00000019881
-NC_066615.1	Gnomon	exon	19423693	19424077	.	-	.	ID=exon-E00000126763;Parent=Dbiarmipes_M00000019881
-NC_066615.1	Gnomon	CDS	19421987	19422895	.	-	0	ID=cds-C00000019377;Parent=Dbiarmipes_M00000019881
-NC_066615.1	Gnomon	CDS	19423445	19423632	.	-	2	ID=cds-C00000019377;Parent=Dbiarmipes_M00000019881
-NC_066615.1	Gnomon	CDS	19423693	19424077	.	-	0	ID=cds-C00000019377;Parent=Dbiarmipes_M00000019881
-NC_066615.1	AGAT	three_prime_UTR	19421711	19421986	.	-	.	ID=three_prime_utr-T00000017246;Parent=Dbiarmipes_M00000019881
 NC_066615.1	Gnomon	gene	19425391	19428346	.	+	.	ID=gene-G00000012309;Name=LOC108023004;dbxref=GeneID:108023004;description=cytochrome P450 6g1;gbkey=Gene;gene=LOC108023004;gene_biotype=protein_coding;gene_id=108023004;gene_name=LOC108023004;transcript_biotype=protein_coding;transcript_id=XP_016947724.2;transcript_name=XP_016947724.2
 NC_066615.1	Gnomon	mRNA	19425391	19428346	.	+	.	ID=Dbiarmipes_M00000019884;Parent=gene-G00000012309;Name=XM_017092235.3;dbxref=GeneID:108023004 Genbank:XM_017092235.3;dmel_orthologs=rna-NM_136899.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108023004;gene_biotype=protein_coding;gene_id=108023004;gene_name=LOC108023004;hog=N1.HOG0004804;model_evidence=Supporting evidence includes similarity to: 71 Proteins;product=cytochrome P450 6g1;transcript_biotype=protein_coding;transcript_id=XM_017092235.3;transcript_name=XM_017092235.3
 NC_066615.1	Gnomon	exon	19425391	19425568	.	+	.	ID=exon-E00000126766;Parent=Dbiarmipes_M00000019884
@@ -1914,206 +1307,6 @@ NC_066615.1	Gnomon	CDS	19427509	19427817	.	+	0	ID=cds-C00000019380;Parent=Dbiarm
 NC_066615.1	AGAT	five_prime_UTR	19425391	19425568	.	+	.	ID=five_prime_utr-F00000017086;Parent=Dbiarmipes_M00000019884
 NC_066615.1	AGAT	five_prime_UTR	19426099	19426131	.	+	.	ID=five_prime_utr-F00000017086;Parent=Dbiarmipes_M00000019884
 NC_066615.1	AGAT	three_prime_UTR	19427818	19428346	.	+	.	ID=three_prime_utr-T00000017248;Parent=Dbiarmipes_M00000019884
-NC_066615.1	Gnomon	gene	19431319	19441840	.	+	.	ID=gene-G00000012312;Name=LOC108022581;dbxref=GeneID:108022581;description=pre-mRNA cleavage complex 2 protein Pcf11;gbkey=Gene;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;transcript_biotype=protein_coding;transcript_id=XP_050743060.1;transcript_name=XP_050743060.1
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019887;Parent=gene-G00000012312;Name=XM_017091600.3;dbxref=GeneID:108022581 Genbank:XM_017091600.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017091600.3;transcript_name=XM_017091600.3
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126772;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126773;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126774;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126775;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126776;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126777;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19436649	19437201	.	+	.	ID=exon-E00000126778;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126779;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126780;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126781;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126782;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	exon	19440576	19441840	.	+	.	ID=exon-E00000126783;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19436649	19437201	.	+	2	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	CDS	19440576	19441348	.	+	2	ID=cds-C00000019383;Parent=Dbiarmipes_M00000019887
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017089;Parent=Dbiarmipes_M00000019887
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017089;Parent=Dbiarmipes_M00000019887
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017251;Parent=Dbiarmipes_M00000019887
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019888;Parent=gene-G00000012312;Name=XM_017091602.3;dbxref=GeneID:108022581 Genbank:XM_017091602.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XM_017091602.3;transcript_name=XM_017091602.3
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126784;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126785;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126786;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126787;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126788;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126789;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19436934	19437201	.	+	.	ID=exon-E00000126790;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126791;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126792;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126793;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126794;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	exon	19440576	19441840	.	+	.	ID=exon-E00000126795;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19436934	19437201	.	+	2	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	CDS	19440576	19441348	.	+	2	ID=cds-C00000019384;Parent=Dbiarmipes_M00000019888
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017090;Parent=Dbiarmipes_M00000019888
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017090;Parent=Dbiarmipes_M00000019888
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017252;Parent=Dbiarmipes_M00000019888
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019889;Parent=gene-G00000012312;Name=XM_050887099.1;dbxref=GeneID:108022581 Genbank:XM_050887099.1;dmel_orthologs=rna-NM_137155.5;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;hog=N1.HOG0012822;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_050887099.1;transcript_name=XM_050887099.1
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126796;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126797;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126798;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126799;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126800;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126801;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19436625	19437201	.	+	.	ID=exon-E00000126802;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126803;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126804;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126805;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126806;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	exon	19440576	19441840	.	+	.	ID=exon-E00000126807;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19436625	19437201	.	+	2	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	CDS	19440576	19441348	.	+	2	ID=cds-C00000019385;Parent=Dbiarmipes_M00000019889
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017091;Parent=Dbiarmipes_M00000019889
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017091;Parent=Dbiarmipes_M00000019889
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017253;Parent=Dbiarmipes_M00000019889
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019890;Parent=gene-G00000012312;Name=XM_050887100.1;dbxref=GeneID:108022581 Genbank:XM_050887100.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_050887100.1;transcript_name=XM_050887100.1
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126808;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126809;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126810;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126811;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126812;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126813;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19436919	19437201	.	+	.	ID=exon-E00000126814;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126815;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126816;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126817;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126818;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	exon	19440573	19441840	.	+	.	ID=exon-E00000126819;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19436919	19437201	.	+	2	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	CDS	19440573	19441348	.	+	2	ID=cds-C00000019386;Parent=Dbiarmipes_M00000019890
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017092;Parent=Dbiarmipes_M00000019890
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017092;Parent=Dbiarmipes_M00000019890
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017254;Parent=Dbiarmipes_M00000019890
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019891;Parent=gene-G00000012312;Name=XM_050887101.1;dbxref=GeneID:108022581 Genbank:XM_050887101.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_050887101.1;transcript_name=XM_050887101.1
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126820;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126821;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126822;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126823;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126824;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126825;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19436934	19437201	.	+	.	ID=exon-E00000126826;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126827;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126828;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126829;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126830;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	exon	19440573	19441840	.	+	.	ID=exon-E00000126831;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19436934	19437201	.	+	2	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	CDS	19440573	19441348	.	+	2	ID=cds-C00000019387;Parent=Dbiarmipes_M00000019891
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017093;Parent=Dbiarmipes_M00000019891
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017093;Parent=Dbiarmipes_M00000019891
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017255;Parent=Dbiarmipes_M00000019891
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019892;Parent=gene-G00000012312;Name=XM_050887102.1;dbxref=GeneID:108022581 Genbank:XM_050887102.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X6;transcript_biotype=protein_coding;transcript_id=XM_050887102.1;transcript_name=XM_050887102.1
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126832;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126833;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126834;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126835;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126836;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126837;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19436967	19437201	.	+	.	ID=exon-E00000126838;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126839;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126840;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126841;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126842;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	exon	19440573	19441840	.	+	.	ID=exon-E00000126843;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19436967	19437201	.	+	2	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	CDS	19440573	19441348	.	+	2	ID=cds-C00000019388;Parent=Dbiarmipes_M00000019892
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017094;Parent=Dbiarmipes_M00000019892
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017094;Parent=Dbiarmipes_M00000019892
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017256;Parent=Dbiarmipes_M00000019892
-NC_066615.1	Gnomon	mRNA	19431319	19441840	.	+	.	ID=Dbiarmipes_M00000019893;Parent=gene-G00000012312;Name=XM_050887103.1;dbxref=GeneID:108022581 Genbank:XM_050887103.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022581;gene_biotype=protein_coding;gene_id=108022581;gene_name=LOC108022581;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=pre-mRNA cleavage complex 2 protein Pcf11%2C transcript variant X7;transcript_biotype=protein_coding;transcript_id=XM_050887103.1;transcript_name=XM_050887103.1
-NC_066615.1	Gnomon	exon	19431319	19431481	.	+	.	ID=exon-E00000126844;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19432430	19432693	.	+	.	ID=exon-E00000126845;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19433741	19433866	.	+	.	ID=exon-E00000126846;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19433936	19434151	.	+	.	ID=exon-E00000126847;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19434211	19434519	.	+	.	ID=exon-E00000126848;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19434580	19435234	.	+	.	ID=exon-E00000126849;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19436970	19437201	.	+	.	ID=exon-E00000126850;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19437258	19437363	.	+	.	ID=exon-E00000126851;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19437422	19437524	.	+	.	ID=exon-E00000126852;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19437647	19439977	.	+	.	ID=exon-E00000126853;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19440033	19440503	.	+	.	ID=exon-E00000126854;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	exon	19440573	19441840	.	+	.	ID=exon-E00000126855;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19432511	19432693	.	+	0	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19433741	19433866	.	+	0	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19433936	19434151	.	+	0	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19434211	19434519	.	+	0	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19434580	19435234	.	+	0	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19436970	19437201	.	+	2	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19437258	19437363	.	+	1	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19437422	19437524	.	+	0	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19437647	19439977	.	+	2	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19440033	19440503	.	+	2	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	CDS	19440573	19441348	.	+	2	ID=cds-C00000019389;Parent=Dbiarmipes_M00000019893
-NC_066615.1	AGAT	five_prime_UTR	19431319	19431481	.	+	.	ID=five_prime_utr-F00000017095;Parent=Dbiarmipes_M00000019893
-NC_066615.1	AGAT	five_prime_UTR	19432430	19432510	.	+	.	ID=five_prime_utr-F00000017095;Parent=Dbiarmipes_M00000019893
-NC_066615.1	AGAT	three_prime_UTR	19441349	19441840	.	+	.	ID=three_prime_utr-T00000017257;Parent=Dbiarmipes_M00000019893
-NC_066615.1	Gnomon	gene	20092207	20094137	.	-	.	ID=gene-G00000012424;Name=LOC108022819;dbxref=GeneID:108022819;description=uncharacterized LOC108022819;gbkey=Gene;gene=LOC108022819;gene_biotype=protein_coding;gene_id=108022819;gene_name=LOC108022819;transcript_biotype=protein_coding;transcript_id=XP_016947449.1;transcript_name=XP_016947449.1
-NC_066615.1	Gnomon	mRNA	20092207	20094137	.	-	.	ID=Dbiarmipes_M00000020045;Parent=gene-G00000012424;Name=XM_017091960.3;dbxref=GeneID:108022819 Genbank:XM_017091960.3;dmel_orthologs=rna-NM_080264.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108022819;gene_biotype=protein_coding;gene_id=108022819;gene_name=LOC108022819;hog=N1.HOG0012542;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC108022819;transcript_biotype=protein_coding;transcript_id=XM_017091960.3;transcript_name=XM_017091960.3
-NC_066615.1	Gnomon	exon	20092207	20093340	.	-	.	ID=exon-E00000127545;Parent=Dbiarmipes_M00000020045
-NC_066615.1	Gnomon	exon	20093429	20093554	.	-	.	ID=exon-E00000127546;Parent=Dbiarmipes_M00000020045
-NC_066615.1	Gnomon	exon	20093772	20094137	.	-	.	ID=exon-E00000127547;Parent=Dbiarmipes_M00000020045
-NC_066615.1	Gnomon	CDS	20092472	20093340	.	-	2	ID=cds-C00000019535;Parent=Dbiarmipes_M00000020045
-NC_066615.1	Gnomon	CDS	20093429	20093554	.	-	2	ID=cds-C00000019535;Parent=Dbiarmipes_M00000020045
-NC_066615.1	Gnomon	CDS	20093772	20093865	.	-	0	ID=cds-C00000019535;Parent=Dbiarmipes_M00000020045
-NC_066615.1	AGAT	five_prime_UTR	20093866	20094137	.	-	.	ID=five_prime_utr-F00000017227;Parent=Dbiarmipes_M00000020045
-NC_066615.1	AGAT	three_prime_UTR	20092207	20092471	.	-	.	ID=three_prime_utr-T00000017389;Parent=Dbiarmipes_M00000020045
 NC_066615.1	Gnomon	gene	20949334	20951223	.	-	.	ID=gene-G00000012550;Name=LOC108022549;dbxref=GeneID:108022549;description=cytochrome P450 9c1;gbkey=Gene;gene=LOC108022549;gene_biotype=protein_coding;gene_id=108022549;gene_name=LOC108022549;transcript_biotype=protein_coding;transcript_id=XP_016947022.1;transcript_name=XP_016947022.1
 NC_066615.1	Gnomon	mRNA	20949334	20951223	.	-	.	ID=Dbiarmipes_M00000020231;Parent=gene-G00000012550;Name=XM_017091533.3;dbxref=GeneID:108022549 Genbank:XM_017091533.3;dmel_orthologs=rna-NM_136976.2|rna-NM_079126.3;gbkey=mRNA;gene=LOC108022549;gene_biotype=protein_coding;gene_id=108022549;gene_name=LOC108022549;hog=N1.HOG0002951;model_evidence=Supporting evidence includes similarity to: 66 Proteins;product=cytochrome P450 9c1;transcript_biotype=protein_coding;transcript_id=XM_017091533.3;transcript_name=XM_017091533.3
 NC_066615.1	Gnomon	exon	20949334	20950242	.	-	.	ID=exon-E00000128485;Parent=Dbiarmipes_M00000020231
@@ -2124,34 +1317,6 @@ NC_066615.1	Gnomon	CDS	20950349	20950883	.	-	1	ID=cds-C00000019718;Parent=Dbiarm
 NC_066615.1	Gnomon	CDS	20950944	20951122	.	-	0	ID=cds-C00000019718;Parent=Dbiarmipes_M00000020231
 NC_066615.1	AGAT	five_prime_UTR	20951123	20951223	.	-	.	ID=five_prime_utr-F00000017398;Parent=Dbiarmipes_M00000020231
 NC_066615.1	AGAT	three_prime_UTR	20949334	20949387	.	-	.	ID=three_prime_utr-T00000017564;Parent=Dbiarmipes_M00000020231
-NC_066616.1	Gnomon	gene	4149339	4153460	.	+	.	ID=gene-G00000013232;Name=LOC108032889;dbxref=GeneID:108032889;description=MMS19 nucleotide excision repair protein;gbkey=Gene;gene=LOC108032889;gene_biotype=protein_coding;gene_id=108032889;gene_name=LOC108032889;transcript_biotype=protein_coding;transcript_id=XP_016962413.1;transcript_name=XP_016962413.1
-NC_066616.1	Gnomon	mRNA	4149339	4153460	.	+	.	ID=Dbiarmipes_M00000021411;Parent=gene-G00000013232;Name=XM_017106924.3;dbxref=GeneID:108032889 Genbank:XM_017106924.3;dmel_orthologs=rna-NM_141262.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108032889;gene_biotype=protein_coding;gene_id=108032889;gene_name=LOC108032889;hog=N1.HOG0012729;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=MMS19 nucleotide excision repair protein;transcript_biotype=protein_coding;transcript_id=XM_017106924.3;transcript_name=XM_017106924.3
-NC_066616.1	Gnomon	exon	4149339	4149534	.	+	.	ID=exon-E00000137237;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	exon	4149601	4149984	.	+	.	ID=exon-E00000137238;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	exon	4150733	4151082	.	+	.	ID=exon-E00000137239;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	exon	4151141	4152586	.	+	.	ID=exon-E00000137240;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	exon	4152658	4153080	.	+	.	ID=exon-E00000137241;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	exon	4153193	4153460	.	+	.	ID=exon-E00000137242;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	CDS	4149450	4149534	.	+	0	ID=cds-C00000020859;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	CDS	4149601	4149984	.	+	2	ID=cds-C00000020859;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	CDS	4150733	4151082	.	+	2	ID=cds-C00000020859;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	CDS	4151141	4152586	.	+	0	ID=cds-C00000020859;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	CDS	4152658	4153080	.	+	0	ID=cds-C00000020859;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	CDS	4153193	4153384	.	+	0	ID=cds-C00000020859;Parent=Dbiarmipes_M00000021411
-NC_066616.1	AGAT	five_prime_UTR	4149339	4149449	.	+	.	ID=five_prime_utr-F00000018387;Parent=Dbiarmipes_M00000021411
-NC_066616.1	AGAT	three_prime_UTR	4153385	4153460	.	+	.	ID=three_prime_utr-T00000018549;Parent=Dbiarmipes_M00000021411
-NC_066616.1	Gnomon	gene	5480262	5486920	.	-	.	ID=gene-G00000013435;Name=LOC108027306;dbxref=GeneID:108027306;description=uncharacterized LOC108027306;gbkey=Gene;gene=LOC108027306;gene_biotype=protein_coding;gene_id=108027306;gene_name=LOC108027306;transcript_biotype=protein_coding;transcript_id=XP_016954188.1;transcript_name=XP_016954188.1
-NC_066616.1	Gnomon	mRNA	5480262	5486920	.	-	.	ID=Dbiarmipes_M00000021764;Parent=gene-G00000013435;Name=XM_017098699.3;dbxref=GeneID:108027306 Genbank:XM_017098699.3;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108027306;gene_biotype=protein_coding;gene_id=108027306;gene_name=LOC108027306;hog=N1.HOG0013290;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=uncharacterized LOC108027306;transcript_biotype=protein_coding;transcript_id=XM_017098699.3;transcript_name=XM_017098699.3
-NC_066616.1	Gnomon	exon	5480262	5484640	.	-	.	ID=exon-E00000139368;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	exon	5484696	5485131	.	-	.	ID=exon-E00000139369;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	exon	5485396	5485638	.	-	.	ID=exon-E00000139370;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	exon	5485705	5486920	.	-	.	ID=exon-E00000139371;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	CDS	5482232	5484640	.	-	0	ID=cds-C00000021207;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	CDS	5484696	5485131	.	-	1	ID=cds-C00000021207;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	CDS	5485396	5485638	.	-	1	ID=cds-C00000021207;Parent=Dbiarmipes_M00000021764
-NC_066616.1	Gnomon	CDS	5485705	5486471	.	-	0	ID=cds-C00000021207;Parent=Dbiarmipes_M00000021764
-NC_066616.1	AGAT	five_prime_UTR	5486472	5486920	.	-	.	ID=five_prime_utr-F00000018710;Parent=Dbiarmipes_M00000021764
-NC_066616.1	AGAT	three_prime_UTR	5480262	5482231	.	-	.	ID=three_prime_utr-T00000018872;Parent=Dbiarmipes_M00000021764
 NC_066616.1	Gnomon	gene	7835305	7838057	.	-	.	ID=gene-G00000013717;Name=LOC108027233;dbxref=GeneID:108027233;description=probable cytochrome P450 9f2;gbkey=Gene;gene=LOC108027233;gene_biotype=protein_coding;gene_id=108027233;gene_name=LOC108027233;transcript_biotype=protein_coding;transcript_id=XP_016954056.1;transcript_name=XP_016954056.1
 NC_066616.1	Gnomon	mRNA	7835305	7838057	.	-	.	ID=Dbiarmipes_M00000022243;Parent=gene-G00000013717;Name=XM_017098567.3;dbxref=GeneID:108027233 Genbank:XM_017098567.3;dmel_orthologs=rna-NM_001363930.1|rna-NM_141932.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108027233;gene_biotype=protein_coding;gene_id=108027233;gene_name=LOC108027233;hog=N1.HOG0005278;model_evidence=Supporting evidence includes similarity to: 44 Proteins;product=probable cytochrome P450 9f2;transcript_biotype=protein_coding;transcript_id=XM_017098567.3;transcript_name=XM_017098567.3
 NC_066616.1	Gnomon	exon	7835305	7835545	.	-	.	ID=exon-E00000142198;Parent=Dbiarmipes_M00000022243
@@ -2164,24 +1329,6 @@ NC_066616.1	Gnomon	CDS	7836331	7836856	.	-	1	ID=cds-C00000021680;Parent=Dbiarmip
 NC_066616.1	Gnomon	CDS	7837795	7838000	.	-	0	ID=cds-C00000021680;Parent=Dbiarmipes_M00000022243
 NC_066616.1	AGAT	five_prime_UTR	7838001	7838057	.	-	.	ID=five_prime_utr-F00000019147;Parent=Dbiarmipes_M00000022243
 NC_066616.1	AGAT	three_prime_UTR	7835305	7835378	.	-	.	ID=three_prime_utr-T00000019315;Parent=Dbiarmipes_M00000022243
-NC_066616.1	Gnomon	gene	7838163	7840926	.	-	.	ID=gene-G00000013718;Name=LOC108027232;dbxref=GeneID:108027232;description=DNA ligase 3;gbkey=Gene;gene=LOC108027232;gene_biotype=protein_coding;gene_id=108027232;gene_name=LOC108027232;transcript_biotype=protein_coding;transcript_id=XP_043951575.1;transcript_name=XP_043951575.1
-NC_066616.1	Gnomon	mRNA	7838163	7840926	.	-	.	ID=Dbiarmipes_M00000022244;Parent=gene-G00000013718;Name=XM_044095640.2;dbxref=GeneID:108027232 Genbank:XM_044095640.2;dmel_orthologs=rna-NM_141930.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108027232;gene_biotype=protein_coding;gene_id=108027232;gene_name=LOC108027232;hog=N1.HOG0007917;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=DNA ligase 3;transcript_biotype=protein_coding;transcript_id=XM_044095640.2;transcript_name=XM_044095640.2
-NC_066616.1	Gnomon	exon	7838163	7838348	.	-	.	ID=exon-E00000142202;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	exon	7838412	7839623	.	-	.	ID=exon-E00000142203;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	exon	7839681	7840473	.	-	.	ID=exon-E00000142204;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	exon	7840561	7840926	.	-	.	ID=exon-E00000142205;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	CDS	7838237	7838348	.	-	1	ID=cds-C00000021681;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	CDS	7838412	7839623	.	-	1	ID=cds-C00000021681;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	CDS	7839681	7840473	.	-	2	ID=cds-C00000021681;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	CDS	7840561	7840915	.	-	0	ID=cds-C00000021681;Parent=Dbiarmipes_M00000022244
-NC_066616.1	AGAT	five_prime_UTR	7840916	7840926	.	-	.	ID=five_prime_utr-F00000019148;Parent=Dbiarmipes_M00000022244
-NC_066616.1	AGAT	three_prime_UTR	7838163	7838236	.	-	.	ID=three_prime_utr-T00000019316;Parent=Dbiarmipes_M00000022244
-NC_066616.1	Gnomon	gene	8123792	8126084	.	-	.	ID=gene-G00000013766;Name=LOC108032085;dbxref=GeneID:108032085;description=nuclear pore complex protein Nup88;gbkey=Gene;gene=LOC108032085;gene_biotype=protein_coding;gene_id=108032085;gene_name=LOC108032085;transcript_biotype=protein_coding;transcript_id=XP_016961398.1;transcript_name=XP_016961398.1
-NC_066616.1	Gnomon	mRNA	8123792	8126084	.	-	.	ID=Dbiarmipes_M00000022309;Parent=gene-G00000013766;Name=XM_017105909.3;dbxref=GeneID:108032085 Genbank:XM_017105909.3;dmel_orthologs=rna-NM_079606.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108032085;gene_biotype=protein_coding;gene_id=108032085;gene_name=LOC108032085;hog=N1.HOG0009687;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=nuclear pore complex protein Nup88;transcript_biotype=protein_coding;transcript_id=XM_017105909.3;transcript_name=XM_017105909.3
-NC_066616.1	Gnomon	exon	8123792	8126084	.	-	.	ID=exon-E00000142485;Parent=Dbiarmipes_M00000022309
-NC_066616.1	Gnomon	CDS	8123902	8126016	.	-	0	ID=cds-C00000021745;Parent=Dbiarmipes_M00000022309
-NC_066616.1	AGAT	five_prime_UTR	8126017	8126084	.	-	.	ID=five_prime_utr-F00000019211;Parent=Dbiarmipes_M00000022309
-NC_066616.1	AGAT	three_prime_UTR	8123792	8123901	.	-	.	ID=three_prime_utr-T00000019377;Parent=Dbiarmipes_M00000022309
 NC_066616.1	Gnomon	gene	8126374	8129250	.	-	.	ID=gene-G00000013767;Name=LOC108031167;dbxref=GeneID:108031167;description=probable cytochrome P450 313a4;gbkey=Gene;gene=LOC108031167;gene_biotype=protein_coding;gene_id=108031167;gene_name=LOC108031167;transcript_biotype=protein_coding;transcript_id=XP_016959876.1;transcript_name=XP_016959876.1
 NC_066616.1	Gnomon	mRNA	8126374	8128689	.	-	.	ID=Dbiarmipes_M00000022310;Parent=gene-G00000013767;Name=XM_044091086.2;dbxref=GeneID:108031167 Genbank:XM_044091086.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031167;gene_biotype=protein_coding;gene_id=108031167;gene_name=LOC108031167;model_evidence=Supporting evidence includes similarity to: 14 Proteins;product=probable cytochrome P450 313a4%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_044091086.2;transcript_name=XM_044091086.2
 NC_066616.1	Gnomon	exon	8126374	8126626	.	-	.	ID=exon-E00000142486;Parent=Dbiarmipes_M00000022310
@@ -2213,53 +1360,6 @@ NC_066616.1	Gnomon	CDS	8128778	8128975	.	-	2	ID=cds-C00000021747;Parent=Dbiarmip
 NC_066616.1	Gnomon	CDS	8129034	8129187	.	-	0	ID=cds-C00000021747;Parent=Dbiarmipes_M00000022311
 NC_066616.1	AGAT	five_prime_UTR	8129188	8129250	.	-	.	ID=five_prime_utr-F00000019213;Parent=Dbiarmipes_M00000022311
 NC_066616.1	AGAT	three_prime_UTR	8126374	8126465	.	-	.	ID=three_prime_utr-T00000019379;Parent=Dbiarmipes_M00000022311
-NC_066616.1	Gnomon	gene	8129824	8138087	.	-	.	ID=gene-G00000013768;Name=LOC108031666;dbxref=GeneID:108031666;description=monocarboxylate transporter 10;gbkey=Gene;gene=LOC108031666;gene_biotype=protein_coding;gene_id=108031666;gene_name=LOC108031666;transcript_biotype=protein_coding;transcript_id=XP_016960792.1;transcript_name=XP_016960792.1
-NC_066616.1	Gnomon	mRNA	8129824	8136345	.	-	.	ID=Dbiarmipes_M00000022312;Parent=gene-G00000013768;Name=XM_017105304.3;dbxref=GeneID:108031666 Genbank:XM_017105304.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031666;gene_biotype=protein_coding;gene_id=108031666;gene_name=LOC108031666;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=monocarboxylate transporter 10%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017105304.3;transcript_name=XM_017105304.3
-NC_066616.1	Gnomon	exon	8129824	8130136	.	-	.	ID=exon-E00000142498;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	exon	8130727	8130831	.	-	.	ID=exon-E00000142499;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	exon	8131208	8131991	.	-	.	ID=exon-E00000142500;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	exon	8132049	8132413	.	-	.	ID=exon-E00000142501;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	exon	8135964	8136345	.	-	.	ID=exon-E00000142502;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	CDS	8130102	8130136	.	-	2	ID=cds-C00000021748;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	CDS	8130727	8130831	.	-	2	ID=cds-C00000021748;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	CDS	8131208	8131991	.	-	0	ID=cds-C00000021748;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	CDS	8132049	8132413	.	-	2	ID=cds-C00000021748;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	CDS	8135964	8136312	.	-	0	ID=cds-C00000021748;Parent=Dbiarmipes_M00000022312
-NC_066616.1	AGAT	five_prime_UTR	8136313	8136345	.	-	.	ID=five_prime_utr-F00000019214;Parent=Dbiarmipes_M00000022312
-NC_066616.1	AGAT	three_prime_UTR	8129824	8130101	.	-	.	ID=three_prime_utr-T00000019380;Parent=Dbiarmipes_M00000022312
-NC_066616.1	Gnomon	mRNA	8130228	8138087	.	-	.	ID=Dbiarmipes_M00000022313;Parent=gene-G00000013768;Name=XM_017105303.3;dbxref=GeneID:108031666 Genbank:XM_017105303.3;dmel_orthologs=rna-NM_001202284.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031666;gene_biotype=protein_coding;gene_id=108031666;gene_name=LOC108031666;hog=N1.HOG0008774;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=monocarboxylate transporter 10%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017105303.3;transcript_name=XM_017105303.3
-NC_066616.1	Gnomon	exon	8130228	8130831	.	-	.	ID=exon-E00000142503;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	exon	8131208	8131991	.	-	.	ID=exon-E00000142504;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	exon	8132049	8132413	.	-	.	ID=exon-E00000142505;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	exon	8135964	8136345	.	-	.	ID=exon-E00000142506;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	exon	8137564	8138087	.	-	.	ID=exon-E00000142507;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	CDS	8130512	8130831	.	-	2	ID=cds-C00000021749;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	CDS	8131208	8131991	.	-	0	ID=cds-C00000021749;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	CDS	8132049	8132413	.	-	2	ID=cds-C00000021749;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	CDS	8135964	8136312	.	-	0	ID=cds-C00000021749;Parent=Dbiarmipes_M00000022313
-NC_066616.1	AGAT	five_prime_UTR	8136313	8136345	.	-	.	ID=five_prime_utr-F00000019215;Parent=Dbiarmipes_M00000022313
-NC_066616.1	AGAT	five_prime_UTR	8137564	8138087	.	-	.	ID=five_prime_utr-F00000019215;Parent=Dbiarmipes_M00000022313
-NC_066616.1	AGAT	three_prime_UTR	8130228	8130511	.	-	.	ID=three_prime_utr-T00000019381;Parent=Dbiarmipes_M00000022313
-NC_066616.1	Gnomon	gene	8612051	8650074	.	+	.	ID=gene-G00000013826;Name=LOC108031673;dbxref=GeneID:108031673;description=serine-rich adhesin for platelets;gbkey=Gene;gene=LOC108031673;gene_biotype=protein_coding;gene_id=108031673;gene_name=LOC108031673;transcript_biotype=protein_coding;transcript_id=XP_016960802.1;transcript_name=XP_016960802.1
-NC_066616.1	Gnomon	mRNA	8612051	8650074	.	+	.	ID=Dbiarmipes_M00000022405;Parent=gene-G00000013826;Name=XM_017105313.3;dbxref=GeneID:108031673 Genbank:XM_017105313.3;dmel_orthologs=rna-NM_142524.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031673;gene_biotype=protein_coding;gene_id=108031673;gene_name=LOC108031673;hog=N1.HOG0008330;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=serine-rich adhesin for platelets;transcript_biotype=protein_coding;transcript_id=XM_017105313.3;transcript_name=XM_017105313.3
-NC_066616.1	Gnomon	exon	8612051	8612616	.	+	.	ID=exon-E00000143065;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8629014	8629073	.	+	.	ID=exon-E00000143066;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8641102	8644367	.	+	.	ID=exon-E00000143067;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8646865	8647539	.	+	.	ID=exon-E00000143068;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8647974	8648119	.	+	.	ID=exon-E00000143069;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8648181	8648318	.	+	.	ID=exon-E00000143070;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8648386	8649152	.	+	.	ID=exon-E00000143071;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	exon	8649220	8650074	.	+	.	ID=exon-E00000143072;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	CDS	8641160	8644367	.	+	0	ID=cds-C00000021838;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	CDS	8646865	8647539	.	+	2	ID=cds-C00000021838;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	CDS	8647974	8648119	.	+	2	ID=cds-C00000021838;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	CDS	8648181	8648318	.	+	0	ID=cds-C00000021838;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	CDS	8648386	8649152	.	+	0	ID=cds-C00000021838;Parent=Dbiarmipes_M00000022405
-NC_066616.1	Gnomon	CDS	8649220	8649631	.	+	1	ID=cds-C00000021838;Parent=Dbiarmipes_M00000022405
-NC_066616.1	AGAT	five_prime_UTR	8612051	8612616	.	+	.	ID=five_prime_utr-F00000019296;Parent=Dbiarmipes_M00000022405
-NC_066616.1	AGAT	five_prime_UTR	8629014	8629073	.	+	.	ID=five_prime_utr-F00000019296;Parent=Dbiarmipes_M00000022405
-NC_066616.1	AGAT	five_prime_UTR	8641102	8641159	.	+	.	ID=five_prime_utr-F00000019296;Parent=Dbiarmipes_M00000022405
-NC_066616.1	AGAT	three_prime_UTR	8649632	8650074	.	+	.	ID=three_prime_utr-T00000019463;Parent=Dbiarmipes_M00000022405
 NC_066616.1	Gnomon	gene	8650746	8652901	.	+	.	ID=gene-G00000013830;Name=LOC108032009;dbxref=GeneID:108032009;description=probable cytochrome P450 12a5%2C mitochondrial;gbkey=Gene;gene=LOC108032009;gene_biotype=protein_coding;gene_id=108032009;gene_name=LOC108032009;transcript_biotype=protein_coding;transcript_id=XP_016961298.1;transcript_name=XP_016961298.1
 NC_066616.1	Gnomon	mRNA	8650746	8652901	.	+	.	ID=Dbiarmipes_M00000022408;Parent=gene-G00000013830;Name=XM_017105809.3;dbxref=GeneID:108032009 Genbank:XM_017105809.3;dmel_orthologs=rna-NM_142526.4|rna-NM_142525.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108032009;gene_biotype=protein_coding;gene_id=108032009;gene_name=LOC108032009;hog=N1.HOG0002075;model_evidence=Supporting evidence includes similarity to: 32 Proteins;product=probable cytochrome P450 12a5%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017105809.3;transcript_name=XM_017105809.3
 NC_066616.1	Gnomon	exon	8650746	8650868	.	+	.	ID=exon-E00000143077;Parent=Dbiarmipes_M00000022408
@@ -2348,39 +1448,6 @@ NC_066616.1	Gnomon	CDS	10599855	10600103	.	+	2	ID=cds-C00000022189;Parent=Dbiarm
 NC_066616.1	Gnomon	CDS	10600464	10600627	.	+	2	ID=cds-C00000022189;Parent=Dbiarmipes_M00000022771
 NC_066616.1	AGAT	five_prime_UTR	10598236	10598298	.	+	.	ID=five_prime_utr-F00000019619;Parent=Dbiarmipes_M00000022771
 NC_066616.1	AGAT	three_prime_UTR	10600628	10600700	.	+	.	ID=three_prime_utr-T00000019786;Parent=Dbiarmipes_M00000022771
-NC_066616.1	Gnomon	gene	10601864	10604516	.	+	.	ID=gene-G00000014032;Name=LOC108031327;dbxref=GeneID:108031327;description=dnaJ homolog subfamily B member 12;gbkey=Gene;gene=LOC108031327;gene_biotype=protein_coding;gene_id=108031327;gene_name=LOC108031327;transcript_biotype=protein_coding;transcript_id=XP_016960067.1;transcript_name=XP_016960067.1
-NC_066616.1	Gnomon	mRNA	10601864	10604516	.	+	.	ID=Dbiarmipes_M00000022772;Parent=gene-G00000014032;Name=XM_050888975.1;dbxref=GeneID:108031327 Genbank:XM_050888975.1;dmel_orthologs=rna-NM_142071.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031327;gene_biotype=protein_coding;gene_id=108031327;gene_name=LOC108031327;hog=N1.HOG0008107;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=dnaJ homolog subfamily B member 12%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_050888975.1;transcript_name=XM_050888975.1
-NC_066616.1	Gnomon	exon	10601864	10602320	.	+	.	ID=exon-E00000146036;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	exon	10602831	10603005	.	+	.	ID=exon-E00000146037;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	exon	10603078	10603492	.	+	.	ID=exon-E00000146038;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	exon	10603566	10603678	.	+	.	ID=exon-E00000146039;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	exon	10603743	10603906	.	+	.	ID=exon-E00000146040;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	exon	10603964	10604060	.	+	.	ID=exon-E00000146041;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	exon	10604272	10604516	.	+	.	ID=exon-E00000146042;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10602188	10602320	.	+	0	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10602831	10603005	.	+	2	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10603078	10603492	.	+	1	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10603566	10603678	.	+	0	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10603743	10603906	.	+	1	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10603964	10604060	.	+	2	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	CDS	10604272	10604314	.	+	1	ID=cds-C00000022190;Parent=Dbiarmipes_M00000022772
-NC_066616.1	AGAT	five_prime_UTR	10601864	10602187	.	+	.	ID=five_prime_utr-F00000019620;Parent=Dbiarmipes_M00000022772
-NC_066616.1	AGAT	three_prime_UTR	10604315	10604516	.	+	.	ID=three_prime_utr-T00000019787;Parent=Dbiarmipes_M00000022772
-NC_066616.1	Gnomon	mRNA	10601865	10604516	.	+	.	ID=Dbiarmipes_M00000022773;Parent=gene-G00000014032;Name=XM_017104578.3;dbxref=GeneID:108031327 Genbank:XM_017104578.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031327;gene_biotype=protein_coding;gene_id=108031327;gene_name=LOC108031327;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=dnaJ homolog subfamily B member 12%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017104578.3;transcript_name=XM_017104578.3
-NC_066616.1	Gnomon	exon	10601865	10602320	.	+	.	ID=exon-E00000146043;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	exon	10602831	10603005	.	+	.	ID=exon-E00000146044;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	exon	10603078	10603492	.	+	.	ID=exon-E00000146045;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	exon	10603566	10603678	.	+	.	ID=exon-E00000146046;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	exon	10603743	10603906	.	+	.	ID=exon-E00000146047;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	exon	10603964	10604516	.	+	.	ID=exon-E00000146048;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	CDS	10602188	10602320	.	+	0	ID=cds-C00000022191;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	CDS	10602831	10603005	.	+	2	ID=cds-C00000022191;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	CDS	10603078	10603492	.	+	1	ID=cds-C00000022191;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	CDS	10603566	10603678	.	+	0	ID=cds-C00000022191;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	CDS	10603743	10603906	.	+	1	ID=cds-C00000022191;Parent=Dbiarmipes_M00000022773
-NC_066616.1	Gnomon	CDS	10603964	10604076	.	+	2	ID=cds-C00000022191;Parent=Dbiarmipes_M00000022773
-NC_066616.1	AGAT	five_prime_UTR	10601865	10602187	.	+	.	ID=five_prime_utr-F00000019621;Parent=Dbiarmipes_M00000022773
-NC_066616.1	AGAT	three_prime_UTR	10604077	10604516	.	+	.	ID=three_prime_utr-T00000019788;Parent=Dbiarmipes_M00000022773
 NC_066616.1	Gnomon	gene	13158392	13160542	.	-	.	ID=gene-G00000014399;Name=LOC108032144;dbxref=GeneID:108032144;description=probable cytochrome P450 6d4;gbkey=Gene;gene=LOC108032144;gene_biotype=protein_coding;gene_id=108032144;gene_name=LOC108032144;transcript_biotype=protein_coding;transcript_id=XP_016961473.1;transcript_name=XP_016961473.1
 NC_066616.1	Gnomon	mRNA	13158392	13160542	.	-	.	ID=Dbiarmipes_M00000023398;Parent=gene-G00000014399;Name=XM_017105984.3;dbxref=GeneID:108032144 Genbank:XM_017105984.3;dmel_orthologs=rna-NM_142825.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108032144;gene_biotype=protein_coding;gene_id=108032144;gene_name=LOC108032144;hog=N1.HOG0002015;model_evidence=Supporting evidence includes similarity to: 30 Proteins;product=probable cytochrome P450 6d4;transcript_biotype=protein_coding;transcript_id=XM_017105984.3;transcript_name=XM_017105984.3
 NC_066616.1	Gnomon	exon	13158392	13159335	.	-	.	ID=exon-E00000150145;Parent=Dbiarmipes_M00000023398
@@ -2477,26 +1544,6 @@ NC_066616.1	Gnomon	CDS	17763612	17763738	.	+	1	ID=cds-C00000023775;Parent=Dbiarm
 NC_066616.1	Gnomon	CDS	17763794	17764358	.	+	0	ID=cds-C00000023775;Parent=Dbiarmipes_M00000024392
 NC_066616.1	Gnomon	CDS	17764412	17764572	.	+	2	ID=cds-C00000023775;Parent=Dbiarmipes_M00000024392
 NC_066616.1	AGAT	three_prime_UTR	17764573	17764575	.	+	.	ID=three_prime_utr-T00000021276;Parent=Dbiarmipes_M00000024392
-NC_066616.1	Gnomon	gene	17764733	17765824	.	+	.	ID=gene-G00000014982;Name=LOC108031145;dbxref=GeneID:108031145;description=phosphoglycerate mutase 2;gbkey=Gene;gene=LOC108031145;gene_biotype=protein_coding;gene_id=108031145;gene_name=LOC108031145;transcript_biotype=protein_coding;transcript_id=XP_016959848.1;transcript_name=XP_016959848.1
-NC_066616.1	Gnomon	mRNA	17764733	17765824	.	+	.	ID=Dbiarmipes_M00000024393;Parent=gene-G00000014982;Name=XM_017104359.3;dbxref=GeneID:108031145 Genbank:XM_017104359.3;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108031145;gene_biotype=protein_coding;gene_id=108031145;gene_name=LOC108031145;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 43 Proteins;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_017104359.3;transcript_name=XM_017104359.3
-NC_066616.1	Gnomon	exon	17764733	17765824	.	+	.	ID=exon-E00000156324;Parent=Dbiarmipes_M00000024393
-NC_066616.1	Gnomon	CDS	17764827	17765687	.	+	0	ID=cds-C00000023776;Parent=Dbiarmipes_M00000024393
-NC_066616.1	AGAT	five_prime_UTR	17764733	17764826	.	+	.	ID=five_prime_utr-F00000021102;Parent=Dbiarmipes_M00000024393
-NC_066616.1	AGAT	three_prime_UTR	17765688	17765824	.	+	.	ID=three_prime_utr-T00000021277;Parent=Dbiarmipes_M00000024393
-NC_066616.1	Gnomon	gene	17994416	17998606	.	-	.	ID=gene-G00000015008;Name=LOC108031586;dbxref=GeneID:108031586;description=GRIP and coiled-coil domain-containing protein 2;gbkey=Gene;gene=LOC108031586;gene_biotype=protein_coding;gene_id=108031586;gene_name=LOC108031586;transcript_biotype=protein_coding;transcript_id=XP_016960643.1;transcript_name=XP_016960643.1
-NC_066616.1	Gnomon	mRNA	17994416	17998606	.	-	.	ID=Dbiarmipes_M00000024442;Parent=gene-G00000015008;Name=XM_017105154.3;dbxref=GeneID:108031586 Genbank:XM_017105154.3;dmel_orthologs=rna-NM_001104285.2;gbkey=mRNA;gene=LOC108031586;gene_biotype=protein_coding;gene_id=108031586;gene_name=LOC108031586;hog=N1.HOG0009596;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=GRIP and coiled-coil domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_017105154.3;transcript_name=XM_017105154.3
-NC_066616.1	Gnomon	exon	17994416	17994792	.	-	.	ID=exon-E00000156673;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	exon	17994861	17994978	.	-	.	ID=exon-E00000156674;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	exon	17995092	17998168	.	-	.	ID=exon-E00000156675;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	exon	17998241	17998340	.	-	.	ID=exon-E00000156676;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	exon	17998403	17998606	.	-	.	ID=exon-E00000156677;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	CDS	17994710	17994792	.	-	2	ID=cds-C00000023822;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	CDS	17994861	17994978	.	-	0	ID=cds-C00000023822;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	CDS	17995092	17998168	.	-	2	ID=cds-C00000023822;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	CDS	17998241	17998340	.	-	0	ID=cds-C00000023822;Parent=Dbiarmipes_M00000024442
-NC_066616.1	Gnomon	CDS	17998403	17998432	.	-	0	ID=cds-C00000023822;Parent=Dbiarmipes_M00000024442
-NC_066616.1	AGAT	five_prime_UTR	17998433	17998606	.	-	.	ID=five_prime_utr-F00000021144;Parent=Dbiarmipes_M00000024442
-NC_066616.1	AGAT	three_prime_UTR	17994416	17994709	.	-	.	ID=three_prime_utr-T00000021319;Parent=Dbiarmipes_M00000024442
 NC_066616.1	Gnomon	gene	19232874	19235345	.	-	.	ID=gene-G00000015175;Name=LOC108024902;dbxref=GeneID:108024902;description=probable cytochrome P450 304a1;gbkey=Gene;gene=LOC108024902;gene_biotype=protein_coding;gene_id=108024902;gene_name=LOC108024902;transcript_biotype=protein_coding;transcript_id=XP_016950560.1;transcript_name=XP_016950560.1
 NC_066616.1	Gnomon	mRNA	19232874	19235345	.	-	.	ID=Dbiarmipes_M00000024725;Parent=gene-G00000015175;Name=XM_017095071.3;dbxref=GeneID:108024902 Genbank:XM_017095071.3;dmel_orthologs=rna-NM_169484.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108024902;gene_biotype=protein_coding;gene_id=108024902;gene_name=LOC108024902;hog=N1.HOG0005967;model_evidence=Supporting evidence includes similarity to: 53 Proteins;product=probable cytochrome P450 304a1;transcript_biotype=protein_coding;transcript_id=XM_017095071.3;transcript_name=XM_017095071.3
 NC_066616.1	Gnomon	exon	19232874	19233402	.	-	.	ID=exon-E00000158413;Parent=Dbiarmipes_M00000024725
@@ -2509,83 +1556,6 @@ NC_066616.1	Gnomon	CDS	19234894	19235145	.	-	2	ID=cds-C00000024100;Parent=Dbiarm
 NC_066616.1	Gnomon	CDS	19235205	19235298	.	-	0	ID=cds-C00000024100;Parent=Dbiarmipes_M00000024725
 NC_066616.1	AGAT	five_prime_UTR	19235299	19235345	.	-	.	ID=five_prime_utr-F00000021404;Parent=Dbiarmipes_M00000024725
 NC_066616.1	AGAT	three_prime_UTR	19232874	19233066	.	-	.	ID=three_prime_utr-T00000021587;Parent=Dbiarmipes_M00000024725
-NC_066616.1	Gnomon	gene	20859164	20860968	.	+	.	ID=gene-G00000015315;Name=LOC108026344;dbxref=GeneID:108026344;description=phosphoglycerate mutase 1;gbkey=Gene;gene=LOC108026344;gene_biotype=protein_coding;gene_id=108026344;gene_name=LOC108026344;transcript_biotype=protein_coding;transcript_id=XP_016952738.1;transcript_name=XP_016952738.1
-NC_066616.1	Gnomon	mRNA	20859164	20860968	.	+	.	ID=Dbiarmipes_M00000024956;Parent=gene-G00000015315;Name=XM_017097249.3;dbxref=GeneID:108026344 Genbank:XM_017097249.3;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108026344;gene_biotype=protein_coding;gene_id=108026344;gene_name=LOC108026344;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 48 Proteins;product=phosphoglycerate mutase 1;transcript_biotype=protein_coding;transcript_id=XM_017097249.3;transcript_name=XM_017097249.3
-NC_066616.1	Gnomon	exon	20859164	20859372	.	+	.	ID=exon-E00000159487;Parent=Dbiarmipes_M00000024956
-NC_066616.1	Gnomon	exon	20859874	20860371	.	+	.	ID=exon-E00000159488;Parent=Dbiarmipes_M00000024956
-NC_066616.1	Gnomon	exon	20860627	20860968	.	+	.	ID=exon-E00000159489;Parent=Dbiarmipes_M00000024956
-NC_066616.1	Gnomon	CDS	20859270	20859372	.	+	0	ID=cds-C00000024323;Parent=Dbiarmipes_M00000024956
-NC_066616.1	Gnomon	CDS	20859874	20860371	.	+	2	ID=cds-C00000024323;Parent=Dbiarmipes_M00000024956
-NC_066616.1	Gnomon	CDS	20860627	20860793	.	+	2	ID=cds-C00000024323;Parent=Dbiarmipes_M00000024956
-NC_066616.1	AGAT	five_prime_UTR	20859164	20859269	.	+	.	ID=five_prime_utr-F00000021612;Parent=Dbiarmipes_M00000024956
-NC_066616.1	AGAT	three_prime_UTR	20860794	20860968	.	+	.	ID=three_prime_utr-T00000021797;Parent=Dbiarmipes_M00000024956
-NC_066616.1	Gnomon	gene	23149622	23156825	.	-	.	ID=gene-G00000015619;Name=LOC108026183;dbxref=GeneID:108026183;description=activating signal cointegrator 1 complex subunit 3;gbkey=Gene;gene=LOC108026183;gene_biotype=protein_coding;gene_id=108026183;gene_name=LOC108026183;transcript_biotype=protein_coding;transcript_id=XP_016952461.1;transcript_name=XP_016952461.1
-NC_066616.1	Gnomon	mRNA	23149622	23156825	.	-	.	ID=Dbiarmipes_M00000025439;Parent=gene-G00000015619;Name=XM_017096972.2;dbxref=GeneID:108026183 Genbank:XM_017096972.2;dmel_orthologs=rna-NM_142215.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108026183;gene_biotype=protein_coding;gene_id=108026183;gene_name=LOC108026183;hog=N1.HOG0010604;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=activating signal cointegrator 1 complex subunit 3;transcript_biotype=protein_coding;transcript_id=XM_017096972.2;transcript_name=XM_017096972.2
-NC_066616.1	Gnomon	exon	23149622	23150389	.	-	.	ID=exon-E00000162173;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	exon	23150450	23153338	.	-	.	ID=exon-E00000162174;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	exon	23153399	23153807	.	-	.	ID=exon-E00000162175;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	exon	23153866	23154841	.	-	.	ID=exon-E00000162176;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	exon	23154895	23156576	.	-	.	ID=exon-E00000162177;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	exon	23156632	23156825	.	-	.	ID=exon-E00000162178;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	CDS	23149934	23150389	.	-	0	ID=cds-C00000024798;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	CDS	23150450	23153338	.	-	0	ID=cds-C00000024798;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	CDS	23153399	23153807	.	-	1	ID=cds-C00000024798;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	CDS	23153866	23154841	.	-	2	ID=cds-C00000024798;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	CDS	23154895	23156576	.	-	1	ID=cds-C00000024798;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	CDS	23156632	23156762	.	-	0	ID=cds-C00000024798;Parent=Dbiarmipes_M00000025439
-NC_066616.1	AGAT	five_prime_UTR	23156763	23156825	.	-	.	ID=five_prime_utr-F00000022057;Parent=Dbiarmipes_M00000025439
-NC_066616.1	AGAT	three_prime_UTR	23149622	23149933	.	-	.	ID=three_prime_utr-T00000022245;Parent=Dbiarmipes_M00000025439
-NC_066616.1	Gnomon	gene	23930287	23934894	.	+	.	ID=gene-G00000015755;Name=LOC108026145;dbxref=GeneID:108026145;description=protein UBASH3A homolog;gbkey=Gene;gene=LOC108026145;gene_biotype=protein_coding;gene_id=108026145;gene_name=LOC108026145;transcript_biotype=protein_coding;transcript_id=XP_016952365.1;transcript_name=XP_016952365.1
-NC_066616.1	Gnomon	mRNA	23930287	23934894	.	+	.	ID=Dbiarmipes_M00000025649;Parent=gene-G00000015755;Name=XM_017096875.3;dbxref=GeneID:108026145 Genbank:XM_017096875.3;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108026145;gene_biotype=protein_coding;gene_id=108026145;gene_name=LOC108026145;hog=N1.HOG0007314;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=protein UBASH3A homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017096875.3;transcript_name=XM_017096875.3
-NC_066616.1	Gnomon	exon	23930287	23930553	.	+	.	ID=exon-E00000163638;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23930707	23930947	.	+	.	ID=exon-E00000163639;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23931006	23931201	.	+	.	ID=exon-E00000163640;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23931389	23931490	.	+	.	ID=exon-E00000163641;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23932030	23932199	.	+	.	ID=exon-E00000163642;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23932260	23932572	.	+	.	ID=exon-E00000163643;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23932772	23933653	.	+	.	ID=exon-E00000163644;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	exon	23933715	23934894	.	+	.	ID=exon-E00000163645;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23930441	23930553	.	+	0	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23930707	23930947	.	+	1	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23931006	23931201	.	+	0	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23931389	23931490	.	+	2	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23932030	23932199	.	+	2	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23932260	23932572	.	+	0	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23932772	23933653	.	+	2	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	CDS	23933715	23933953	.	+	2	ID=cds-C00000025005;Parent=Dbiarmipes_M00000025649
-NC_066616.1	AGAT	five_prime_UTR	23930287	23930440	.	+	.	ID=five_prime_utr-F00000022248;Parent=Dbiarmipes_M00000025649
-NC_066616.1	AGAT	three_prime_UTR	23933954	23934894	.	+	.	ID=three_prime_utr-T00000022441;Parent=Dbiarmipes_M00000025649
-NC_066616.1	Gnomon	mRNA	23930287	23934894	.	+	.	ID=Dbiarmipes_M00000025650;Parent=gene-G00000015755;Name=XM_017096876.3;dbxref=GeneID:108026145 Genbank:XM_017096876.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108026145;gene_biotype=protein_coding;gene_id=108026145;gene_name=LOC108026145;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=protein UBASH3A homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017096876.3;transcript_name=XM_017096876.3
-NC_066616.1	Gnomon	exon	23930287	23930553	.	+	.	ID=exon-E00000163646;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	exon	23930707	23930947	.	+	.	ID=exon-E00000163647;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	exon	23931006	23931201	.	+	.	ID=exon-E00000163648;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	exon	23932030	23932199	.	+	.	ID=exon-E00000163649;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	exon	23932260	23932572	.	+	.	ID=exon-E00000163650;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	exon	23932772	23933653	.	+	.	ID=exon-E00000163651;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	exon	23933715	23934894	.	+	.	ID=exon-E00000163652;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23930441	23930553	.	+	0	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23930707	23930947	.	+	1	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23931006	23931201	.	+	0	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23932030	23932199	.	+	2	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23932260	23932572	.	+	0	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23932772	23933653	.	+	2	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	CDS	23933715	23933953	.	+	2	ID=cds-C00000025006;Parent=Dbiarmipes_M00000025650
-NC_066616.1	AGAT	five_prime_UTR	23930287	23930440	.	+	.	ID=five_prime_utr-F00000022249;Parent=Dbiarmipes_M00000025650
-NC_066616.1	AGAT	three_prime_UTR	23933954	23934894	.	+	.	ID=three_prime_utr-T00000022442;Parent=Dbiarmipes_M00000025650
-NC_066616.1	Gnomon	gene	23993062	23995395	.	-	.	ID=gene-G00000015763;Name=LOC108026241;dbxref=GeneID:108026241;description=uncharacterized LOC108026241;gbkey=Gene;gene=LOC108026241;gene_biotype=protein_coding;gene_id=108026241;gene_name=LOC108026241;transcript_biotype=protein_coding;transcript_id=XP_016952567.1;transcript_name=XP_016952567.1
-NC_066616.1	Gnomon	mRNA	23993062	23995395	.	-	.	ID=Dbiarmipes_M00000025670;Parent=gene-G00000015763;Name=XM_017097078.3;dbxref=GeneID:108026241 Genbank:XM_017097078.3;dmel_orthologs=rna-NM_142939.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108026241;gene_biotype=protein_coding;gene_id=108026241;gene_name=LOC108026241;hog=N1.HOG0013320;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC108026241;transcript_biotype=protein_coding;transcript_id=XM_017097078.3;transcript_name=XM_017097078.3
-NC_066616.1	Gnomon	exon	23993062	23993672	.	-	.	ID=exon-E00000163816;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	exon	23993835	23994103	.	-	.	ID=exon-E00000163817;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	exon	23994192	23994560	.	-	.	ID=exon-E00000163818;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	exon	23994973	23995146	.	-	.	ID=exon-E00000163819;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	exon	23995230	23995395	.	-	.	ID=exon-E00000163820;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	CDS	23993403	23993672	.	-	0	ID=cds-C00000025026;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	CDS	23993835	23994103	.	-	2	ID=cds-C00000025026;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	CDS	23994192	23994560	.	-	2	ID=cds-C00000025026;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	CDS	23994973	23995146	.	-	2	ID=cds-C00000025026;Parent=Dbiarmipes_M00000025670
-NC_066616.1	Gnomon	CDS	23995230	23995263	.	-	0	ID=cds-C00000025026;Parent=Dbiarmipes_M00000025670
-NC_066616.1	AGAT	five_prime_UTR	23995264	23995395	.	-	.	ID=five_prime_utr-F00000022269;Parent=Dbiarmipes_M00000025670
-NC_066616.1	AGAT	three_prime_UTR	23993062	23993402	.	-	.	ID=three_prime_utr-T00000022462;Parent=Dbiarmipes_M00000025670
 NC_066616.1	Gnomon	gene	24458091	24459780	.	-	.	ID=gene-G00000015802;Name=LOC108024348;dbxref=GeneID:108024348;description=probable cytochrome P450 6a18;gbkey=Gene;gene=LOC108024348;gene_biotype=protein_coding;gene_id=108024348;gene_name=LOC108024348;transcript_biotype=protein_coding;transcript_id=XP_016949739.1;transcript_name=XP_016949739.1
 NC_066616.1	Gnomon	mRNA	24458091	24459780	.	-	.	ID=Dbiarmipes_M00000025740;Parent=gene-G00000015802;Name=XM_017094250.2;dbxref=GeneID:108024348 Genbank:XM_017094250.2;dmel_orthologs=rna-NM_143306.3|rna-NM_079025.5;gbkey=mRNA;gene=LOC108024348;gene_biotype=protein_coding;gene_id=108024348;gene_name=LOC108024348;hog=N1.HOG0001478;model_evidence=Supporting evidence includes similarity to: 74 Proteins;product=probable cytochrome P450 6a18;transcript_biotype=protein_coding;transcript_id=XM_017094250.2;transcript_name=XM_017094250.2
 NC_066616.1	Gnomon	exon	24458091	24458618	.	-	.	ID=exon-E00000164289;Parent=Dbiarmipes_M00000025740
@@ -2594,16 +1564,6 @@ NC_066616.1	Gnomon	CDS	24458197	24458618	.	-	2	ID=cds-C00000025096;Parent=Dbiarm
 NC_066616.1	Gnomon	CDS	24458674	24459775	.	-	0	ID=cds-C00000025096;Parent=Dbiarmipes_M00000025740
 NC_066616.1	AGAT	five_prime_UTR	24459776	24459780	.	-	.	ID=five_prime_utr-F00000022332;Parent=Dbiarmipes_M00000025740
 NC_066616.1	AGAT	three_prime_UTR	24458091	24458196	.	-	.	ID=three_prime_utr-T00000022526;Parent=Dbiarmipes_M00000025740
-NC_066616.1	Gnomon	gene	26365521	26367624	.	+	.	ID=gene-G00000015960;Name=LOC108024754;dbxref=GeneID:108024754;description=exonuclease 3'-5' domain-containing protein 2;gbkey=Gene;gene=LOC108024754;gene_biotype=protein_coding;gene_id=108024754;gene_name=LOC108024754;transcript_biotype=protein_coding;transcript_id=XP_016950352.1;transcript_name=XP_016950352.1
-NC_066616.1	Gnomon	mRNA	26365521	26367624	.	+	.	ID=Dbiarmipes_M00000025994;Parent=gene-G00000015960;Name=XM_017094863.3;dbxref=GeneID:108024754 Genbank:XM_017094863.3;dmel_orthologs=rna-NM_001260119.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108024754;gene_biotype=protein_coding;gene_id=108024754;gene_name=LOC108024754;hog=N1.HOG0009819;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=exonuclease 3'-5' domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_017094863.3;transcript_name=XM_017094863.3
-NC_066616.1	Gnomon	exon	26365521	26365756	.	+	.	ID=exon-E00000165811;Parent=Dbiarmipes_M00000025994
-NC_066616.1	Gnomon	exon	26365816	26366931	.	+	.	ID=exon-E00000165812;Parent=Dbiarmipes_M00000025994
-NC_066616.1	Gnomon	exon	26367140	26367624	.	+	.	ID=exon-E00000165813;Parent=Dbiarmipes_M00000025994
-NC_066616.1	Gnomon	CDS	26365542	26365756	.	+	0	ID=cds-C00000025348;Parent=Dbiarmipes_M00000025994
-NC_066616.1	Gnomon	CDS	26365816	26366931	.	+	1	ID=cds-C00000025348;Parent=Dbiarmipes_M00000025994
-NC_066616.1	Gnomon	CDS	26367140	26367548	.	+	1	ID=cds-C00000025348;Parent=Dbiarmipes_M00000025994
-NC_066616.1	AGAT	five_prime_UTR	26365521	26365541	.	+	.	ID=five_prime_utr-F00000022552;Parent=Dbiarmipes_M00000025994
-NC_066616.1	AGAT	three_prime_UTR	26367549	26367624	.	+	.	ID=three_prime_utr-T00000022748;Parent=Dbiarmipes_M00000025994
 NC_066616.1	Gnomon	gene	29238933	29241586	.	-	.	ID=gene-G00000016330;Name=LOC108025440;dbxref=GeneID:108025440;description=cytochrome P450 315a1%2C mitochondrial;gbkey=Gene;gene=LOC108025440;gene_biotype=protein_coding;gene_id=108025440;gene_name=LOC108025440;transcript_biotype=protein_coding;transcript_id=XP_016951424.1;transcript_name=XP_016951424.1
 NC_066616.1	Gnomon	mRNA	29238933	29241586	.	-	.	ID=Dbiarmipes_M00000026579;Parent=gene-G00000016330;Name=XM_017095935.3;dbxref=GeneID:108025440 Genbank:XM_017095935.3;dmel_orthologs=rna-NM_141866.2;gbkey=mRNA;gene=LOC108025440;gene_biotype=protein_coding;gene_id=108025440;gene_name=LOC108025440;hog=N1.HOG0014015;model_evidence=Supporting evidence includes similarity to: 36 Proteins;product=cytochrome P450 315a1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017095935.3;transcript_name=XM_017095935.3
 NC_066616.1	Gnomon	exon	29238933	29239253	.	-	.	ID=exon-E00000169494;Parent=Dbiarmipes_M00000026579

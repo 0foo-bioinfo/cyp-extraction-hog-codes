@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Step 4: true-hog, the HOG GFFs with only the genes whose HOG is pure
-(hog_status = 'pure'; the false_hog and mixed genes are left out).
+"""Step 4: the final HOG cypome, step 3's GFFs with only the genes whose HOG is
+pure (hog_status = 'pure'; the false_hog and mixed genes are left out).
 
-  in   results/hog_genes/<STEM>.tsv (this repo), /fly-data/<STEM>/cypome-hog/<STEM>.gff
-  out  /fly-data/<STEM>/cypome-hog/true-hog/<STEM>.gff
+  in   results/hog_genes/<STEM>.tsv, results/unfiltered_hog_gff/<STEM>.gff (this repo)
+  out  /fly-data/<STEM>/cypome-hog/<STEM>.gff
        results/true_hog_genes/<STEM>.tsv, results/cypome-true-hog-summary.tsv (this repo)
 
 Each gene's lines (gene + everything below it) are copied verbatim.
@@ -28,8 +28,8 @@ def attrs(col9):
 def main():
     summary, tot = [], 0
     os.makedirs(f"{RESULTS}/true_hog_genes", exist_ok=True)
-    for stem in sorted(d for d in os.listdir(FLY) if os.path.isfile(f"{FLY}/{d}/cypome-hog/{d}.gff")):
-        src, out_dir = f"{FLY}/{stem}/cypome-hog", f"{FLY}/{stem}/cypome-hog/true-hog"
+    for stem in sorted(f[:-len(".gff")] for f in os.listdir(f"{RESULTS}/unfiltered_hog_gff")):
+        src, out_dir = f"{RESULTS}/unfiltered_hog_gff", f"{FLY}/{stem}/cypome-hog"
         os.makedirs(out_dir, exist_ok=True)
         rows = list(csv.DictReader(open(f"{RESULTS}/hog_genes/{stem}.tsv"), delimiter="\t"))
         keep_rows = [r for r in rows if r["hog_status"] == "pure"]
@@ -69,7 +69,7 @@ def main():
     with open(f"{RESULTS}/cypome-true-hog-summary.tsv", "w") as f:
         f.write("stem\thog_mrnas\tpure_genes\tgenes_gff\n")
         f.writelines("\t".join(map(str, s)) + "\n" for s in summary)
-    print(f"{len(summary)} GFFs, {tot:,} pure-HOG genes -> {FLY}/<STEM>/cypome-hog/true-hog")
+    print(f"{len(summary)} GFFs, {tot:,} pure-HOG genes -> {FLY}/<STEM>/cypome-hog")
 
 
 if __name__ == "__main__":

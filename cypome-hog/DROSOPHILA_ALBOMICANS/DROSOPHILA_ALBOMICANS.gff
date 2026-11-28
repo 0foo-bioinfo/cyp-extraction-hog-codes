@@ -1,20 +1,4 @@
 ##gff-version 3
-NC_047627.2	Gnomon	gene	9229161	9233631	.	-	.	ID=gene-G00000000664;Name=LOC117574289;dbxref=GeneID:117574289;description=chromosome-associated kinesin KIF4;gbkey=Gene;gene=LOC117574289;gene_biotype=protein_coding;gene_id=117574289;gene_name=LOC117574289;transcript_biotype=protein_coding;transcript_id=XP_034113944.1;transcript_name=XP_034113944.1
-NC_047627.2	Gnomon	mRNA	9229161	9233631	.	-	.	ID=Dalbomicans_M00000001115;Parent=gene-G00000000664;Name=XM_034258053.2;dbxref=GeneID:117574289 Genbank:XM_034258053.2;dmel_orthologs=rna-NM_080314.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574289;gene_biotype=protein_coding;gene_id=117574289;gene_name=LOC117574289;hog=N1.HOG0005092;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=chromosome-associated kinesin KIF4;transcript_biotype=protein_coding;transcript_id=XM_034258053.2;transcript_name=XM_034258053.2
-NC_047627.2	Gnomon	exon	9229161	9229571	.	-	.	ID=exon-E00000006552;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	exon	9229637	9230953	.	-	.	ID=exon-E00000006553;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	exon	9231027	9232425	.	-	.	ID=exon-E00000006554;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	exon	9232492	9232643	.	-	.	ID=exon-E00000006555;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	exon	9232707	9233403	.	-	.	ID=exon-E00000006556;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	exon	9233466	9233631	.	-	.	ID=exon-E00000006557;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	CDS	9229517	9229571	.	-	1	ID=cds-C00000001084;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	CDS	9229637	9230953	.	-	1	ID=cds-C00000001084;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	CDS	9231027	9232425	.	-	2	ID=cds-C00000001084;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	CDS	9232492	9232643	.	-	1	ID=cds-C00000001084;Parent=Dalbomicans_M00000001115
-NC_047627.2	Gnomon	CDS	9232707	9233374	.	-	0	ID=cds-C00000001084;Parent=Dalbomicans_M00000001115
-NC_047627.2	AGAT	five_prime_UTR	9233375	9233403	.	-	.	ID=five_prime_utr-F00000000951;Parent=Dalbomicans_M00000001115
-NC_047627.2	AGAT	five_prime_UTR	9233466	9233631	.	-	.	ID=five_prime_utr-F00000000951;Parent=Dalbomicans_M00000001115
-NC_047627.2	AGAT	three_prime_UTR	9229161	9229516	.	-	.	ID=three_prime_utr-T00000000946;Parent=Dalbomicans_M00000001115
 NC_047627.2	Gnomon	gene	9235317	9237143	.	-	.	ID=gene-G00000000666;Name=LOC117576882;dbxref=GeneID:117576882;description=probable cytochrome P450 311a1;gbkey=Gene;gene=LOC117576882;gene_biotype=protein_coding;gene_id=117576882;gene_name=LOC117576882;transcript_biotype=protein_coding;transcript_id=XP_034117888.1;transcript_name=XP_034117888.1
 NC_047627.2	Gnomon	mRNA	9235317	9237143	.	-	.	ID=Dalbomicans_M00000001117;Parent=gene-G00000000666;Name=XM_034261997.2;dbxref=GeneID:117576882 Genbank:XM_034261997.2;dmel_orthologs=rna-NM_132552.3;gbkey=mRNA;gene=LOC117576882;gene_biotype=protein_coding;gene_id=117576882;gene_name=LOC117576882;hog=N1.HOG0013650;model_evidence=Supporting evidence includes similarity to: 56 Proteins;product=probable cytochrome P450 311a1;transcript_biotype=protein_coding;transcript_id=XM_034261997.2;transcript_name=XM_034261997.2
 NC_047627.2	Gnomon	exon	9235317	9235987	.	-	.	ID=exon-E00000006559;Parent=Dalbomicans_M00000001117
@@ -90,39 +74,6 @@ NC_047627.2	Gnomon	CDS	12228135	12228599	.	+	1	ID=cds-C00000001561;Parent=Dalbom
 NC_047627.2	Gnomon	CDS	12228669	12228954	.	+	1	ID=cds-C00000001561;Parent=Dalbomicans_M00000001604
 NC_047627.2	AGAT	five_prime_UTR	12220460	12220522	.	+	.	ID=five_prime_utr-F00000001381;Parent=Dalbomicans_M00000001604
 NC_047627.2	AGAT	three_prime_UTR	12228955	12228985	.	+	.	ID=three_prime_utr-T00000001352;Parent=Dalbomicans_M00000001604
-NC_047627.2	Gnomon	gene	13027390	13034941	.	-	.	ID=gene-G00000000980;Name=LOC117567505;dbxref=GeneID:117567505;description=putative vitellogenin receptor;gbkey=Gene;gene=LOC117567505;gene_biotype=protein_coding;gene_id=117567505;gene_name=LOC117567505;transcript_biotype=protein_coding;transcript_id=XP_034103431.1;transcript_name=XP_034103431.1
-NC_047627.2	Gnomon	mRNA	13027390	13034941	.	-	.	ID=Dalbomicans_M00000001714;Parent=gene-G00000000980;Name=XM_034247540.2;dbxref=GeneID:117567505 Genbank:XM_034247540.2;dmel_orthologs=rna-NM_206710.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117567505;gene_biotype=protein_coding;gene_id=117567505;gene_name=LOC117567505;hog=N1.HOG0007327;model_evidence=Supporting evidence includes similarity to: 13 Proteins;product=putative vitellogenin receptor%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034247540.2;transcript_name=XM_034247540.2
-NC_047627.2	Gnomon	exon	13027390	13027735	.	-	.	ID=exon-E00000010585;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	exon	13027810	13030247	.	-	.	ID=exon-E00000010586;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	exon	13031140	13033710	.	-	.	ID=exon-E00000010587;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	exon	13033775	13034173	.	-	.	ID=exon-E00000010588;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	exon	13034438	13034688	.	-	.	ID=exon-E00000010589;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	exon	13034792	13034941	.	-	.	ID=exon-E00000010590;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	CDS	13027586	13027735	.	-	0	ID=cds-C00000001670;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	CDS	13027810	13030247	.	-	2	ID=cds-C00000001670;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	CDS	13031140	13033710	.	-	2	ID=cds-C00000001670;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	CDS	13033775	13034173	.	-	2	ID=cds-C00000001670;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	CDS	13034438	13034688	.	-	1	ID=cds-C00000001670;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	CDS	13034792	13034850	.	-	0	ID=cds-C00000001670;Parent=Dalbomicans_M00000001714
-NC_047627.2	AGAT	five_prime_UTR	13034851	13034941	.	-	.	ID=five_prime_utr-F00000001481;Parent=Dalbomicans_M00000001714
-NC_047627.2	AGAT	three_prime_UTR	13027390	13027585	.	-	.	ID=three_prime_utr-T00000001450;Parent=Dalbomicans_M00000001714
-NC_047627.2	Gnomon	mRNA	13027390	13034941	.	-	.	ID=Dalbomicans_M00000001715;Parent=gene-G00000000980;Name=XM_034247550.2;dbxref=GeneID:117567505 Genbank:XM_034247550.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117567505;gene_biotype=protein_coding;gene_id=117567505;gene_name=LOC117567505;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=putative vitellogenin receptor%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034247550.2;transcript_name=XM_034247550.2
-NC_047627.2	Gnomon	exon	13027390	13027735	.	-	.	ID=exon-E00000010591;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	exon	13027810	13028022	.	-	.	ID=exon-E00000010592;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	exon	13028081	13030247	.	-	.	ID=exon-E00000010593;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	exon	13031140	13033710	.	-	.	ID=exon-E00000010594;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	exon	13033775	13034173	.	-	.	ID=exon-E00000010595;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	exon	13034438	13034688	.	-	.	ID=exon-E00000010596;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	exon	13034792	13034941	.	-	.	ID=exon-E00000010597;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13027582	13027735	.	-	1	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13027810	13028022	.	-	1	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13028081	13030247	.	-	2	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13031140	13033710	.	-	2	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13033775	13034173	.	-	2	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13034438	13034688	.	-	1	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	Gnomon	CDS	13034792	13034850	.	-	0	ID=cds-C00000001671;Parent=Dalbomicans_M00000001715
-NC_047627.2	AGAT	five_prime_UTR	13034851	13034941	.	-	.	ID=five_prime_utr-F00000001482;Parent=Dalbomicans_M00000001715
-NC_047627.2	AGAT	three_prime_UTR	13027390	13027581	.	-	.	ID=three_prime_utr-T00000001451;Parent=Dalbomicans_M00000001715
 NC_047627.2	Gnomon	gene	16934068	16941989	.	+	.	ID=gene-G00000001219;Name=LOC117567180;dbxref=GeneID:117567180;description=cytochrome P450 4g15;gbkey=Gene;gene=LOC117567180;gene_biotype=protein_coding;gene_id=117567180;gene_name=LOC117567180;transcript_biotype=protein_coding;transcript_id=XP_034102898.1;transcript_name=XP_034102898.1
 NC_047627.2	Gnomon	mRNA	16934068	16941989	.	+	.	ID=Dalbomicans_M00000002065;Parent=gene-G00000001219;Name=XM_034247007.2;dbxref=GeneID:117567180 Genbank:XM_034247007.2;dmel_orthologs=rna-NM_132493.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117567180;gene_biotype=protein_coding;gene_id=117567180;gene_name=LOC117567180;hog=N1.HOG0012222;model_evidence=Supporting evidence includes similarity to: 48 Proteins;product=cytochrome P450 4g15;transcript_biotype=protein_coding;transcript_id=XM_034247007.2;transcript_name=XM_034247007.2
 NC_047627.2	Gnomon	exon	16934068	16934807	.	+	.	ID=exon-E00000012461;Parent=Dalbomicans_M00000002065
@@ -137,86 +88,6 @@ NC_047627.2	Gnomon	CDS	16940294	16941283	.	+	2	ID=cds-C00000002017;Parent=Dalbom
 NC_047627.2	Gnomon	CDS	16941362	16941564	.	+	2	ID=cds-C00000002017;Parent=Dalbomicans_M00000002065
 NC_047627.2	AGAT	five_prime_UTR	16934068	16934608	.	+	.	ID=five_prime_utr-F00000001799;Parent=Dalbomicans_M00000002065
 NC_047627.2	AGAT	three_prime_UTR	16941565	16941989	.	+	.	ID=three_prime_utr-T00000001768;Parent=Dalbomicans_M00000002065
-NC_047627.2	Gnomon	gene	17013461	17027297	.	-	.	ID=gene-G00000001224;Name=LOC117570788;dbxref=GeneID:117570788;description=cubilin homolog;gbkey=Gene;gene=LOC117570788;gene_biotype=protein_coding;gene_id=117570788;gene_name=LOC117570788;transcript_biotype=protein_coding;transcript_id=XP_034108531.1;transcript_name=XP_034108531.1
-NC_047627.2	Gnomon	mRNA	17013461	17027297	.	-	.	ID=Dalbomicans_M00000002072;Parent=gene-G00000001224;Name=XM_034252640.2;dbxref=GeneID:117570788 Genbank:XM_034252640.2;dmel_orthologs=rna-NM_167193.2;gbkey=mRNA;gene=LOC117570788;gene_biotype=protein_coding;gene_id=117570788;gene_name=LOC117570788;hog=N1.HOG0009146;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=cubilin homolog;transcript_biotype=protein_coding;transcript_id=XM_034252640.2;transcript_name=XM_034252640.2
-NC_047627.2	Gnomon	exon	17013461	17013925	.	-	.	ID=exon-E00000012490;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17013989	17014667	.	-	.	ID=exon-E00000012491;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17014847	17019420	.	-	.	ID=exon-E00000012492;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17019485	17020558	.	-	.	ID=exon-E00000012493;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17020623	17020785	.	-	.	ID=exon-E00000012494;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17021202	17023685	.	-	.	ID=exon-E00000012495;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17023748	17024500	.	-	.	ID=exon-E00000012496;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17025361	17026131	.	-	.	ID=exon-E00000012497;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17026215	17026398	.	-	.	ID=exon-E00000012498;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17026847	17027140	.	-	.	ID=exon-E00000012499;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	exon	17027215	17027297	.	-	.	ID=exon-E00000012500;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17013672	17013925	.	-	2	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17013989	17014667	.	-	0	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17014847	17019420	.	-	2	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17019485	17020558	.	-	2	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17020623	17020785	.	-	0	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17021202	17023685	.	-	0	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17023748	17024500	.	-	0	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17025361	17026131	.	-	0	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17026215	17026398	.	-	1	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17026847	17027140	.	-	1	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	CDS	17027215	17027297	.	-	0	ID=cds-C00000002024;Parent=Dalbomicans_M00000002072
-NC_047627.2	AGAT	three_prime_UTR	17013461	17013671	.	-	.	ID=three_prime_utr-T00000001775;Parent=Dalbomicans_M00000002072
-NC_047627.2	Gnomon	gene	18759127	18766134	.	+	.	ID=gene-G00000001345;Name=LOC117564595;dbxref=GeneID:117564595;description=WD repeat-containing protein 7;gbkey=Gene;gene=LOC117564595;gene_biotype=protein_coding;gene_id=117564595;gene_name=LOC117564595;transcript_biotype=protein_coding;transcript_id=XP_034099343.1;transcript_name=XP_034099343.1
-NC_047627.2	Gnomon	mRNA	18759127	18766134	.	+	.	ID=Dalbomicans_M00000002360;Parent=gene-G00000001345;Name=XM_034243452.2;dbxref=GeneID:117564595 Genbank:XM_034243452.2;dmel_orthologs=rna-NM_130604.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117564595;gene_biotype=protein_coding;gene_id=117564595;gene_name=LOC117564595;hog=N1.HOG0010065;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=WD repeat-containing protein 7;transcript_biotype=protein_coding;transcript_id=XM_034243452.2;transcript_name=XM_034243452.2
-NC_047627.2	Gnomon	exon	18759127	18759824	.	+	.	ID=exon-E00000016203;Parent=Dalbomicans_M00000002360
-NC_047627.2	Gnomon	exon	18761010	18766134	.	+	.	ID=exon-E00000016204;Parent=Dalbomicans_M00000002360
-NC_047627.2	Gnomon	CDS	18761109	18765695	.	+	0	ID=cds-C00000002309;Parent=Dalbomicans_M00000002360
-NC_047627.2	AGAT	five_prime_UTR	18759127	18759824	.	+	.	ID=five_prime_utr-F00000002079;Parent=Dalbomicans_M00000002360
-NC_047627.2	AGAT	five_prime_UTR	18761010	18761108	.	+	.	ID=five_prime_utr-F00000002079;Parent=Dalbomicans_M00000002360
-NC_047627.2	AGAT	three_prime_UTR	18765696	18766134	.	+	.	ID=three_prime_utr-T00000002046;Parent=Dalbomicans_M00000002360
-NC_047627.2	Gnomon	gene	18774096	18780178	.	+	.	ID=gene-G00000001347;Name=LOC117564626;dbxref=GeneID:117564626;description=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase;gbkey=Gene;gene=LOC117564626;gene_biotype=protein_coding;gene_id=117564626;gene_name=LOC117564626;transcript_biotype=protein_coding;transcript_id=XP_034099377.1;transcript_name=XP_034099377.1
-NC_047627.2	Gnomon	mRNA	18774096	18780178	.	+	.	ID=Dalbomicans_M00000002362;Parent=gene-G00000001347;Name=XM_034243493.2;dbxref=GeneID:117564626 Genbank:XM_034243493.2;dmel_orthologs=rna-NM_130606.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117564626;gene_biotype=protein_coding;gene_id=117564626;gene_name=LOC117564626;hog=N1.HOG0008785;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034243493.2;transcript_name=XM_034243493.2
-NC_047627.2	Gnomon	exon	18774096	18774222	.	+	.	ID=exon-E00000016211;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18774719	18774943	.	+	.	ID=exon-E00000016212;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18775880	18776066	.	+	.	ID=exon-E00000016213;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18776138	18776417	.	+	.	ID=exon-E00000016214;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18776487	18776675	.	+	.	ID=exon-E00000016215;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18776996	18777346	.	+	.	ID=exon-E00000016216;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18777453	18778344	.	+	.	ID=exon-E00000016217;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18778411	18778597	.	+	.	ID=exon-E00000016218;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18778668	18778892	.	+	.	ID=exon-E00000016219;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	exon	18778989	18780178	.	+	.	ID=exon-E00000016220;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18774767	18774943	.	+	0	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18775880	18776066	.	+	0	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18776138	18776417	.	+	2	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18776487	18776675	.	+	1	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18776996	18777346	.	+	1	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18777453	18778344	.	+	1	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18778411	18778597	.	+	0	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18778668	18778892	.	+	2	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	CDS	18778989	18779158	.	+	2	ID=cds-C00000002311;Parent=Dalbomicans_M00000002362
-NC_047627.2	AGAT	five_prime_UTR	18774096	18774222	.	+	.	ID=five_prime_utr-F00000002081;Parent=Dalbomicans_M00000002362
-NC_047627.2	AGAT	five_prime_UTR	18774719	18774766	.	+	.	ID=five_prime_utr-F00000002081;Parent=Dalbomicans_M00000002362
-NC_047627.2	AGAT	three_prime_UTR	18779159	18780178	.	+	.	ID=three_prime_utr-T00000002048;Parent=Dalbomicans_M00000002362
-NC_047627.2	Gnomon	mRNA	18774271	18780178	.	+	.	ID=Dalbomicans_M00000002363;Parent=gene-G00000001347;Name=XM_034243486.2;dbxref=GeneID:117564626 Genbank:XM_034243486.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117564626;gene_biotype=protein_coding;gene_id=117564626;gene_name=LOC117564626;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034243486.2;transcript_name=XM_034243486.2
-NC_047627.2	Gnomon	exon	18774271	18774413	.	+	.	ID=exon-E00000016221;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18774719	18774943	.	+	.	ID=exon-E00000016222;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18775880	18776066	.	+	.	ID=exon-E00000016223;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18776138	18776417	.	+	.	ID=exon-E00000016224;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18776487	18776675	.	+	.	ID=exon-E00000016225;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18776996	18777346	.	+	.	ID=exon-E00000016226;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18777453	18778344	.	+	.	ID=exon-E00000016227;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18778411	18778597	.	+	.	ID=exon-E00000016228;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18778668	18778892	.	+	.	ID=exon-E00000016229;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	exon	18778989	18780178	.	+	.	ID=exon-E00000016230;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18774767	18774943	.	+	0	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18775880	18776066	.	+	0	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18776138	18776417	.	+	2	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18776487	18776675	.	+	1	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18776996	18777346	.	+	1	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18777453	18778344	.	+	1	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18778411	18778597	.	+	0	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18778668	18778892	.	+	2	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	Gnomon	CDS	18778989	18779158	.	+	2	ID=cds-C00000002312;Parent=Dalbomicans_M00000002363
-NC_047627.2	AGAT	five_prime_UTR	18774271	18774413	.	+	.	ID=five_prime_utr-F00000002082;Parent=Dalbomicans_M00000002363
-NC_047627.2	AGAT	five_prime_UTR	18774719	18774766	.	+	.	ID=five_prime_utr-F00000002082;Parent=Dalbomicans_M00000002363
-NC_047627.2	AGAT	three_prime_UTR	18779159	18780178	.	+	.	ID=three_prime_utr-T00000002049;Parent=Dalbomicans_M00000002363
 NC_047627.2	Gnomon	gene	21428159	21432765	.	-	.	ID=gene-G00000001511;Name=LOC117576750;dbxref=GeneID:117576750;description=probable cytochrome P450 6v1;gbkey=Gene;gene=LOC117576750;gene_biotype=protein_coding;gene_id=117576750;gene_name=LOC117576750;transcript_biotype=protein_coding;transcript_id=XP_034117697.1;transcript_name=XP_034117697.1
 NC_047627.2	Gnomon	mRNA	21428159	21432534	.	-	.	ID=Dalbomicans_M00000002646;Parent=gene-G00000001511;Name=XM_034261787.2;dbxref=GeneID:117576750 Genbank:XM_034261787.2;dmel_orthologs=rna-NM_134559.3;gbkey=mRNA;gene=LOC117576750;gene_biotype=protein_coding;gene_id=117576750;gene_name=LOC117576750;hog=N1.HOG0014870;model_evidence=Supporting evidence includes similarity to: 19 Proteins;product=probable cytochrome P450 6v1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034261787.2;transcript_name=XM_034261787.2
 NC_047627.2	Gnomon	exon	21428159	21429170	.	-	.	ID=exon-E00000017765;Parent=Dalbomicans_M00000002646
@@ -249,20 +120,6 @@ NC_047627.2	Gnomon	CDS	21431422	21431889	.	-	0	ID=cds-C00000002586;Parent=Dalbom
 NC_047627.2	AGAT	five_prime_UTR	21431890	21432141	.	-	.	ID=five_prime_utr-F00000002328;Parent=Dalbomicans_M00000002648
 NC_047627.2	AGAT	five_prime_UTR	21432631	21432765	.	-	.	ID=five_prime_utr-F00000002328;Parent=Dalbomicans_M00000002648
 NC_047627.2	AGAT	three_prime_UTR	21428159	21428891	.	-	.	ID=three_prime_utr-T00000002286;Parent=Dalbomicans_M00000002648
-NC_047627.2	Gnomon	gene	24865324	24870729	.	-	.	ID=gene-G00000001796;Name=LOC117573103;dbxref=GeneID:117573103;description=putative ATP-dependent RNA helicase DHX57;gbkey=Gene;gene=LOC117573103;gene_biotype=protein_coding;gene_id=117573103;gene_name=LOC117573103;transcript_biotype=protein_coding;transcript_id=XP_034111914.1;transcript_name=XP_034111914.1
-NC_047627.2	Gnomon	mRNA	24865324	24870729	.	-	.	ID=Dalbomicans_M00000003162;Parent=gene-G00000001796;Name=XM_034256023.2;dbxref=GeneID:117573103 Genbank:XM_034256023.2;dmel_orthologs=rna-NM_001298169.1;gbkey=mRNA;gene=LOC117573103;gene_biotype=protein_coding;gene_id=117573103;gene_name=LOC117573103;hog=N1.HOG0007844;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=putative ATP-dependent RNA helicase DHX57;transcript_biotype=protein_coding;transcript_id=XM_034256023.2;transcript_name=XM_034256023.2
-NC_047627.2	Gnomon	exon	24865324	24866040	.	-	.	ID=exon-E00000021179;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	exon	24866100	24866301	.	-	.	ID=exon-E00000021180;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	exon	24867057	24868018	.	-	.	ID=exon-E00000021181;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	exon	24868375	24870467	.	-	.	ID=exon-E00000021182;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	exon	24870534	24870729	.	-	.	ID=exon-E00000021183;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	CDS	24865475	24866040	.	-	2	ID=cds-C00000003097;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	CDS	24866100	24866301	.	-	0	ID=cds-C00000003097;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	CDS	24867057	24868018	.	-	2	ID=cds-C00000003097;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	CDS	24868375	24870467	.	-	1	ID=cds-C00000003097;Parent=Dalbomicans_M00000003162
-NC_047627.2	Gnomon	CDS	24870534	24870604	.	-	0	ID=cds-C00000003097;Parent=Dalbomicans_M00000003162
-NC_047627.2	AGAT	five_prime_UTR	24870605	24870729	.	-	.	ID=five_prime_utr-F00000002804;Parent=Dalbomicans_M00000003162
-NC_047627.2	AGAT	three_prime_UTR	24865324	24865474	.	-	.	ID=three_prime_utr-T00000002756;Parent=Dalbomicans_M00000003162
 NC_047627.2	Gnomon	gene	24877070	24882916	.	-	.	ID=gene-G00000001800;Name=LOC117577441;dbxref=GeneID:117577441;description=cytochrome P450 4d1;gbkey=Gene;gene=LOC117577441;gene_biotype=protein_coding;gene_id=117577441;gene_name=LOC117577441;transcript_biotype=protein_coding;transcript_id=XP_034118229.1;transcript_name=XP_034118229.1
 NC_047627.2	Gnomon	mRNA	24877070	24880069	.	-	.	ID=Dalbomicans_M00000003166;Parent=gene-G00000001800;Name=XM_034262341.2;dbxref=GeneID:117577441 Genbank:XM_034262341.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117577441;gene_biotype=protein_coding;gene_id=117577441;gene_name=LOC117577441;model_evidence=Supporting evidence includes similarity to: 47 Proteins;product=cytochrome P450 4d1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034262341.2;transcript_name=XM_034262341.2
 NC_047627.2	Gnomon	exon	24877070	24877566	.	-	.	ID=exon-E00000021194;Parent=Dalbomicans_M00000003166
@@ -314,64 +171,6 @@ NC_047627.2	Gnomon	CDS	27706672	27707017	.	-	1	ID=cds-C00000003556;Parent=Dalbom
 NC_047627.2	Gnomon	CDS	27708559	27708746	.	-	0	ID=cds-C00000003556;Parent=Dalbomicans_M00000003625
 NC_047627.2	AGAT	five_prime_UTR	27708747	27708928	.	-	.	ID=five_prime_utr-F00000003228;Parent=Dalbomicans_M00000003625
 NC_047627.2	AGAT	three_prime_UTR	27703912	27704005	.	-	.	ID=three_prime_utr-T00000003175;Parent=Dalbomicans_M00000003625
-NC_047627.2	Gnomon	gene	27712843	27736484	.	-	.	ID=gene-G00000002060;Name=LOC117578056;dbxref=GeneID:117578056;description=breast carcinoma-amplified sequence 3 homolog;gbkey=Gene;gene=LOC117578056;gene_biotype=protein_coding;gene_id=117578056;gene_name=LOC117578056;transcript_biotype=protein_coding;transcript_id=XP_034119080.1;transcript_name=XP_034119080.1
-NC_047627.2	Gnomon	mRNA	27712843	27736483	.	-	.	ID=Dalbomicans_M00000003626;Parent=gene-G00000002060;Name=XM_034263190.2;dbxref=GeneID:117578056 Genbank:XM_034263190.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117578056;gene_biotype=protein_coding;gene_id=117578056;gene_name=LOC117578056;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_034263190.2;transcript_name=XM_034263190.2
-NC_047627.2	Gnomon	exon	27712843	27714505	.	-	.	ID=exon-E00000024598;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27723482	27723631	.	-	.	ID=exon-E00000024599;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27723707	27723966	.	-	.	ID=exon-E00000024600;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27725460	27725769	.	-	.	ID=exon-E00000024601;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27725850	27726795	.	-	.	ID=exon-E00000024602;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27726861	27727164	.	-	.	ID=exon-E00000024603;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27728346	27729442	.	-	.	ID=exon-E00000024604;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	exon	27735063	27736483	.	-	.	ID=exon-E00000024605;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27713793	27714505	.	-	2	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27723482	27723631	.	-	2	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27723707	27723966	.	-	1	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27725460	27725769	.	-	2	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27725850	27726795	.	-	0	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27726861	27727164	.	-	1	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	CDS	27728346	27729244	.	-	0	ID=cds-C00000003557;Parent=Dalbomicans_M00000003626
-NC_047627.2	AGAT	five_prime_UTR	27729245	27729442	.	-	.	ID=five_prime_utr-F00000003229;Parent=Dalbomicans_M00000003626
-NC_047627.2	AGAT	five_prime_UTR	27735063	27736483	.	-	.	ID=five_prime_utr-F00000003229;Parent=Dalbomicans_M00000003626
-NC_047627.2	AGAT	three_prime_UTR	27712843	27713792	.	-	.	ID=three_prime_utr-T00000003176;Parent=Dalbomicans_M00000003626
-NC_047627.2	Gnomon	mRNA	27716378	27736484	.	-	.	ID=Dalbomicans_M00000003627;Parent=gene-G00000002060;Name=XM_034263189.2;dbxref=GeneID:117578056 Genbank:XM_034263189.2;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117578056;gene_biotype=protein_coding;gene_id=117578056;gene_name=LOC117578056;hog=N1.HOG0009865;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034263189.2;transcript_name=XM_034263189.2
-NC_047627.2	Gnomon	exon	27716378	27720556	.	-	.	ID=exon-E00000024606;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27723482	27723631	.	-	.	ID=exon-E00000024607;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27723707	27723966	.	-	.	ID=exon-E00000024608;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27725460	27725769	.	-	.	ID=exon-E00000024609;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27725850	27726795	.	-	.	ID=exon-E00000024610;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27726861	27727164	.	-	.	ID=exon-E00000024611;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27728346	27729442	.	-	.	ID=exon-E00000024612;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	exon	27735063	27736484	.	-	.	ID=exon-E00000024613;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27716967	27720556	.	-	2	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27723482	27723631	.	-	2	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27723707	27723966	.	-	1	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27725460	27725769	.	-	2	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27725850	27726795	.	-	0	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27726861	27727164	.	-	1	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	CDS	27728346	27729244	.	-	0	ID=cds-C00000003558;Parent=Dalbomicans_M00000003627
-NC_047627.2	AGAT	five_prime_UTR	27729245	27729442	.	-	.	ID=five_prime_utr-F00000003230;Parent=Dalbomicans_M00000003627
-NC_047627.2	AGAT	five_prime_UTR	27735063	27736484	.	-	.	ID=five_prime_utr-F00000003230;Parent=Dalbomicans_M00000003627
-NC_047627.2	AGAT	three_prime_UTR	27716378	27716966	.	-	.	ID=three_prime_utr-T00000003177;Parent=Dalbomicans_M00000003627
-NC_047627.2	Gnomon	mRNA	27716378	27736484	.	-	.	ID=Dalbomicans_M00000003628;Parent=gene-G00000002060;Name=XM_052008653.1;dbxref=GeneID:117578056 Genbank:XM_052008653.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117578056;gene_biotype=protein_coding;gene_id=117578056;gene_name=LOC117578056;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052008653.1;transcript_name=XM_052008653.1
-NC_047627.2	Gnomon	exon	27716378	27720556	.	-	.	ID=exon-E00000024614;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27723482	27723631	.	-	.	ID=exon-E00000024615;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27723716	27723966	.	-	.	ID=exon-E00000024616;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27725460	27725769	.	-	.	ID=exon-E00000024617;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27725850	27726795	.	-	.	ID=exon-E00000024618;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27726861	27727164	.	-	.	ID=exon-E00000024619;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27728346	27729442	.	-	.	ID=exon-E00000024620;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	exon	27735063	27736484	.	-	.	ID=exon-E00000024621;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27716967	27720556	.	-	2	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27723482	27723631	.	-	2	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27723716	27723966	.	-	1	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27725460	27725769	.	-	2	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27725850	27726795	.	-	0	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27726861	27727164	.	-	1	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	Gnomon	CDS	27728346	27729244	.	-	0	ID=cds-C00000003559;Parent=Dalbomicans_M00000003628
-NC_047627.2	AGAT	five_prime_UTR	27729245	27729442	.	-	.	ID=five_prime_utr-F00000003231;Parent=Dalbomicans_M00000003628
-NC_047627.2	AGAT	five_prime_UTR	27735063	27736484	.	-	.	ID=five_prime_utr-F00000003231;Parent=Dalbomicans_M00000003628
-NC_047627.2	AGAT	three_prime_UTR	27716378	27716966	.	-	.	ID=three_prime_utr-T00000003178;Parent=Dalbomicans_M00000003628
 NC_047627.2	Gnomon	gene	29065838	29067677	.	-	.	ID=gene-G00000002128;Name=LOC117577385;dbxref=GeneID:117577385;description=probable cytochrome P450 4s3;gbkey=Gene;gene=LOC117577385;gene_biotype=protein_coding;gene_id=117577385;gene_name=LOC117577385;transcript_biotype=protein_coding;transcript_id=XP_034118188.1;transcript_name=XP_034118188.1
 NC_047627.2	Gnomon	mRNA	29065838	29067677	.	-	.	ID=Dalbomicans_M00000003742;Parent=gene-G00000002128;Name=XM_034262297.2;dbxref=GeneID:117577385 Genbank:XM_034262297.2;dmel_orthologs=rna-NM_132775.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117577385;gene_biotype=protein_coding;gene_id=117577385;gene_name=LOC117577385;hog=N1.HOG0009494;model_evidence=Supporting evidence includes similarity to: 58 Proteins;product=probable cytochrome P450 4s3;transcript_biotype=protein_coding;transcript_id=XM_034262297.2;transcript_name=XM_034262297.2
 NC_047627.2	Gnomon	exon	29065838	29066852	.	-	.	ID=exon-E00000025615;Parent=Dalbomicans_M00000003742
@@ -388,57 +187,6 @@ NC_047627.2	Gnomon	exon	29512796	29515070	.	+	.	ID=exon-E00000025803;Parent=Dalb
 NC_047627.2	Gnomon	CDS	29512931	29514586	.	+	0	ID=cds-C00000003712;Parent=Dalbomicans_M00000003783
 NC_047627.2	AGAT	five_prime_UTR	29512796	29512930	.	+	.	ID=five_prime_utr-F00000003372;Parent=Dalbomicans_M00000003783
 NC_047627.2	AGAT	three_prime_UTR	29514587	29515070	.	+	.	ID=three_prime_utr-T00000003323;Parent=Dalbomicans_M00000003783
-NC_047628.2	Gnomon	gene	2673863	2742430	.	+	.	ID=gene-G00000002679;Name=LOC117565780;dbxref=GeneID:117565780;description=protein outspread;gbkey=Gene;gene=LOC117565780;gene_biotype=protein_coding;gene_id=117565780;gene_name=LOC117565780;transcript_biotype=protein_coding;transcript_id=XP_034100948.1;transcript_name=XP_034100948.1
-NC_047628.2	Gnomon	mRNA	2673863	2742430	.	+	.	ID=Dalbomicans_M00000004613;Parent=gene-G00000002679;Name=XM_034245057.2;dbxref=GeneID:117565780 Genbank:XM_034245057.2;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117565780;gene_biotype=protein_coding;gene_id=117565780;gene_name=LOC117565780;hog=N1.HOG0006149;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=protein outspread%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_034245057.2;transcript_name=XM_034245057.2
-NC_047628.2	Gnomon	exon	2673863	2675113	.	+	.	ID=exon-E00000030540;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2708715	2708738	.	+	.	ID=exon-E00000030541;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2711240	2711320	.	+	.	ID=exon-E00000030542;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2731571	2731636	.	+	.	ID=exon-E00000030543;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2731698	2732268	.	+	.	ID=exon-E00000030544;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2736547	2739341	.	+	.	ID=exon-E00000030545;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2739402	2739536	.	+	.	ID=exon-E00000030546;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2739812	2739951	.	+	.	ID=exon-E00000030547;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2740021	2740170	.	+	.	ID=exon-E00000030548;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2740238	2740349	.	+	.	ID=exon-E00000030549;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	exon	2741249	2742430	.	+	.	ID=exon-E00000030550;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2674907	2675113	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2708715	2708738	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2711240	2711320	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2731571	2731636	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2731698	2732268	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2736547	2739341	.	+	2	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2739402	2739536	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2739812	2739951	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2740021	2740170	.	+	1	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2740238	2740349	.	+	1	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	CDS	2741249	2741254	.	+	0	ID=cds-C00000004529;Parent=Dalbomicans_M00000004613
-NC_047628.2	AGAT	five_prime_UTR	2673863	2674906	.	+	.	ID=five_prime_utr-F00000004075;Parent=Dalbomicans_M00000004613
-NC_047628.2	AGAT	three_prime_UTR	2741255	2742430	.	+	.	ID=three_prime_utr-T00000004027;Parent=Dalbomicans_M00000004613
-NC_047628.2	Gnomon	mRNA	2673863	2742430	.	+	.	ID=Dalbomicans_M00000004614;Parent=gene-G00000002679;Name=XR_004571925.2;dbxref=GeneID:117565780 Genbank:XR_004571925.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=misc_RNA;gene=LOC117565780;gene_biotype=protein_coding;gene_id=117565780;gene_name=LOC117565780;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=protein outspread%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XR_004571925.2;transcript_name=XR_004571925.2
-NC_047628.2	Gnomon	exon	2673863	2675113	.	+	.	ID=exon-E00000030551;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2708715	2708738	.	+	.	ID=exon-E00000030552;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2711240	2711320	.	+	.	ID=exon-E00000030553;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2731571	2731636	.	+	.	ID=exon-E00000030554;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2731698	2732268	.	+	.	ID=exon-E00000030555;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2736547	2739341	.	+	.	ID=exon-E00000030556;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2739402	2739536	.	+	.	ID=exon-E00000030557;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2739812	2739951	.	+	.	ID=exon-E00000030558;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2740021	2740170	.	+	.	ID=exon-E00000030559;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2740238	2740349	.	+	.	ID=exon-E00000030560;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2740571	2740899	.	+	.	ID=exon-E00000030561;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	exon	2741249	2742430	.	+	.	ID=exon-E00000030562;Parent=Dalbomicans_M00000004614
-NC_047628.2	Gnomon	mRNA	2673863	2742430	.	+	.	ID=Dalbomicans_M00000004615;Parent=gene-G00000002679;Name=XR_004571927.2;dbxref=GeneID:117565780 Genbank:XR_004571927.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=misc_RNA;gene=LOC117565780;gene_biotype=protein_coding;gene_id=117565780;gene_name=LOC117565780;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=protein outspread%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XR_004571927.2;transcript_name=XR_004571927.2
-NC_047628.2	Gnomon	exon	2673863	2675113	.	+	.	ID=exon-E00000030563;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2711240	2711320	.	+	.	ID=exon-E00000030564;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2731571	2731636	.	+	.	ID=exon-E00000030565;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2731698	2732268	.	+	.	ID=exon-E00000030566;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2736547	2739341	.	+	.	ID=exon-E00000030567;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2739402	2739536	.	+	.	ID=exon-E00000030568;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2739812	2739951	.	+	.	ID=exon-E00000030569;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2740021	2740170	.	+	.	ID=exon-E00000030570;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2740238	2740349	.	+	.	ID=exon-E00000030571;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2740571	2740899	.	+	.	ID=exon-E00000030572;Parent=Dalbomicans_M00000004615
-NC_047628.2	Gnomon	exon	2741249	2742430	.	+	.	ID=exon-E00000030573;Parent=Dalbomicans_M00000004615
 NC_047628.2	Gnomon	gene	2752944	2754399	.	+	.	ID=gene-G00000002684;Name=LOC117564581;dbxref=GeneID:117564581;description=probable cytochrome P450 28d1;gbkey=Gene;gene=LOC117564581;gene_biotype=protein_coding;gene_id=117564581;gene_name=LOC117564581;transcript_biotype=protein_coding;transcript_id=XP_034099313.2;transcript_name=XP_034099313.2
 NC_047628.2	Gnomon	mRNA	2752944	2754399	.	+	.	ID=Dalbomicans_M00000004620;Parent=gene-G00000002684;Name=XM_034243422.2;dbxref=GeneID:117564581 Genbank:XM_034243422.2;dmel_orthologs=rna-NM_135067.3|rna-NM_135068.4;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC117564581;gene_biotype=protein_coding;gene_id=117564581;gene_name=LOC117564581;hog=N1.HOG0008383;model_evidence=Supporting evidence includes similarity to: 13 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: deleted 2 bases in 1 codon;product=probable cytochrome P450 28d1;transcript_biotype=protein_coding;transcript_id=XM_034243422.2;transcript_name=XM_034243422.2
 NC_047628.2	Gnomon	exon	2752944	2753048	.	+	.	ID=exon-E00000030586;Parent=Dalbomicans_M00000004620
@@ -541,12 +289,6 @@ NC_047628.2	Gnomon	CDS	15288714	15288798	.	+	0	ID=cds-C00000006670;Parent=Dalbom
 NC_047628.2	Gnomon	CDS	15289018	15290432	.	+	2	ID=cds-C00000006670;Parent=Dalbomicans_M00000006805
 NC_047628.2	AGAT	five_prime_UTR	15288274	15288713	.	+	.	ID=five_prime_utr-F00000005961;Parent=Dalbomicans_M00000006805
 NC_047628.2	AGAT	three_prime_UTR	15290433	15290690	.	+	.	ID=three_prime_utr-T00000005906;Parent=Dalbomicans_M00000006805
-NC_047628.2	Gnomon	gene	22842637	22844188	.	+	.	ID=gene-G00000004888;Name=LOC117563997;dbxref=GeneID:117563997;description=4'-phosphopantetheine phosphatase;gbkey=Gene;gene=LOC117563997;gene_biotype=protein_coding;gene_id=117563997;gene_name=LOC117563997;transcript_biotype=protein_coding;transcript_id=XP_034098478.1;transcript_name=XP_034098478.1
-NC_047628.2	Gnomon	mRNA	22842637	22844188	.	+	.	ID=Dalbomicans_M00000007990;Parent=gene-G00000004888;Name=XM_034242587.2;dbxref=GeneID:117563997 Genbank:XM_034242587.2;dmel_orthologs=rna-NM_001273156.2;gbkey=mRNA;gene=LOC117563997;gene_biotype=protein_coding;gene_id=117563997;gene_name=LOC117563997;hog=N1.HOG0009196;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=4'-phosphopantetheine phosphatase;transcript_biotype=protein_coding;transcript_id=XM_034242587.2;transcript_name=XM_034242587.2
-NC_047628.2	Gnomon	exon	22842637	22844188	.	+	.	ID=exon-E00000049653;Parent=Dalbomicans_M00000007990
-NC_047628.2	Gnomon	CDS	22842850	22843935	.	+	0	ID=cds-C00000007832;Parent=Dalbomicans_M00000007990
-NC_047628.2	AGAT	five_prime_UTR	22842637	22842849	.	+	.	ID=five_prime_utr-F00000007037;Parent=Dalbomicans_M00000007990
-NC_047628.2	AGAT	three_prime_UTR	22843936	22844188	.	+	.	ID=three_prime_utr-T00000006958;Parent=Dalbomicans_M00000007990
 NC_047628.2	Gnomon	gene	22845487	22848069	.	+	.	ID=gene-G00000004889;Name=LOC117563995;dbxref=GeneID:117563995;description=probable cytochrome P450 309a2;gbkey=Gene;gene=LOC117563995;gene_biotype=protein_coding;gene_id=117563995;gene_name=LOC117563995;transcript_biotype=protein_coding;transcript_id=XP_034098476.1;transcript_name=XP_034098476.1
 NC_047628.2	Gnomon	mRNA	22845487	22848069	.	+	.	ID=Dalbomicans_M00000007991;Parent=gene-G00000004889;Name=XM_034242585.2;dbxref=GeneID:117563995 Genbank:XM_034242585.2;dmel_orthologs=rna-NM_001273014.1|rna-NM_134845.2;gbkey=mRNA;gene=LOC117563995;gene_biotype=protein_coding;gene_id=117563995;gene_name=LOC117563995;hog=N1.HOG0003831;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=probable cytochrome P450 309a2;transcript_biotype=protein_coding;transcript_id=XM_034242585.2;transcript_name=XM_034242585.2
 NC_047628.2	Gnomon	exon	22845487	22845904	.	+	.	ID=exon-E00000049654;Parent=Dalbomicans_M00000007991
@@ -595,16 +337,6 @@ NC_047628.2	Gnomon	CDS	24434518	24434640	.	-	1	ID=cds-C00000008058;Parent=Dalbom
 NC_047628.2	Gnomon	CDS	24435228	24435712	.	-	0	ID=cds-C00000008058;Parent=Dalbomicans_M00000008220
 NC_047628.2	AGAT	five_prime_UTR	24435713	24435998	.	-	.	ID=five_prime_utr-F00000007237;Parent=Dalbomicans_M00000008220
 NC_047628.2	AGAT	three_prime_UTR	24433168	24433213	.	-	.	ID=three_prime_utr-T00000007159;Parent=Dalbomicans_M00000008220
-NC_047629.2	Gnomon	gene	44905	47006	.	-	.	ID=gene-G00000005632;Name=LOC117570421;dbxref=GeneID:117570421;description=uncharacterized LOC117570421;gbkey=Gene;gene=LOC117570421;gene_biotype=protein_coding;gene_id=117570421;gene_name=LOC117570421;transcript_biotype=protein_coding;transcript_id=XP_034107945.1;transcript_name=XP_034107945.1
-NC_047629.2	Gnomon	mRNA	44905	47006	.	-	.	ID=Dalbomicans_M00000009204;Parent=gene-G00000005632;Name=XM_034252054.2;dbxref=GeneID:117570421 Genbank:XM_034252054.2;dmel_orthologs=rna-NM_080264.4;gbkey=mRNA;gene=LOC117570421;gene_biotype=protein_coding;gene_id=117570421;gene_name=LOC117570421;hog=N1.HOG0012542;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC117570421;transcript_biotype=protein_coding;transcript_id=XM_034252054.2;transcript_name=XM_034252054.2
-NC_047629.2	Gnomon	exon	44905	46132	.	-	.	ID=exon-E00000057738;Parent=Dalbomicans_M00000009204
-NC_047629.2	Gnomon	exon	46273	46398	.	-	.	ID=exon-E00000057739;Parent=Dalbomicans_M00000009204
-NC_047629.2	Gnomon	exon	46637	47006	.	-	.	ID=exon-E00000057740;Parent=Dalbomicans_M00000009204
-NC_047629.2	Gnomon	CDS	45261	46132	.	-	2	ID=cds-C00000009022;Parent=Dalbomicans_M00000009204
-NC_047629.2	Gnomon	CDS	46273	46398	.	-	2	ID=cds-C00000009022;Parent=Dalbomicans_M00000009204
-NC_047629.2	Gnomon	CDS	46637	46820	.	-	0	ID=cds-C00000009022;Parent=Dalbomicans_M00000009204
-NC_047629.2	AGAT	five_prime_UTR	46821	47006	.	-	.	ID=five_prime_utr-F00000008073;Parent=Dalbomicans_M00000009204
-NC_047629.2	AGAT	three_prime_UTR	44905	45260	.	-	.	ID=three_prime_utr-T00000007981;Parent=Dalbomicans_M00000009204
 NC_047629.2	Gnomon	gene	47083	49239	.	-	.	ID=gene-G00000005633;Name=LOC117571225;dbxref=GeneID:117571225;description=cytochrome P450 4p1-like;gbkey=Gene;gene=LOC117571225;gene_biotype=protein_coding;gene_id=117571225;gene_name=LOC117571225;transcript_biotype=protein_coding;transcript_id=XP_034109163.1;transcript_name=XP_034109163.1
 NC_047629.2	Gnomon	mRNA	47083	49239	.	-	.	ID=Dalbomicans_M00000009205;Parent=gene-G00000005633;Name=XM_034253272.2;dbxref=GeneID:117571225 Genbank:XM_034253272.2;dmel_orthologs=rna-NM_136628.3|rna-NM_080089.3|rna-NM_136629.3;gbkey=mRNA;gene=LOC117571225;gene_biotype=protein_coding;gene_id=117571225;gene_name=LOC117571225;hog=N1.HOG0002258;model_evidence=Supporting evidence includes similarity to: 53 Proteins;product=cytochrome P450 4p1-like;transcript_biotype=protein_coding;transcript_id=XM_034253272.2;transcript_name=XM_034253272.2
 NC_047629.2	Gnomon	exon	47083	47323	.	-	.	ID=exon-E00000057741;Parent=Dalbomicans_M00000009205
@@ -636,88 +368,6 @@ NC_047629.2	Gnomon	CDS	3264485	3264988	.	+	0	ID=cds-C00000009485;Parent=Dalbomic
 NC_047629.2	Gnomon	CDS	3265048	3265827	.	+	0	ID=cds-C00000009485;Parent=Dalbomicans_M00000009673
 NC_047629.2	Gnomon	CDS	3265888	3266163	.	+	0	ID=cds-C00000009485;Parent=Dalbomicans_M00000009673
 NC_047629.2	AGAT	three_prime_UTR	3266164	3266280	.	+	.	ID=three_prime_utr-T00000008384;Parent=Dalbomicans_M00000009673
-NC_047629.2	Gnomon	gene	4390621	4401512	.	-	.	ID=gene-G00000006140;Name=LOC117567002;dbxref=GeneID:117567002;description=uncharacterized LOC117567002;gbkey=Gene;gene=LOC117567002;gene_biotype=protein_coding;gene_id=117567002;gene_name=LOC117567002;transcript_biotype=protein_coding;transcript_id=XP_034102572.1;transcript_name=XP_034102572.1
-NC_047629.2	Gnomon	mRNA	4390621	4401512	.	-	.	ID=Dalbomicans_M00000009933;Parent=gene-G00000006140;Name=XM_034246680.2;dbxref=GeneID:117567002 Genbank:XM_034246680.2;dmel_orthologs=rna-NM_137155.5;gbkey=mRNA;gene=LOC117567002;gene_biotype=protein_coding;gene_id=117567002;gene_name=LOC117567002;hog=N1.HOG0012822;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=uncharacterized LOC117567002%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034246680.2;transcript_name=XM_034246680.2
-NC_047629.2	Gnomon	exon	4390621	4391897	.	-	.	ID=exon-E00000061610;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4391976	4392458	.	-	.	ID=exon-E00000061611;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4392611	4394992	.	-	.	ID=exon-E00000061612;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4395059	4395155	.	-	.	ID=exon-E00000061613;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4395222	4395342	.	-	.	ID=exon-E00000061614;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4395421	4395991	.	-	.	ID=exon-E00000061615;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4397492	4398299	.	-	.	ID=exon-E00000061616;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4398362	4398718	.	-	.	ID=exon-E00000061617;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4398790	4399008	.	-	.	ID=exon-E00000061618;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4399096	4399221	.	-	.	ID=exon-E00000061619;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4400493	4400773	.	-	.	ID=exon-E00000061620;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	exon	4401353	4401512	.	-	.	ID=exon-E00000061621;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4391029	4391897	.	-	2	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4391976	4392458	.	-	2	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4392611	4394992	.	-	2	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4395059	4395155	.	-	0	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4395222	4395342	.	-	1	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4395421	4395991	.	-	2	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4397492	4398299	.	-	0	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4398362	4398718	.	-	0	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4398790	4399008	.	-	0	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4399096	4399221	.	-	0	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	CDS	4400493	4400675	.	-	0	ID=cds-C00000009744;Parent=Dalbomicans_M00000009933
-NC_047629.2	AGAT	five_prime_UTR	4400676	4400773	.	-	.	ID=five_prime_utr-F00000008708;Parent=Dalbomicans_M00000009933
-NC_047629.2	AGAT	five_prime_UTR	4401353	4401512	.	-	.	ID=five_prime_utr-F00000008708;Parent=Dalbomicans_M00000009933
-NC_047629.2	AGAT	three_prime_UTR	4390621	4391028	.	-	.	ID=three_prime_utr-T00000008608;Parent=Dalbomicans_M00000009933
-NC_047629.2	Gnomon	mRNA	4390622	4401512	.	-	.	ID=Dalbomicans_M00000009934;Parent=gene-G00000006140;Name=XM_034246681.2;dbxref=GeneID:117567002 Genbank:XM_034246681.2;gbkey=mRNA;gene=LOC117567002;gene_biotype=protein_coding;gene_id=117567002;gene_name=LOC117567002;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=uncharacterized LOC117567002%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034246681.2;transcript_name=XM_034246681.2
-NC_047629.2	Gnomon	exon	4390622	4391897	.	-	.	ID=exon-E00000061622;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4391976	4392458	.	-	.	ID=exon-E00000061623;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4392611	4394992	.	-	.	ID=exon-E00000061624;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4395059	4395155	.	-	.	ID=exon-E00000061625;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4395222	4395342	.	-	.	ID=exon-E00000061626;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4395421	4395685	.	-	.	ID=exon-E00000061627;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4397492	4398299	.	-	.	ID=exon-E00000061628;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4398362	4398718	.	-	.	ID=exon-E00000061629;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4398790	4399008	.	-	.	ID=exon-E00000061630;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4399096	4399221	.	-	.	ID=exon-E00000061631;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4400493	4400773	.	-	.	ID=exon-E00000061632;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	exon	4401353	4401512	.	-	.	ID=exon-E00000061633;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4391029	4391897	.	-	2	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4391976	4392458	.	-	2	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4392611	4394992	.	-	2	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4395059	4395155	.	-	0	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4395222	4395342	.	-	1	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4395421	4395685	.	-	2	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4397492	4398299	.	-	0	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4398362	4398718	.	-	0	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4398790	4399008	.	-	0	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4399096	4399221	.	-	0	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	CDS	4400493	4400675	.	-	0	ID=cds-C00000009745;Parent=Dalbomicans_M00000009934
-NC_047629.2	AGAT	five_prime_UTR	4400676	4400773	.	-	.	ID=five_prime_utr-F00000008709;Parent=Dalbomicans_M00000009934
-NC_047629.2	AGAT	five_prime_UTR	4401353	4401512	.	-	.	ID=five_prime_utr-F00000008709;Parent=Dalbomicans_M00000009934
-NC_047629.2	AGAT	three_prime_UTR	4390622	4391028	.	-	.	ID=three_prime_utr-T00000008609;Parent=Dalbomicans_M00000009934
-NC_047629.2	Gnomon	mRNA	4390622	4401512	.	-	.	ID=Dalbomicans_M00000009935;Parent=gene-G00000006140;Name=XM_034246682.2;dbxref=GeneID:117567002 Genbank:XM_034246682.2;gbkey=mRNA;gene=LOC117567002;gene_biotype=protein_coding;gene_id=117567002;gene_name=LOC117567002;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=uncharacterized LOC117567002%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_034246682.2;transcript_name=XM_034246682.2
-NC_047629.2	Gnomon	exon	4390622	4391897	.	-	.	ID=exon-E00000061634;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4391976	4392458	.	-	.	ID=exon-E00000061635;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4392611	4394992	.	-	.	ID=exon-E00000061636;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4395059	4395155	.	-	.	ID=exon-E00000061637;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4395222	4395342	.	-	.	ID=exon-E00000061638;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4395421	4395670	.	-	.	ID=exon-E00000061639;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4397492	4398299	.	-	.	ID=exon-E00000061640;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4398362	4398718	.	-	.	ID=exon-E00000061641;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4398790	4399008	.	-	.	ID=exon-E00000061642;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4399096	4399221	.	-	.	ID=exon-E00000061643;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4400493	4400773	.	-	.	ID=exon-E00000061644;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	exon	4401353	4401512	.	-	.	ID=exon-E00000061645;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4391029	4391897	.	-	2	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4391976	4392458	.	-	2	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4392611	4394992	.	-	2	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4395059	4395155	.	-	0	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4395222	4395342	.	-	1	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4395421	4395670	.	-	2	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4397492	4398299	.	-	0	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4398362	4398718	.	-	0	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4398790	4399008	.	-	0	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4399096	4399221	.	-	0	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	Gnomon	CDS	4400493	4400675	.	-	0	ID=cds-C00000009746;Parent=Dalbomicans_M00000009935
-NC_047629.2	AGAT	five_prime_UTR	4400676	4400773	.	-	.	ID=five_prime_utr-F00000008710;Parent=Dalbomicans_M00000009935
-NC_047629.2	AGAT	five_prime_UTR	4401353	4401512	.	-	.	ID=five_prime_utr-F00000008710;Parent=Dalbomicans_M00000009935
-NC_047629.2	AGAT	three_prime_UTR	4390622	4391028	.	-	.	ID=three_prime_utr-T00000008610;Parent=Dalbomicans_M00000009935
 NC_047629.2	Gnomon	gene	4405975	4419526	.	-	.	ID=gene-G00000006142;Name=LOC117570996;dbxref=GeneID:117570996;description=uncharacterized LOC117570996;gbkey=Gene;gene=LOC117570996;gene_biotype=protein_coding;gene_id=117570996;gene_name=LOC117570996;transcript_biotype=protein_coding;transcript_id=XP_034108836.2;transcript_name=XP_034108836.2
 NC_047629.2	Gnomon	mRNA	4405975	4419526	.	-	.	ID=Dalbomicans_M00000009937;Parent=gene-G00000006142;Name=XM_034252945.2;dbxref=GeneID:117570996 Genbank:XM_034252945.2;dmel_orthologs=rna-NM_136900.2;gbkey=mRNA;gene=LOC117570996;gene_biotype=protein_coding;gene_id=117570996;gene_name=LOC117570996;hog=N1.HOG0008410;model_evidence=Supporting evidence includes similarity to: 178 Proteins;product=uncharacterized LOC117570996;transcript_biotype=protein_coding;transcript_id=XM_034252945.2;transcript_name=XM_034252945.2
 NC_047629.2	Gnomon	exon	4405975	4406440	.	-	.	ID=exon-E00000061647;Parent=Dalbomicans_M00000009937
@@ -741,15 +391,6 @@ NC_047629.2	Gnomon	exon	4412574	4413056	.	-	.	ID=exon-E00000061654;Parent=Dalbom
 NC_047629.2	Gnomon	CDS	4412685	4412951	.	-	0	ID=cds-C00000009749;Parent=Dalbomicans_M00000009938
 NC_047629.2	AGAT	five_prime_UTR	4412952	4413056	.	-	.	ID=five_prime_utr-F00000008713;Parent=Dalbomicans_M00000009938
 NC_047629.2	AGAT	three_prime_UTR	4412574	4412684	.	-	.	ID=three_prime_utr-T00000008613;Parent=Dalbomicans_M00000009938
-NC_047629.2	Gnomon	gene	4411902	4414244	.	+	.	ID=gene-G00000006144;Name=LOC117569829;dbxref=GeneID:117569829;description=probable methyltransferase-like protein 25;gbkey=Gene;gene=LOC117569829;gene_biotype=protein_coding;gene_id=117569829;gene_name=LOC117569829;transcript_biotype=protein_coding;transcript_id=XP_034107045.1;transcript_name=XP_034107045.1
-NC_047629.2	Gnomon	mRNA	4411902	4414244	.	+	.	ID=Dalbomicans_M00000009940;Parent=gene-G00000006144;Name=XM_034251154.2;dbxref=GeneID:117569829 Genbank:XM_034251154.2;dmel_orthologs=Dmelanogast_M00000015120;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117569829;gene_biotype=protein_coding;gene_id=117569829;gene_name=LOC117569829;hog=N1.HOG0011853;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=probable methyltransferase-like protein 25;transcript_biotype=protein_coding;transcript_id=XM_034251154.2;transcript_name=XM_034251154.2
-NC_047629.2	Gnomon	exon	4411902	4412297	.	+	.	ID=exon-E00000061656;Parent=Dalbomicans_M00000009940
-NC_047629.2	Gnomon	exon	4412352	4412558	.	+	.	ID=exon-E00000061657;Parent=Dalbomicans_M00000009940
-NC_047629.2	Gnomon	exon	4413162	4414244	.	+	.	ID=exon-E00000061658;Parent=Dalbomicans_M00000009940
-NC_047629.2	Gnomon	CDS	4411902	4412297	.	+	0	ID=cds-C00000009751;Parent=Dalbomicans_M00000009940
-NC_047629.2	Gnomon	CDS	4412352	4412558	.	+	0	ID=cds-C00000009751;Parent=Dalbomicans_M00000009940
-NC_047629.2	Gnomon	CDS	4413162	4414055	.	+	0	ID=cds-C00000009751;Parent=Dalbomicans_M00000009940
-NC_047629.2	AGAT	three_prime_UTR	4414056	4414244	.	+	.	ID=three_prime_utr-T00000008614;Parent=Dalbomicans_M00000009940
 NC_047629.2	Gnomon	gene	4414686	4416864	.	+	.	ID=gene-G00000006145;Name=LOC117569643;dbxref=GeneID:117569643;description=cytochrome P450 6g1;gbkey=Gene;gene=LOC117569643;gene_biotype=protein_coding;gene_id=117569643;gene_name=LOC117569643;transcript_biotype=protein_coding;transcript_id=XP_034106773.1;transcript_name=XP_034106773.1
 NC_047629.2	Gnomon	mRNA	4414686	4416864	.	+	.	ID=Dalbomicans_M00000009941;Parent=gene-G00000006145;Name=XM_034250882.2;dbxref=GeneID:117569643 Genbank:XM_034250882.2;dmel_orthologs=rna-NM_136899.4;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117569643;gene_biotype=protein_coding;gene_id=117569643;gene_name=LOC117569643;hog=N1.HOG0004804;model_evidence=Supporting evidence includes similarity to: 60 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 2 bases in 1 codon;product=cytochrome P450 6g1;transcript_biotype=protein_coding;transcript_id=XM_034250882.2;transcript_name=XM_034250882.2
 NC_047629.2	Gnomon	exon	4414686	4415268	.	+	.	ID=exon-E00000061659;Parent=Dalbomicans_M00000009941
@@ -812,30 +453,6 @@ NC_047629.2	AGAT	five_prime_UTR	4420073	4420191	.	+	.	ID=five_prime_utr-F0000000
 NC_047629.2	AGAT	five_prime_UTR	4420302	4420382	.	+	.	ID=five_prime_utr-F00000008720;Parent=Dalbomicans_M00000009946
 NC_047629.2	AGAT	five_prime_UTR	4420466	4420470	.	+	.	ID=five_prime_utr-F00000008720;Parent=Dalbomicans_M00000009946
 NC_047629.2	AGAT	three_prime_UTR	4422042	4422386	.	+	.	ID=three_prime_utr-T00000008620;Parent=Dalbomicans_M00000009946
-NC_047629.2	Gnomon	gene	4422688	4429286	.	-	.	ID=gene-G00000006147;Name=LOC117566961;dbxref=GeneID:117566961;description=proteasome-associated protein ECM29 homolog;gbkey=Gene;gene=LOC117566961;gene_biotype=protein_coding;gene_id=117566961;gene_name=LOC117566961;transcript_biotype=protein_coding;transcript_id=XP_034102502.1;transcript_name=XP_034102502.1
-NC_047629.2	Gnomon	mRNA	4422688	4429286	.	-	.	ID=Dalbomicans_M00000009947;Parent=gene-G00000006147;Name=XM_034246611.2;dbxref=GeneID:117566961 Genbank:XM_034246611.2;dmel_orthologs=rna-NM_136902.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117566961;gene_biotype=protein_coding;gene_id=117566961;gene_name=LOC117566961;hog=N1.HOG0011852;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=proteasome-associated protein ECM29 homolog;transcript_biotype=protein_coding;transcript_id=XM_034246611.2;transcript_name=XM_034246611.2
-NC_047629.2	Gnomon	exon	4422688	4424097	.	-	.	ID=exon-E00000061680;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4424161	4424301	.	-	.	ID=exon-E00000061681;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4424365	4425629	.	-	.	ID=exon-E00000061682;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4425692	4426333	.	-	.	ID=exon-E00000061683;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4426390	4426752	.	-	.	ID=exon-E00000061684;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4426810	4427273	.	-	.	ID=exon-E00000061685;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4427330	4427809	.	-	.	ID=exon-E00000061686;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4427875	4428755	.	-	.	ID=exon-E00000061687;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4428860	4428990	.	-	.	ID=exon-E00000061688;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	exon	4429161	4429286	.	-	.	ID=exon-E00000061689;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4422802	4424097	.	-	0	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4424161	4424301	.	-	0	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4424365	4425629	.	-	2	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4425692	4426333	.	-	2	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4426390	4426752	.	-	2	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4426810	4427273	.	-	1	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4427330	4427809	.	-	1	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4427875	4428755	.	-	0	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4428860	4428990	.	-	2	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	Gnomon	CDS	4429161	4429242	.	-	0	ID=cds-C00000009758;Parent=Dalbomicans_M00000009947
-NC_047629.2	AGAT	five_prime_UTR	4429243	4429286	.	-	.	ID=five_prime_utr-F00000008721;Parent=Dalbomicans_M00000009947
-NC_047629.2	AGAT	three_prime_UTR	4422688	4422801	.	-	.	ID=three_prime_utr-T00000008621;Parent=Dalbomicans_M00000009947
 NC_047629.2	Gnomon	gene	5625381	5627734	.	-	.	ID=gene-G00000006290;Name=LOC117569403;dbxref=GeneID:117569403;description=cytochrome P450 CYP12A2-like;gbkey=Gene;gene=LOC117569403;gene_biotype=protein_coding;gene_id=117569403;gene_name=LOC117569403;transcript_biotype=protein_coding;transcript_id=XP_034106430.1;transcript_name=XP_034106430.1
 NC_047629.2	Gnomon	mRNA	5625381	5627734	.	-	.	ID=Dalbomicans_M00000010211;Parent=gene-G00000006290;Name=XM_034250540.2;dbxref=GeneID:117569403 Genbank:XM_034250540.2;gbkey=mRNA;gene=LOC117569403;gene_biotype=protein_coding;gene_id=117569403;gene_name=LOC117569403;model_evidence=Supporting evidence includes similarity to: 26 Proteins;product=cytochrome P450 CYP12A2-like%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034250540.2;transcript_name=XM_034250540.2
 NC_047629.2	Gnomon	exon	5625381	5626166	.	-	.	ID=exon-E00000064251;Parent=Dalbomicans_M00000010211
@@ -1144,34 +761,6 @@ NC_047629.2	Gnomon	exon	8735502	8737633	.	+	.	ID=exon-E00000068312;Parent=Dalbom
 NC_047629.2	Gnomon	CDS	8735799	8737364	.	+	0	ID=cds-C00000010697;Parent=Dalbomicans_M00000010897
 NC_047629.2	AGAT	five_prime_UTR	8735502	8735798	.	+	.	ID=five_prime_utr-F00000009565;Parent=Dalbomicans_M00000010897
 NC_047629.2	AGAT	three_prime_UTR	8737365	8737633	.	+	.	ID=three_prime_utr-T00000009461;Parent=Dalbomicans_M00000010897
-NC_047629.2	Gnomon	gene	8737776	8759203	.	-	.	ID=gene-G00000006724;Name=LOC117567436;dbxref=GeneID:117567436;description=KN motif and ankyrin repeat domain-containing protein 2;gbkey=Gene;gene=LOC117567436;gene_biotype=protein_coding;gene_id=117567436;gene_name=LOC117567436;transcript_biotype=protein_coding;transcript_id=XP_034103335.1;transcript_name=XP_034103335.1
-NC_047629.2	Gnomon	mRNA	8737776	8759203	.	-	.	ID=Dalbomicans_M00000010898;Parent=gene-G00000006724;Name=XM_034247444.2;dbxref=GeneID:117567436 Genbank:XM_034247444.2;dmel_orthologs=rna-NM_001103848.2;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC117567436;gene_biotype=protein_coding;gene_id=117567436;gene_name=LOC117567436;hog=N1.HOG0011065;model_evidence=Supporting evidence includes similarity to: 2 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 2 bases in 1 codon;product=KN motif and ankyrin repeat domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_034247444.2;transcript_name=XM_034247444.2
-NC_047629.2	Gnomon	exon	8737776	8738708	.	-	.	ID=exon-E00000068313;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8738769	8738969	.	-	.	ID=exon-E00000068314;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8739054	8739266	.	-	.	ID=exon-E00000068315;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8739331	8739577	.	-	.	ID=exon-E00000068316;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8739650	8740165	.	-	.	ID=exon-E00000068317;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8741945	8742079	.	-	.	ID=exon-E00000068318;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8742081	8743333	.	-	.	ID=exon-E00000068319;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8743392	8743795	.	-	.	ID=exon-E00000068320;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8749374	8749869	.	-	.	ID=exon-E00000068321;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8749984	8750258	.	-	.	ID=exon-E00000068322;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8756104	8756147	.	-	.	ID=exon-E00000068323;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	exon	8759022	8759203	.	-	.	ID=exon-E00000068324;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8738547	8738708	.	-	0	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8738769	8738969	.	-	0	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8739054	8739266	.	-	0	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8739331	8739577	.	-	1	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8739650	8740165	.	-	1	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8741945	8742079	.	-	1	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8742081	8743333	.	-	0	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8743392	8743795	.	-	2	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8749374	8749869	.	-	0	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8749984	8750258	.	-	2	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8756104	8756147	.	-	1	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	Gnomon	CDS	8759022	8759188	.	-	0	ID=cds-C00000010698;Parent=Dalbomicans_M00000010898
-NC_047629.2	AGAT	five_prime_UTR	8759189	8759203	.	-	.	ID=five_prime_utr-F00000009566;Parent=Dalbomicans_M00000010898
-NC_047629.2	AGAT	three_prime_UTR	8737776	8738546	.	-	.	ID=three_prime_utr-T00000009462;Parent=Dalbomicans_M00000010898
 NC_047629.2	Gnomon	gene	13565368	13568026	.	+	.	ID=gene-G00000007262;Name=LOC117568790;dbxref=GeneID:117568790;description=cytochrome P450 9c1;gbkey=Gene;gene=LOC117568790;gene_biotype=protein_coding;gene_id=117568790;gene_name=LOC117568790;transcript_biotype=protein_coding;transcript_id=XP_051860241.1;transcript_name=XP_051860241.1
 NC_047629.2	Gnomon	mRNA	13565368	13568021	.	+	.	ID=Dalbomicans_M00000011833;Parent=gene-G00000007262;Name=XM_034249629.2;dbxref=GeneID:117568790 Genbank:XM_034249629.2;dmel_orthologs=rna-NM_136976.2|rna-NM_079126.3;gbkey=mRNA;gene=LOC117568790;gene_biotype=protein_coding;gene_id=117568790;gene_name=LOC117568790;hog=N1.HOG0002951;model_evidence=Supporting evidence includes similarity to: 29 Proteins;product=cytochrome P450 9c1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034249629.2;transcript_name=XM_034249629.2
 NC_047629.2	Gnomon	exon	13565368	13566251	.	+	.	ID=exon-E00000075080;Parent=Dalbomicans_M00000011833
@@ -1216,145 +805,6 @@ NC_047629.2	Gnomon	exon	16844962	16846016	.	-	.	ID=exon-E00000078966;Parent=Dalb
 NC_047629.2	Gnomon	CDS	16844481	16844902	.	-	2	ID=cds-C00000012303;Parent=Dalbomicans_M00000012550
 NC_047629.2	Gnomon	CDS	16844962	16846000	.	-	0	ID=cds-C00000012303;Parent=Dalbomicans_M00000012550
 NC_047629.2	AGAT	five_prime_UTR	16846001	16846016	.	-	.	ID=five_prime_utr-F00000011052;Parent=Dalbomicans_M00000012550
-NC_047629.2	Gnomon	gene	16964353	16968409	.	-	.	ID=gene-G00000007727;Name=LOC117567904;dbxref=GeneID:117567904;description=transitional endoplasmic reticulum ATPase TER94;gbkey=Gene;gene=LOC117567904;gene_biotype=protein_coding;gene_id=117567904;gene_name=LOC117567904;transcript_biotype=protein_coding;transcript_id=XP_034104072.1;transcript_name=XP_034104072.1
-NC_047629.2	Gnomon	mRNA	16964353	16967732	.	-	.	ID=Dalbomicans_M00000012633;Parent=gene-G00000007727;Name=XM_034248179.2;dbxref=GeneID:117567904 Genbank:XM_034248179.2;dmel_orthologs=rna-NM_001103779.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117567904;gene_biotype=protein_coding;gene_id=117567904;gene_name=LOC117567904;hog=N1.HOG0009675;model_evidence=Supporting evidence includes similarity to: 12 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034248179.2;transcript_name=XM_034248179.2
-NC_047629.2	Gnomon	exon	16964353	16964769	.	-	.	ID=exon-E00000079458;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	exon	16964841	16964995	.	-	.	ID=exon-E00000079459;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	exon	16965064	16966653	.	-	.	ID=exon-E00000079460;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	exon	16966755	16967201	.	-	.	ID=exon-E00000079461;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	exon	16967297	16967399	.	-	.	ID=exon-E00000079462;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	exon	16967496	16967732	.	-	.	ID=exon-E00000079463;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	CDS	16964676	16964769	.	-	1	ID=cds-C00000012385;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	CDS	16964841	16964995	.	-	0	ID=cds-C00000012385;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	CDS	16965064	16966653	.	-	0	ID=cds-C00000012385;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	CDS	16966755	16967201	.	-	0	ID=cds-C00000012385;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	CDS	16967297	16967399	.	-	1	ID=cds-C00000012385;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	CDS	16967496	16967704	.	-	0	ID=cds-C00000012385;Parent=Dalbomicans_M00000012633
-NC_047629.2	AGAT	five_prime_UTR	16967705	16967732	.	-	.	ID=five_prime_utr-F00000011134;Parent=Dalbomicans_M00000012633
-NC_047629.2	AGAT	three_prime_UTR	16964353	16964675	.	-	.	ID=three_prime_utr-T00000011011;Parent=Dalbomicans_M00000012633
-NC_047629.2	Gnomon	mRNA	16964353	16968408	.	-	.	ID=Dalbomicans_M00000012634;Parent=gene-G00000007727;Name=XM_034248182.2;dbxref=GeneID:117567904 Genbank:XM_034248182.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117567904;gene_biotype=protein_coding;gene_id=117567904;gene_name=LOC117567904;model_evidence=Supporting evidence includes similarity to: 16 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_034248182.2;transcript_name=XM_034248182.2
-NC_047629.2	Gnomon	exon	16964353	16964769	.	-	.	ID=exon-E00000079464;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	exon	16964841	16964995	.	-	.	ID=exon-E00000079465;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	exon	16965064	16966653	.	-	.	ID=exon-E00000079466;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	exon	16966755	16967201	.	-	.	ID=exon-E00000079467;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	exon	16967297	16967399	.	-	.	ID=exon-E00000079468;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	exon	16968239	16968408	.	-	.	ID=exon-E00000079469;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	CDS	16964676	16964769	.	-	1	ID=cds-C00000012386;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	CDS	16964841	16964995	.	-	0	ID=cds-C00000012386;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	CDS	16965064	16966653	.	-	0	ID=cds-C00000012386;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	CDS	16966755	16967201	.	-	0	ID=cds-C00000012386;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	CDS	16967297	16967399	.	-	1	ID=cds-C00000012386;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	CDS	16968239	16968255	.	-	0	ID=cds-C00000012386;Parent=Dalbomicans_M00000012634
-NC_047629.2	AGAT	five_prime_UTR	16968256	16968408	.	-	.	ID=five_prime_utr-F00000011135;Parent=Dalbomicans_M00000012634
-NC_047629.2	AGAT	three_prime_UTR	16964353	16964675	.	-	.	ID=three_prime_utr-T00000011012;Parent=Dalbomicans_M00000012634
-NC_047629.2	Gnomon	mRNA	16964353	16968409	.	-	.	ID=Dalbomicans_M00000012635;Parent=gene-G00000007727;Name=XM_034248181.2;dbxref=GeneID:117567904 Genbank:XM_034248181.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117567904;gene_biotype=protein_coding;gene_id=117567904;gene_name=LOC117567904;model_evidence=Supporting evidence includes similarity to: 12 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034248181.2;transcript_name=XM_034248181.2
-NC_047629.2	Gnomon	exon	16964353	16964769	.	-	.	ID=exon-E00000079470;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	exon	16964841	16964995	.	-	.	ID=exon-E00000079471;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	exon	16965064	16966653	.	-	.	ID=exon-E00000079472;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	exon	16966755	16967201	.	-	.	ID=exon-E00000079473;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	exon	16967297	16967402	.	-	.	ID=exon-E00000079474;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	exon	16968239	16968409	.	-	.	ID=exon-E00000079475;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	CDS	16964676	16964769	.	-	1	ID=cds-C00000012387;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	CDS	16964841	16964995	.	-	0	ID=cds-C00000012387;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	CDS	16965064	16966653	.	-	0	ID=cds-C00000012387;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	CDS	16966755	16967201	.	-	0	ID=cds-C00000012387;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	CDS	16967297	16967402	.	-	1	ID=cds-C00000012387;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	CDS	16968239	16968255	.	-	0	ID=cds-C00000012387;Parent=Dalbomicans_M00000012635
-NC_047629.2	AGAT	five_prime_UTR	16968256	16968409	.	-	.	ID=five_prime_utr-F00000011136;Parent=Dalbomicans_M00000012635
-NC_047629.2	AGAT	three_prime_UTR	16964353	16964675	.	-	.	ID=three_prime_utr-T00000011013;Parent=Dalbomicans_M00000012635
-NC_047629.2	Gnomon	gene	20372955	20414975	.	+	.	ID=gene-G00000008139;Name=LOC117570368;dbxref=GeneID:117570368;description=neogenin;gbkey=Gene;gene=LOC117570368;gene_biotype=protein_coding;gene_id=117570368;gene_name=LOC117570368;transcript_biotype=protein_coding;transcript_id=XP_034107853.1;transcript_name=XP_034107853.1
-NC_047629.2	Gnomon	mRNA	20372955	20414975	.	+	.	ID=Dalbomicans_M00000013301;Parent=gene-G00000008139;Name=XM_034251958.2;dbxref=GeneID:117570368 Genbank:XM_034251958.2;dmel_orthologs=rna-NM_078992.3;gbkey=mRNA;gene=LOC117570368;gene_biotype=protein_coding;gene_id=117570368;gene_name=LOC117570368;hog=N1.HOG0007960;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=neogenin%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034251958.2;transcript_name=XM_034251958.2
-NC_047629.2	Gnomon	exon	20372955	20373906	.	+	.	ID=exon-E00000083689;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20407720	20408907	.	+	.	ID=exon-E00000083690;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20409654	20410287	.	+	.	ID=exon-E00000083691;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20410352	20410634	.	+	.	ID=exon-E00000083692;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20410694	20410903	.	+	.	ID=exon-E00000083693;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20410962	20412292	.	+	.	ID=exon-E00000083694;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20412352	20412599	.	+	.	ID=exon-E00000083695;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20412662	20412845	.	+	.	ID=exon-E00000083696;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20413486	20413643	.	+	.	ID=exon-E00000083697;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	exon	20413712	20414975	.	+	.	ID=exon-E00000083698;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20373801	20373906	.	+	0	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20407720	20408907	.	+	2	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20409654	20410287	.	+	2	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20410352	20410634	.	+	1	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20410694	20410903	.	+	0	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20410962	20412292	.	+	0	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20412352	20412599	.	+	1	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20412662	20412845	.	+	2	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20413486	20413643	.	+	1	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	CDS	20413712	20413941	.	+	2	ID=cds-C00000013039;Parent=Dalbomicans_M00000013301
-NC_047629.2	AGAT	five_prime_UTR	20372955	20373800	.	+	.	ID=five_prime_utr-F00000011714;Parent=Dalbomicans_M00000013301
-NC_047629.2	AGAT	three_prime_UTR	20413942	20414975	.	+	.	ID=three_prime_utr-T00000011593;Parent=Dalbomicans_M00000013301
-NC_047629.2	Gnomon	mRNA	20372955	20414975	.	+	.	ID=Dalbomicans_M00000013302;Parent=gene-G00000008139;Name=XM_034251960.2;dbxref=GeneID:117570368 Genbank:XM_034251960.2;gbkey=mRNA;gene=LOC117570368;gene_biotype=protein_coding;gene_id=117570368;gene_name=LOC117570368;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=neogenin%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034251960.2;transcript_name=XM_034251960.2
-NC_047629.2	Gnomon	exon	20372955	20373906	.	+	.	ID=exon-E00000083699;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20407720	20408907	.	+	.	ID=exon-E00000083700;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20409654	20410287	.	+	.	ID=exon-E00000083701;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20410352	20410634	.	+	.	ID=exon-E00000083702;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20410694	20410903	.	+	.	ID=exon-E00000083703;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20410962	20412292	.	+	.	ID=exon-E00000083704;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20412352	20412599	.	+	.	ID=exon-E00000083705;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20412665	20412845	.	+	.	ID=exon-E00000083706;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20413486	20413643	.	+	.	ID=exon-E00000083707;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	exon	20413712	20414975	.	+	.	ID=exon-E00000083708;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20373801	20373906	.	+	0	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20407720	20408907	.	+	2	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20409654	20410287	.	+	2	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20410352	20410634	.	+	1	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20410694	20410903	.	+	0	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20410962	20412292	.	+	0	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20412352	20412599	.	+	1	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20412665	20412845	.	+	2	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20413486	20413643	.	+	1	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	CDS	20413712	20413941	.	+	2	ID=cds-C00000013040;Parent=Dalbomicans_M00000013302
-NC_047629.2	AGAT	five_prime_UTR	20372955	20373800	.	+	.	ID=five_prime_utr-F00000011715;Parent=Dalbomicans_M00000013302
-NC_047629.2	AGAT	three_prime_UTR	20413942	20414975	.	+	.	ID=three_prime_utr-T00000011594;Parent=Dalbomicans_M00000013302
-NC_047629.2	Gnomon	mRNA	20372955	20414975	.	+	.	ID=Dalbomicans_M00000013303;Parent=gene-G00000008139;Name=XM_034251961.2;dbxref=GeneID:117570368 Genbank:XM_034251961.2;gbkey=mRNA;gene=LOC117570368;gene_biotype=protein_coding;gene_id=117570368;gene_name=LOC117570368;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=neogenin%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_034251961.2;transcript_name=XM_034251961.2
-NC_047629.2	Gnomon	exon	20372955	20373906	.	+	.	ID=exon-E00000083709;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20407720	20408907	.	+	.	ID=exon-E00000083710;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20410086	20410287	.	+	.	ID=exon-E00000083711;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20410352	20410634	.	+	.	ID=exon-E00000083712;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20410694	20410903	.	+	.	ID=exon-E00000083713;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20410962	20412292	.	+	.	ID=exon-E00000083714;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20412352	20412599	.	+	.	ID=exon-E00000083715;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20412662	20412845	.	+	.	ID=exon-E00000083716;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20413486	20413643	.	+	.	ID=exon-E00000083717;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	exon	20413712	20414975	.	+	.	ID=exon-E00000083718;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20373801	20373906	.	+	0	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20407720	20408907	.	+	2	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20410086	20410287	.	+	2	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20410352	20410634	.	+	1	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20410694	20410903	.	+	0	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20410962	20412292	.	+	0	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20412352	20412599	.	+	1	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20412662	20412845	.	+	2	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20413486	20413643	.	+	1	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	CDS	20413712	20413941	.	+	2	ID=cds-C00000013041;Parent=Dalbomicans_M00000013303
-NC_047629.2	AGAT	five_prime_UTR	20372955	20373800	.	+	.	ID=five_prime_utr-F00000011716;Parent=Dalbomicans_M00000013303
-NC_047629.2	AGAT	three_prime_UTR	20413942	20414975	.	+	.	ID=three_prime_utr-T00000011595;Parent=Dalbomicans_M00000013303
-NC_047629.2	Gnomon	mRNA	20372955	20414975	.	+	.	ID=Dalbomicans_M00000013304;Parent=gene-G00000008139;Name=XM_034251962.2;dbxref=GeneID:117570368 Genbank:XM_034251962.2;gbkey=mRNA;gene=LOC117570368;gene_biotype=protein_coding;gene_id=117570368;gene_name=LOC117570368;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=neogenin%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_034251962.2;transcript_name=XM_034251962.2
-NC_047629.2	Gnomon	exon	20372955	20373906	.	+	.	ID=exon-E00000083719;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20407720	20408907	.	+	.	ID=exon-E00000083720;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20410086	20410287	.	+	.	ID=exon-E00000083721;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20410352	20410634	.	+	.	ID=exon-E00000083722;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20410694	20410903	.	+	.	ID=exon-E00000083723;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20410962	20412292	.	+	.	ID=exon-E00000083724;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20412352	20412599	.	+	.	ID=exon-E00000083725;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20412665	20412845	.	+	.	ID=exon-E00000083726;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20413486	20413643	.	+	.	ID=exon-E00000083727;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	exon	20413712	20414975	.	+	.	ID=exon-E00000083728;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20373801	20373906	.	+	0	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20407720	20408907	.	+	2	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20410086	20410287	.	+	2	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20410352	20410634	.	+	1	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20410694	20410903	.	+	0	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20410962	20412292	.	+	0	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20412352	20412599	.	+	1	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20412665	20412845	.	+	2	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20413486	20413643	.	+	1	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	Gnomon	CDS	20413712	20413941	.	+	2	ID=cds-C00000013042;Parent=Dalbomicans_M00000013304
-NC_047629.2	AGAT	five_prime_UTR	20372955	20373800	.	+	.	ID=five_prime_utr-F00000011717;Parent=Dalbomicans_M00000013304
-NC_047629.2	AGAT	three_prime_UTR	20413942	20414975	.	+	.	ID=three_prime_utr-T00000011596;Parent=Dalbomicans_M00000013304
 NC_047629.2	Gnomon	gene	20646738	20649215	.	-	.	ID=gene-G00000008168;Name=LOC117571299;dbxref=GeneID:117571299;description=cytochrome P450 4p1-like;gbkey=Gene;gene=LOC117571299;gene_biotype=protein_coding;gene_id=117571299;gene_name=LOC117571299;transcript_biotype=protein_coding;transcript_id=XP_034109260.1;transcript_name=XP_034109260.1
 NC_047629.2	Gnomon	mRNA	20646738	20649215	.	-	.	ID=Dalbomicans_M00000013358;Parent=gene-G00000008168;Name=XM_034253369.2;dbxref=GeneID:117571299 Genbank:XM_034253369.2;dmel_orthologs=rna-NM_136628.3|rna-NM_080089.3|rna-NM_136629.3;gbkey=mRNA;gene=LOC117571299;gene_biotype=protein_coding;gene_id=117571299;gene_name=LOC117571299;hog=N1.HOG0002258;model_evidence=Supporting evidence includes similarity to: 25 Proteins;product=cytochrome P450 4p1-like;transcript_biotype=protein_coding;transcript_id=XM_034253369.2;transcript_name=XM_034253369.2
 NC_047629.2	Gnomon	exon	20646738	20647274	.	-	.	ID=exon-E00000084151;Parent=Dalbomicans_M00000013358
@@ -1460,24 +910,6 @@ NC_047629.2	Gnomon	CDS	20660221	20660421	.	-	2	ID=cds-C00000013101;Parent=Dalbom
 NC_047629.2	Gnomon	CDS	20660482	20660683	.	-	0	ID=cds-C00000013101;Parent=Dalbomicans_M00000013363
 NC_047629.2	AGAT	five_prime_UTR	20660684	20660765	.	-	.	ID=five_prime_utr-F00000011770;Parent=Dalbomicans_M00000013363
 NC_047629.2	AGAT	three_prime_UTR	20660119	20660133	.	-	.	ID=three_prime_utr-T00000011653;Parent=Dalbomicans_M00000013363
-NC_047629.2	Gnomon	gene	20965124	21027144	.	+	.	ID=gene-G00000008204;Name=LOC117572294;dbxref=GeneID:117572294;description=uncharacterized LOC117572294;gbkey=Gene;gene=LOC117572294;gene_biotype=protein_coding;gene_id=117572294;gene_name=LOC117572294;transcript_biotype=protein_coding;transcript_id=XP_034110894.1;transcript_name=XP_034110894.1
-NC_047629.2	Gnomon	mRNA	20965124	21027144	.	+	.	ID=Dalbomicans_M00000013414;Parent=gene-G00000008204;Name=XM_034255003.2;dbxref=GeneID:117572294 Genbank:XM_034255003.2;dmel_orthologs=rna-NM_176229.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117572294;gene_biotype=protein_coding;gene_id=117572294;gene_name=LOC117572294;hog=N1.HOG0014356;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC117572294;transcript_biotype=protein_coding;transcript_id=XM_034255003.2;transcript_name=XM_034255003.2
-NC_047629.2	Gnomon	exon	20965124	20966650	.	+	.	ID=exon-E00000084459;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	exon	21015308	21016441	.	+	.	ID=exon-E00000084460;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	exon	21019628	21020006	.	+	.	ID=exon-E00000084461;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	exon	21020099	21020314	.	+	.	ID=exon-E00000084462;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	exon	21023958	21024373	.	+	.	ID=exon-E00000084463;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	exon	21024614	21024807	.	+	.	ID=exon-E00000084464;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	exon	21024872	21027144	.	+	.	ID=exon-E00000084465;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	CDS	21016074	21016441	.	+	0	ID=cds-C00000013152;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	CDS	21019628	21020006	.	+	1	ID=cds-C00000013152;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	CDS	21020099	21020314	.	+	0	ID=cds-C00000013152;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	CDS	21023958	21024373	.	+	0	ID=cds-C00000013152;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	CDS	21024614	21024807	.	+	1	ID=cds-C00000013152;Parent=Dalbomicans_M00000013414
-NC_047629.2	Gnomon	CDS	21024872	21025095	.	+	2	ID=cds-C00000013152;Parent=Dalbomicans_M00000013414
-NC_047629.2	AGAT	five_prime_UTR	20965124	20966650	.	+	.	ID=five_prime_utr-F00000011817;Parent=Dalbomicans_M00000013414
-NC_047629.2	AGAT	five_prime_UTR	21015308	21016073	.	+	.	ID=five_prime_utr-F00000011817;Parent=Dalbomicans_M00000013414
-NC_047629.2	AGAT	three_prime_UTR	21025096	21027144	.	+	.	ID=three_prime_utr-T00000011700;Parent=Dalbomicans_M00000013414
 NC_047629.2	Gnomon	gene	21028064	21030121	.	+	.	ID=gene-G00000008214;Name=LOC117568663;dbxref=GeneID:117568663;description=cytochrome P450 12b1%2C mitochondrial;gbkey=Gene;gene=LOC117568663;gene_biotype=protein_coding;gene_id=117568663;gene_name=LOC117568663;transcript_biotype=protein_coding;transcript_id=XP_034105356.1;transcript_name=XP_034105356.1
 NC_047629.2	Gnomon	mRNA	21028064	21030121	.	+	.	ID=Dalbomicans_M00000013425;Parent=gene-G00000008214;Name=XM_052005519.1;dbxref=GeneID:117568663 Genbank:XM_052005519.1;dmel_orthologs=rna-NM_137526.3;gbkey=mRNA;gene=LOC117568663;gene_biotype=protein_coding;gene_id=117568663;gene_name=LOC117568663;hog=N1.HOG0012146;model_evidence=Supporting evidence includes similarity to: 25 Proteins;product=cytochrome P450 12b1%2C mitochondrial%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052005519.1;transcript_name=XM_052005519.1
 NC_047629.2	Gnomon	exon	21028064	21028282	.	+	.	ID=exon-E00000084500;Parent=Dalbomicans_M00000013425
@@ -1561,14 +993,6 @@ NC_047629.2	Gnomon	CDS	23329584	23329734	.	-	1	ID=cds-C00000013704;Parent=Dalbom
 NC_047629.2	Gnomon	CDS	23330891	23331195	.	-	0	ID=cds-C00000013704;Parent=Dalbomicans_M00000013977
 NC_047629.2	AGAT	five_prime_UTR	23331196	23331296	.	-	.	ID=five_prime_utr-F00000012314;Parent=Dalbomicans_M00000013977
 NC_047629.2	AGAT	three_prime_UTR	23327308	23327423	.	-	.	ID=three_prime_utr-T00000012186;Parent=Dalbomicans_M00000013977
-NC_047629.2	Gnomon	gene	28720282	28721321	.	-	.	ID=gene-G00000009100;Name=LOC117572623;dbxref=GeneID:117572623;description=charged multivesicular body protein 1b;gbkey=Gene;gene=LOC117572623;gene_biotype=protein_coding;gene_id=117572623;gene_name=LOC117572623;transcript_biotype=protein_coding;transcript_id=XP_034111470.1;transcript_name=XP_034111470.1
-NC_047629.2	Gnomon	mRNA	28720282	28721321	.	-	.	ID=Dalbomicans_M00000014842;Parent=gene-G00000009100;Name=XM_034255579.2;dbxref=GeneID:117572623 Genbank:XM_034255579.2;dmel_orthologs=rna-NM_001300179.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117572623;gene_biotype=protein_coding;gene_id=117572623;gene_name=LOC117572623;hog=N1.HOG0010876;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=charged multivesicular body protein 1b;transcript_biotype=protein_coding;transcript_id=XM_034255579.2;transcript_name=XM_034255579.2
-NC_047629.2	Gnomon	exon	28720282	28721014	.	-	.	ID=exon-E00000093389;Parent=Dalbomicans_M00000014842
-NC_047629.2	Gnomon	exon	28721126	28721321	.	-	.	ID=exon-E00000093390;Parent=Dalbomicans_M00000014842
-NC_047629.2	Gnomon	CDS	28720425	28721014	.	-	2	ID=cds-C00000014561;Parent=Dalbomicans_M00000014842
-NC_047629.2	Gnomon	CDS	28721126	28721147	.	-	0	ID=cds-C00000014561;Parent=Dalbomicans_M00000014842
-NC_047629.2	AGAT	five_prime_UTR	28721148	28721321	.	-	.	ID=five_prime_utr-F00000013079;Parent=Dalbomicans_M00000014842
-NC_047629.2	AGAT	three_prime_UTR	28720282	28720424	.	-	.	ID=three_prime_utr-T00000012933;Parent=Dalbomicans_M00000014842
 NC_047629.2	Gnomon	gene	28721507	28723254	.	-	.	ID=gene-G00000009101;Name=LOC117572618;dbxref=GeneID:117572618;description=probable cytochrome P450 12c1%2C mitochondrial;gbkey=Gene;gene=LOC117572618;gene_biotype=protein_coding;gene_id=117572618;gene_name=LOC117572618;transcript_biotype=protein_coding;transcript_id=XP_034111464.1;transcript_name=XP_034111464.1
 NC_047629.2	Gnomon	mRNA	28721507	28723254	.	-	.	ID=Dalbomicans_M00000014843;Parent=gene-G00000009101;Name=XM_034255573.2;dbxref=GeneID:117572618 Genbank:XM_034255573.2;dmel_orthologs=rna-NM_001300180.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117572618;gene_biotype=protein_coding;gene_id=117572618;gene_name=LOC117572618;hog=N1.HOG0002077;model_evidence=Supporting evidence includes similarity to: 31 Proteins;product=probable cytochrome P450 12c1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_034255573.2;transcript_name=XM_034255573.2
 NC_047629.2	Gnomon	exon	28721507	28722663	.	-	.	ID=exon-E00000093391;Parent=Dalbomicans_M00000014843
@@ -1592,37 +1016,6 @@ NC_047629.2	Gnomon	CDS	29533106	29533196	.	+	0	ID=cds-C00000014690;Parent=Dalbom
 NC_047629.2	Gnomon	CDS	29534617	29536043	.	+	2	ID=cds-C00000014690;Parent=Dalbomicans_M00000014973
 NC_047629.2	AGAT	five_prime_UTR	29533064	29533105	.	+	.	ID=five_prime_utr-F00000013197;Parent=Dalbomicans_M00000014973
 NC_047629.2	AGAT	three_prime_UTR	29536044	29536730	.	+	.	ID=three_prime_utr-T00000013045;Parent=Dalbomicans_M00000014973
-NC_047629.2	Gnomon	gene	30655582	30674186	.	-	.	ID=gene-G00000009352;Name=LOC117568536;dbxref=GeneID:117568536;description=protein patched;gbkey=Gene;gene=LOC117568536;gene_biotype=protein_coding;gene_id=117568536;gene_name=LOC117568536;transcript_biotype=protein_coding;transcript_id=XP_034105145.1;transcript_name=XP_034105145.1
-NC_047629.2	Gnomon	mRNA	30655582	30666037	.	-	.	ID=Dalbomicans_M00000015208;Parent=gene-G00000009352;Name=XM_052003811.1;dbxref=GeneID:117568536 Genbank:XM_052003811.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117568536;gene_biotype=protein_coding;gene_id=117568536;gene_name=LOC117568536;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=protein patched%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052003811.1;transcript_name=XM_052003811.1
-NC_047629.2	Gnomon	exon	30655582	30657235	.	-	.	ID=exon-E00000095390;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	exon	30657300	30657571	.	-	.	ID=exon-E00000095391;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	exon	30657666	30657873	.	-	.	ID=exon-E00000095392;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	exon	30657937	30659884	.	-	.	ID=exon-E00000095393;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	exon	30659954	30660507	.	-	.	ID=exon-E00000095394;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	exon	30665818	30666037	.	-	.	ID=exon-E00000095395;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	CDS	30656324	30657235	.	-	0	ID=cds-C00000014918;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	CDS	30657300	30657571	.	-	2	ID=cds-C00000014918;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	CDS	30657666	30657873	.	-	0	ID=cds-C00000014918;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	CDS	30657937	30659884	.	-	1	ID=cds-C00000014918;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	CDS	30659954	30660507	.	-	0	ID=cds-C00000014918;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	CDS	30665818	30665934	.	-	0	ID=cds-C00000014918;Parent=Dalbomicans_M00000015208
-NC_047629.2	AGAT	five_prime_UTR	30665935	30666037	.	-	.	ID=five_prime_utr-F00000013396;Parent=Dalbomicans_M00000015208
-NC_047629.2	AGAT	three_prime_UTR	30655582	30656323	.	-	.	ID=three_prime_utr-T00000013243;Parent=Dalbomicans_M00000015208
-NC_047629.2	Gnomon	mRNA	30655582	30674186	.	-	.	ID=Dalbomicans_M00000015209;Parent=gene-G00000009352;Name=XM_034249254.2;dbxref=GeneID:117568536 Genbank:XM_034249254.2;dmel_orthologs=rna-NM_078937.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117568536;gene_biotype=protein_coding;gene_id=117568536;gene_name=LOC117568536;hog=N1.HOG0007465;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=protein patched%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034249254.2;transcript_name=XM_034249254.2
-NC_047629.2	Gnomon	exon	30655582	30657235	.	-	.	ID=exon-E00000095396;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	exon	30657300	30657571	.	-	.	ID=exon-E00000095397;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	exon	30657666	30657873	.	-	.	ID=exon-E00000095398;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	exon	30657937	30659884	.	-	.	ID=exon-E00000095399;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	exon	30659954	30660507	.	-	.	ID=exon-E00000095400;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	exon	30673132	30674186	.	-	.	ID=exon-E00000095401;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	CDS	30656324	30657235	.	-	0	ID=cds-C00000014919;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	CDS	30657300	30657571	.	-	2	ID=cds-C00000014919;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	CDS	30657666	30657873	.	-	0	ID=cds-C00000014919;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	CDS	30657937	30659884	.	-	1	ID=cds-C00000014919;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	CDS	30659954	30660507	.	-	0	ID=cds-C00000014919;Parent=Dalbomicans_M00000015209
-NC_047629.2	Gnomon	CDS	30673132	30673266	.	-	0	ID=cds-C00000014919;Parent=Dalbomicans_M00000015209
-NC_047629.2	AGAT	five_prime_UTR	30673267	30674186	.	-	.	ID=five_prime_utr-F00000013397;Parent=Dalbomicans_M00000015209
-NC_047629.2	AGAT	three_prime_UTR	30655582	30656323	.	-	.	ID=three_prime_utr-T00000013244;Parent=Dalbomicans_M00000015209
 NC_047629.2	Gnomon	gene	30789102	30791531	.	+	.	ID=gene-G00000009368;Name=LOC117569119;dbxref=GeneID:117569119;description=probable cytochrome P450 4p3;gbkey=Gene;gene=LOC117569119;gene_biotype=protein_coding;gene_id=117569119;gene_name=LOC117569119;transcript_biotype=protein_coding;transcript_id=XP_034106031.1;transcript_name=XP_034106031.1
 NC_047629.2	Gnomon	mRNA	30789102	30791531	.	+	.	ID=Dalbomicans_M00000015231;Parent=gene-G00000009368;Name=XM_034250140.2;dbxref=GeneID:117569119 Genbank:XM_034250140.2;dmel_orthologs=NA;gbkey=mRNA;gene=LOC117569119;gene_biotype=protein_coding;gene_id=117569119;gene_name=LOC117569119;hog=N1.HOG0002257;model_evidence=Supporting evidence includes similarity to: 33 Proteins;product=probable cytochrome P450 4p3;transcript_biotype=protein_coding;transcript_id=XM_034250140.2;transcript_name=XM_034250140.2
 NC_047629.2	Gnomon	exon	30789102	30789399	.	+	.	ID=exon-E00000095532;Parent=Dalbomicans_M00000015231
@@ -1969,31 +1362,6 @@ NC_047631.2	Gnomon	CDS	2909244	2909749	.	-	0	ID=cds-C00000019996;Parent=Dalbomic
 NC_047631.2	Gnomon	CDS	2909820	2909903	.	-	0	ID=cds-C00000019996;Parent=Dalbomicans_M00000020436
 NC_047631.2	AGAT	five_prime_UTR	2909904	2909929	.	-	.	ID=five_prime_utr-F00000017912;Parent=Dalbomicans_M00000020436
 NC_047631.2	AGAT	three_prime_UTR	2907940	2908080	.	-	.	ID=three_prime_utr-T00000017719;Parent=Dalbomicans_M00000020436
-NC_047631.2	Gnomon	gene	2914456	2918738	.	-	.	ID=gene-G00000012466;Name=LOC117575033;dbxref=GeneID:117575033;description=GRIP and coiled-coil domain-containing protein 2;gbkey=Gene;gene=LOC117575033;gene_biotype=protein_coding;gene_id=117575033;gene_name=LOC117575033;transcript_biotype=protein_coding;transcript_id=XP_034115003.1;transcript_name=XP_034115003.1
-NC_047631.2	Gnomon	mRNA	2914456	2917732	.	-	.	ID=Dalbomicans_M00000020439;Parent=gene-G00000012466;Name=XM_052008204.1;dbxref=GeneID:117575033 Genbank:XM_052008204.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117575033;gene_biotype=protein_coding;gene_id=117575033;gene_name=LOC117575033;product=GRIP and coiled-coil domain-containing protein 2%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052008204.1;transcript_name=XM_052008204.1
-NC_047631.2	Gnomon	exon	2914456	2914837	.	-	.	ID=exon-E00000129212;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	exon	2914901	2915018	.	-	.	ID=exon-E00000129213;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	exon	2915080	2917416	.	-	.	ID=exon-E00000129214;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	exon	2917524	2917732	.	-	.	ID=exon-E00000129215;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	CDS	2914749	2914837	.	-	2	ID=cds-C00000019999;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	CDS	2914901	2915018	.	-	0	ID=cds-C00000019999;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	CDS	2915080	2917416	.	-	0	ID=cds-C00000019999;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	CDS	2917524	2917589	.	-	0	ID=cds-C00000019999;Parent=Dalbomicans_M00000020439
-NC_047631.2	AGAT	five_prime_UTR	2917590	2917732	.	-	.	ID=five_prime_utr-F00000017915;Parent=Dalbomicans_M00000020439
-NC_047631.2	AGAT	three_prime_UTR	2914456	2914748	.	-	.	ID=three_prime_utr-T00000017722;Parent=Dalbomicans_M00000020439
-NC_047631.2	Gnomon	mRNA	2914456	2918738	.	-	.	ID=Dalbomicans_M00000020440;Parent=gene-G00000012466;Name=XM_034259112.2;dbxref=GeneID:117575033 Genbank:XM_034259112.2;dmel_orthologs=rna-NM_001104285.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117575033;gene_biotype=protein_coding;gene_id=117575033;gene_name=LOC117575033;hog=N1.HOG0009596;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=GRIP and coiled-coil domain-containing protein 2%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034259112.2;transcript_name=XM_034259112.2
-NC_047631.2	Gnomon	exon	2914456	2914837	.	-	.	ID=exon-E00000129216;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	exon	2914901	2915018	.	-	.	ID=exon-E00000129217;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	exon	2915080	2918171	.	-	.	ID=exon-E00000129218;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	exon	2918239	2918332	.	-	.	ID=exon-E00000129219;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	exon	2918437	2918738	.	-	.	ID=exon-E00000129220;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	CDS	2914749	2914837	.	-	2	ID=cds-C00000020000;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	CDS	2914901	2915018	.	-	0	ID=cds-C00000020000;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	CDS	2915080	2918171	.	-	2	ID=cds-C00000020000;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	CDS	2918239	2918332	.	-	0	ID=cds-C00000020000;Parent=Dalbomicans_M00000020440
-NC_047631.2	Gnomon	CDS	2918437	2918466	.	-	0	ID=cds-C00000020000;Parent=Dalbomicans_M00000020440
-NC_047631.2	AGAT	five_prime_UTR	2918467	2918738	.	-	.	ID=five_prime_utr-F00000017916;Parent=Dalbomicans_M00000020440
-NC_047631.2	AGAT	three_prime_UTR	2914456	2914748	.	-	.	ID=three_prime_utr-T00000017723;Parent=Dalbomicans_M00000020440
 NC_047631.2	Gnomon	gene	3964709	3969414	.	+	.	ID=gene-G00000012624;Name=LOC117576304;dbxref=GeneID:117576304;description=probable cytochrome P450 313b1;gbkey=Gene;gene=LOC117576304;gene_biotype=protein_coding;gene_id=117576304;gene_name=LOC117576304;transcript_biotype=protein_coding;transcript_id=XP_034116850.1;transcript_name=XP_034116850.1
 NC_047631.2	Gnomon	mRNA	3964709	3969414	.	+	.	ID=Dalbomicans_M00000020663;Parent=gene-G00000012624;Name=XM_034260958.2;dbxref=GeneID:117576304 Genbank:XM_034260958.2;dmel_orthologs=rna-NM_141550.3;gbkey=mRNA;gene=LOC117576304;gene_biotype=protein_coding;gene_id=117576304;gene_name=LOC117576304;hog=N1.HOG0011779;model_evidence=Supporting evidence includes similarity to: 14 Proteins;product=probable cytochrome P450 313b1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034260958.2;transcript_name=XM_034260958.2
 NC_047631.2	Gnomon	exon	3964709	3965187	.	+	.	ID=exon-E00000130276;Parent=Dalbomicans_M00000020663
@@ -2027,12 +1395,6 @@ NC_047631.2	Gnomon	CDS	3966834	3967055	.	+	0	ID=cds-C00000020222;Parent=Dalbomic
 NC_047631.2	Gnomon	CDS	3968353	3968940	.	+	0	ID=cds-C00000020222;Parent=Dalbomicans_M00000020664
 NC_047631.2	AGAT	five_prime_UTR	3964710	3965033	.	+	.	ID=five_prime_utr-F00000018083;Parent=Dalbomicans_M00000020664
 NC_047631.2	AGAT	three_prime_UTR	3968941	3969414	.	+	.	ID=three_prime_utr-T00000017880;Parent=Dalbomicans_M00000020664
-NC_047631.2	Gnomon	gene	5160176	5161346	.	-	.	ID=gene-G00000012736;Name=LOC117576155;dbxref=GeneID:117576155;description=phosphoglycerate mutase 2;gbkey=Gene;gene=LOC117576155;gene_biotype=protein_coding;gene_id=117576155;gene_name=LOC117576155;transcript_biotype=protein_coding;transcript_id=XP_034116619.2;transcript_name=XP_034116619.2
-NC_047631.2	Gnomon	mRNA	5160176	5161346	.	-	.	ID=Dalbomicans_M00000020816;Parent=gene-G00000012736;Name=XM_034260728.2;dbxref=GeneID:117576155 Genbank:XM_034260728.2;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117576155;gene_biotype=protein_coding;gene_id=117576155;gene_name=LOC117576155;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 43 Proteins;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_034260728.2;transcript_name=XM_034260728.2
-NC_047631.2	Gnomon	exon	5160176	5161346	.	-	.	ID=exon-E00000131072;Parent=Dalbomicans_M00000020816
-NC_047631.2	Gnomon	CDS	5160410	5161270	.	-	0	ID=cds-C00000020374;Parent=Dalbomicans_M00000020816
-NC_047631.2	AGAT	five_prime_UTR	5161271	5161346	.	-	.	ID=five_prime_utr-F00000018217;Parent=Dalbomicans_M00000020816
-NC_047631.2	AGAT	three_prime_UTR	5160176	5160409	.	-	.	ID=three_prime_utr-T00000018010;Parent=Dalbomicans_M00000020816
 NC_047631.2	Gnomon	gene	5198512	5200485	.	+	.	ID=gene-G00000012738;Name=LOC117576889;dbxref=GeneID:117576889;description=probable cytochrome P450 313a4;gbkey=Gene;gene=LOC117576889;gene_biotype=protein_coding;gene_id=117576889;gene_name=LOC117576889;transcript_biotype=protein_coding;transcript_id=XP_034117914.2;transcript_name=XP_034117914.2
 NC_047631.2	Gnomon	mRNA	5198512	5200485	.	+	.	ID=Dalbomicans_M00000020818;Parent=gene-G00000012738;Name=XM_034262023.2;dbxref=GeneID:117576889 Genbank:XM_034262023.2;dmel_orthologs=rna-NM_141913.3|rna-NM_141912.3|rna-NM_142111.2|rna-NM_141911.3;gbkey=mRNA;gene=LOC117576889;gene_biotype=protein_coding;gene_id=117576889;gene_name=LOC117576889;hog=N1.HOG0002059;model_evidence=Supporting evidence includes similarity to: 13 Proteins;product=probable cytochrome P450 313a4;transcript_biotype=protein_coding;transcript_id=XM_034262023.2;transcript_name=XM_034262023.2
 NC_047631.2	Gnomon	exon	5198512	5198758	.	+	.	ID=exon-E00000131075;Parent=Dalbomicans_M00000020818
@@ -2051,36 +1413,6 @@ NC_047631.2	Gnomon	CDS	5199626	5200202	.	+	0	ID=cds-C00000020376;Parent=Dalbomic
 NC_047631.2	Gnomon	CDS	5200272	5200432	.	+	2	ID=cds-C00000020376;Parent=Dalbomicans_M00000020818
 NC_047631.2	AGAT	five_prime_UTR	5198512	5198613	.	+	.	ID=five_prime_utr-F00000018218;Parent=Dalbomicans_M00000020818
 NC_047631.2	AGAT	three_prime_UTR	5200433	5200485	.	+	.	ID=three_prime_utr-T00000018011;Parent=Dalbomicans_M00000020818
-NC_047631.2	Gnomon	gene	5304084	5306267	.	-	.	ID=gene-G00000012749;Name=LOC117574754;dbxref=GeneID:117574754;description=exonuclease 3'-5' domain-containing protein 2;gbkey=Gene;gene=LOC117574754;gene_biotype=protein_coding;gene_id=117574754;gene_name=LOC117574754;transcript_biotype=protein_coding;transcript_id=XP_034114588.2;transcript_name=XP_034114588.2
-NC_047631.2	Gnomon	mRNA	5304084	5306267	.	-	.	ID=Dalbomicans_M00000020831;Parent=gene-G00000012749;Name=XM_034258697.2;dbxref=GeneID:117574754 Genbank:XM_034258697.2;dmel_orthologs=rna-NM_001260119.2;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574754;gene_biotype=protein_coding;gene_id=117574754;gene_name=LOC117574754;hog=N1.HOG0009819;model_evidence=Supporting evidence includes similarity to: 3 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 1 base in 1 codon;product=exonuclease 3'-5' domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_034258697.2;transcript_name=XM_034258697.2
-NC_047631.2	Gnomon	exon	5304084	5304587	.	-	.	ID=exon-E00000131118;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	exon	5304649	5305249	.	-	.	ID=exon-E00000131119;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	exon	5305252	5305775	.	-	.	ID=exon-E00000131120;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	exon	5305828	5306267	.	-	.	ID=exon-E00000131121;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	CDS	5304173	5304587	.	-	1	ID=cds-C00000020388;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	CDS	5304649	5305249	.	-	2	ID=cds-C00000020388;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	CDS	5305252	5305775	.	-	1	ID=cds-C00000020388;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	CDS	5305828	5306048	.	-	0	ID=cds-C00000020388;Parent=Dalbomicans_M00000020831
-NC_047631.2	AGAT	five_prime_UTR	5306049	5306267	.	-	.	ID=five_prime_utr-F00000018227;Parent=Dalbomicans_M00000020831
-NC_047631.2	AGAT	three_prime_UTR	5304084	5304172	.	-	.	ID=three_prime_utr-T00000018020;Parent=Dalbomicans_M00000020831
-NC_047631.2	Gnomon	gene	7596358	7599863	.	+	.	ID=gene-G00000013006;Name=LOC117574703;dbxref=GeneID:117574703;description=MMS19 nucleotide excision repair protein;gbkey=Gene;gene=LOC117574703;gene_biotype=protein_coding;gene_id=117574703;gene_name=LOC117574703;transcript_biotype=protein_coding;transcript_id=XP_034114506.2;transcript_name=XP_034114506.2
-NC_047631.2	Gnomon	mRNA	7596358	7599863	.	+	.	ID=Dalbomicans_M00000021249;Parent=gene-G00000013006;Name=XM_034258615.2;dbxref=GeneID:117574703 Genbank:XM_034258615.2;dmel_orthologs=rna-NM_141262.3;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574703;gene_biotype=protein_coding;gene_id=117574703;gene_name=LOC117574703;hog=N1.HOG0012729;model_evidence=Supporting evidence includes similarity to: 3 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: deleted 1 base in 1 codon;product=MMS19 nucleotide excision repair protein;transcript_biotype=protein_coding;transcript_id=XM_034258615.2;transcript_name=XM_034258615.2
-NC_047631.2	Gnomon	exon	7596358	7596620	.	+	.	ID=exon-E00000133848;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	exon	7596695	7597078	.	+	.	ID=exon-E00000133849;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	exon	7597140	7597489	.	+	.	ID=exon-E00000133850;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	exon	7597546	7597623	.	+	.	ID=exon-E00000133851;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	exon	7597625	7599004	.	+	.	ID=exon-E00000133852;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	exon	7599068	7599493	.	+	.	ID=exon-E00000133853;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	exon	7599552	7599863	.	+	.	ID=exon-E00000133854;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7596536	7596620	.	+	0	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7596695	7597078	.	+	2	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7597140	7597489	.	+	2	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7597546	7597623	.	+	0	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7597625	7599004	.	+	0	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7599068	7599493	.	+	0	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	Gnomon	CDS	7599552	7599746	.	+	0	ID=cds-C00000020799;Parent=Dalbomicans_M00000021249
-NC_047631.2	AGAT	five_prime_UTR	7596358	7596535	.	+	.	ID=five_prime_utr-F00000018610;Parent=Dalbomicans_M00000021249
-NC_047631.2	AGAT	three_prime_UTR	7599747	7599863	.	+	.	ID=three_prime_utr-T00000018389;Parent=Dalbomicans_M00000021249
 NC_047631.2	Gnomon	gene	11271598	11273834	.	+	.	ID=gene-G00000013436;Name=LOC117574791;dbxref=GeneID:117574791;description=cytochrome P450 315a1%2C mitochondrial;gbkey=Gene;gene=LOC117574791;gene_biotype=protein_coding;gene_id=117574791;gene_name=LOC117574791;transcript_biotype=protein_coding;transcript_id=XP_034114638.1;transcript_name=XP_034114638.1
 NC_047631.2	Gnomon	mRNA	11271598	11273834	.	+	.	ID=Dalbomicans_M00000021896;Parent=gene-G00000013436;Name=XM_034258747.2;dbxref=GeneID:117574791 Genbank:XM_034258747.2;dmel_orthologs=rna-NM_141866.2;gbkey=mRNA;gene=LOC117574791;gene_biotype=protein_coding;gene_id=117574791;gene_name=LOC117574791;hog=N1.HOG0014015;model_evidence=Supporting evidence includes similarity to: 27 Proteins;product=cytochrome P450 315a1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_034258747.2;transcript_name=XM_034258747.2
 NC_047631.2	Gnomon	exon	11271598	11271988	.	+	.	ID=exon-E00000137497;Parent=Dalbomicans_M00000021896
@@ -2113,51 +1445,6 @@ NC_047631.2	Gnomon	CDS	14505626	14505892	.	+	2	ID=cds-C00000022088;Parent=Dalbom
 NC_047631.2	Gnomon	CDS	14505954	14506120	.	+	2	ID=cds-C00000022088;Parent=Dalbomicans_M00000022556
 NC_047631.2	AGAT	five_prime_UTR	14504232	14504288	.	+	.	ID=five_prime_utr-F00000019783;Parent=Dalbomicans_M00000022556
 NC_047631.2	AGAT	three_prime_UTR	14506121	14506147	.	+	.	ID=three_prime_utr-T00000019546;Parent=Dalbomicans_M00000022556
-NC_047631.2	Gnomon	gene	14889057	14891332	.	+	.	ID=gene-G00000013902;Name=LOC117576431;dbxref=GeneID:117576431;description=dnaJ homolog subfamily B member 12;gbkey=Gene;gene=LOC117576431;gene_biotype=protein_coding;gene_id=117576431;gene_name=LOC117576431;transcript_biotype=protein_coding;transcript_id=XP_034117072.2;transcript_name=XP_034117072.2
-NC_047631.2	Gnomon	mRNA	14889057	14891332	.	+	.	ID=Dalbomicans_M00000022625;Parent=gene-G00000013902;Name=XM_034261180.2;dbxref=GeneID:117576431 Genbank:XM_034261180.2;dmel_orthologs=rna-NM_142071.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117576431;gene_biotype=protein_coding;gene_id=117576431;gene_name=LOC117576431;hog=N1.HOG0008107;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=dnaJ homolog subfamily B member 12%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034261180.2;transcript_name=XM_034261180.2
-NC_047631.2	Gnomon	exon	14889057	14889221	.	+	.	ID=exon-E00000141836;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	exon	14889402	14889653	.	+	.	ID=exon-E00000141837;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	exon	14889708	14889891	.	+	.	ID=exon-E00000141838;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	exon	14889953	14890361	.	+	.	ID=exon-E00000141839;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	exon	14890423	14890535	.	+	.	ID=exon-E00000141840;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	exon	14890601	14890764	.	+	.	ID=exon-E00000141841;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	exon	14890824	14891332	.	+	.	ID=exon-E00000141842;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	CDS	14889521	14889653	.	+	0	ID=cds-C00000022157;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	CDS	14889708	14889891	.	+	2	ID=cds-C00000022157;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	CDS	14889953	14890361	.	+	1	ID=cds-C00000022157;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	CDS	14890423	14890535	.	+	0	ID=cds-C00000022157;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	CDS	14890601	14890764	.	+	1	ID=cds-C00000022157;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	CDS	14890824	14890936	.	+	2	ID=cds-C00000022157;Parent=Dalbomicans_M00000022625
-NC_047631.2	AGAT	five_prime_UTR	14889057	14889221	.	+	.	ID=five_prime_utr-F00000019847;Parent=Dalbomicans_M00000022625
-NC_047631.2	AGAT	five_prime_UTR	14889402	14889520	.	+	.	ID=five_prime_utr-F00000019847;Parent=Dalbomicans_M00000022625
-NC_047631.2	AGAT	three_prime_UTR	14890937	14891332	.	+	.	ID=three_prime_utr-T00000019610;Parent=Dalbomicans_M00000022625
-NC_047631.2	Gnomon	mRNA	14889075	14891332	.	+	.	ID=Dalbomicans_M00000022626;Parent=gene-G00000013902;Name=XM_034261181.2;dbxref=GeneID:117576431 Genbank:XM_034261181.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117576431;gene_biotype=protein_coding;gene_id=117576431;gene_name=LOC117576431;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=dnaJ homolog subfamily B member 12%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034261181.2;transcript_name=XM_034261181.2
-NC_047631.2	Gnomon	exon	14889075	14889314	.	+	.	ID=exon-E00000141843;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	exon	14889402	14889653	.	+	.	ID=exon-E00000141844;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	exon	14889708	14889891	.	+	.	ID=exon-E00000141845;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	exon	14889953	14890361	.	+	.	ID=exon-E00000141846;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	exon	14890423	14890535	.	+	.	ID=exon-E00000141847;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	exon	14890601	14890764	.	+	.	ID=exon-E00000141848;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	exon	14890824	14891332	.	+	.	ID=exon-E00000141849;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	CDS	14889521	14889653	.	+	0	ID=cds-C00000022158;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	CDS	14889708	14889891	.	+	2	ID=cds-C00000022158;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	CDS	14889953	14890361	.	+	1	ID=cds-C00000022158;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	CDS	14890423	14890535	.	+	0	ID=cds-C00000022158;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	CDS	14890601	14890764	.	+	1	ID=cds-C00000022158;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	CDS	14890824	14890936	.	+	2	ID=cds-C00000022158;Parent=Dalbomicans_M00000022626
-NC_047631.2	AGAT	five_prime_UTR	14889075	14889314	.	+	.	ID=five_prime_utr-F00000019848;Parent=Dalbomicans_M00000022626
-NC_047631.2	AGAT	five_prime_UTR	14889402	14889520	.	+	.	ID=five_prime_utr-F00000019848;Parent=Dalbomicans_M00000022626
-NC_047631.2	AGAT	three_prime_UTR	14890937	14891332	.	+	.	ID=three_prime_utr-T00000019611;Parent=Dalbomicans_M00000022626
-NC_047631.2	Gnomon	gene	15105094	15106284	.	-	.	ID=gene-G00000013926;Name=LOC117574067;dbxref=GeneID:117574067;description=phosphoglycerate mutase 2;gbkey=Gene;gene=LOC117574067;gene_biotype=protein_coding;gene_id=117574067;gene_name=LOC117574067;transcript_biotype=protein_coding;transcript_id=XP_034113581.1;transcript_name=XP_034113581.1
-NC_047631.2	Gnomon	mRNA	15105094	15106284	.	-	.	ID=Dalbomicans_M00000022679;Parent=gene-G00000013926;Name=XM_034257690.2;dbxref=GeneID:117574067 Genbank:XM_034257690.2;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574067;gene_biotype=protein_coding;gene_id=117574067;gene_name=LOC117574067;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 50 Proteins;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_034257690.2;transcript_name=XM_034257690.2
-NC_047631.2	Gnomon	exon	15105094	15105453	.	-	.	ID=exon-E00000142130;Parent=Dalbomicans_M00000022679
-NC_047631.2	Gnomon	exon	15105509	15106006	.	-	.	ID=exon-E00000142131;Parent=Dalbomicans_M00000022679
-NC_047631.2	Gnomon	exon	15106074	15106284	.	-	.	ID=exon-E00000142132;Parent=Dalbomicans_M00000022679
-NC_047631.2	Gnomon	CDS	15105287	15105453	.	-	2	ID=cds-C00000022210;Parent=Dalbomicans_M00000022679
-NC_047631.2	Gnomon	CDS	15105509	15106006	.	-	2	ID=cds-C00000022210;Parent=Dalbomicans_M00000022679
-NC_047631.2	Gnomon	CDS	15106074	15106176	.	-	0	ID=cds-C00000022210;Parent=Dalbomicans_M00000022679
-NC_047631.2	AGAT	five_prime_UTR	15106177	15106284	.	-	.	ID=five_prime_utr-F00000019898;Parent=Dalbomicans_M00000022679
-NC_047631.2	AGAT	three_prime_UTR	15105094	15105286	.	-	.	ID=three_prime_utr-T00000019661;Parent=Dalbomicans_M00000022679
 NC_047631.2	Gnomon	gene	15977800	15979774	.	-	.	ID=gene-G00000014043;Name=LOC117574273;dbxref=GeneID:117574273;description=probable cytochrome P450 304a1;gbkey=Gene;gene=LOC117574273;gene_biotype=protein_coding;gene_id=117574273;gene_name=LOC117574273;transcript_biotype=protein_coding;transcript_id=XP_034113913.2;transcript_name=XP_034113913.2
 NC_047631.2	Gnomon	mRNA	15977800	15979774	.	-	.	ID=Dalbomicans_M00000022851;Parent=gene-G00000014043;Name=XM_034258022.2;dbxref=GeneID:117574273 Genbank:XM_034258022.2;dmel_orthologs=rna-NM_169484.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574273;gene_biotype=protein_coding;gene_id=117574273;gene_name=LOC117574273;hog=N1.HOG0005967;model_evidence=Supporting evidence includes similarity to: 65 Proteins;product=probable cytochrome P450 304a1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034258022.2;transcript_name=XM_034258022.2
 NC_047631.2	Gnomon	exon	15977800	15978177	.	-	.	ID=exon-E00000143031;Parent=Dalbomicans_M00000022851
@@ -2321,26 +1608,6 @@ NC_047631.2	Gnomon	exon	26657789	26659856	.	+	.	ID=exon-E00000153579;Parent=Dalb
 NC_047631.2	Gnomon	CDS	26658250	26659833	.	+	0	ID=cds-C00000024138;Parent=Dalbomicans_M00000024630
 NC_047631.2	AGAT	five_prime_UTR	26657789	26658249	.	+	.	ID=five_prime_utr-F00000021624;Parent=Dalbomicans_M00000024630
 NC_047631.2	AGAT	three_prime_UTR	26659834	26659856	.	+	.	ID=three_prime_utr-T00000021386;Parent=Dalbomicans_M00000024630
-NC_047631.2	Gnomon	gene	26661335	26663772	.	+	.	ID=gene-G00000015183;Name=LOC117575509;dbxref=GeneID:117575509;description=uncharacterized LOC117575509;gbkey=Gene;gene=LOC117575509;gene_biotype=protein_coding;gene_id=117575509;gene_name=LOC117575509;transcript_biotype=protein_coding;transcript_id=XP_034115647.2;transcript_name=XP_034115647.2
-NC_047631.2	Gnomon	mRNA	26661335	26663772	.	+	.	ID=Dalbomicans_M00000024633;Parent=gene-G00000015183;Name=XM_034259756.2;dbxref=GeneID:117575509 Genbank:XM_034259756.2;dmel_orthologs=rna-NM_142939.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117575509;gene_biotype=protein_coding;gene_id=117575509;gene_name=LOC117575509;hog=N1.HOG0013320;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC117575509;transcript_biotype=protein_coding;transcript_id=XM_034259756.2;transcript_name=XM_034259756.2
-NC_047631.2	Gnomon	exon	26661335	26661502	.	+	.	ID=exon-E00000153585;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	exon	26661570	26661743	.	+	.	ID=exon-E00000153586;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	exon	26661856	26662224	.	+	.	ID=exon-E00000153587;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	exon	26662292	26662560	.	+	.	ID=exon-E00000153588;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	exon	26662633	26663772	.	+	.	ID=exon-E00000153589;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	CDS	26661469	26661502	.	+	0	ID=cds-C00000024141;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	CDS	26661570	26661743	.	+	2	ID=cds-C00000024141;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	CDS	26661856	26662224	.	+	2	ID=cds-C00000024141;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	CDS	26662292	26662560	.	+	2	ID=cds-C00000024141;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	CDS	26662633	26662902	.	+	0	ID=cds-C00000024141;Parent=Dalbomicans_M00000024633
-NC_047631.2	AGAT	five_prime_UTR	26661335	26661468	.	+	.	ID=five_prime_utr-F00000021627;Parent=Dalbomicans_M00000024633
-NC_047631.2	AGAT	three_prime_UTR	26662903	26663772	.	+	.	ID=three_prime_utr-T00000021389;Parent=Dalbomicans_M00000024633
-NC_047631.2	Gnomon	gene	26878100	26880434	.	-	.	ID=gene-G00000015218;Name=LOC117574313;dbxref=GeneID:117574313;description=nuclear pore complex protein Nup88;gbkey=Gene;gene=LOC117574313;gene_biotype=protein_coding;gene_id=117574313;gene_name=LOC117574313;transcript_biotype=protein_coding;transcript_id=XP_034114014.1;transcript_name=XP_034114014.1
-NC_047631.2	Gnomon	mRNA	26878100	26880434	.	-	.	ID=Dalbomicans_M00000024688;Parent=gene-G00000015218;Name=XM_034258123.2;dbxref=GeneID:117574313 Genbank:XM_034258123.2;dmel_orthologs=rna-NM_079606.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574313;gene_biotype=protein_coding;gene_id=117574313;gene_name=LOC117574313;hog=N1.HOG0009687;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=nuclear pore complex protein Nup88;transcript_biotype=protein_coding;transcript_id=XM_034258123.2;transcript_name=XM_034258123.2
-NC_047631.2	Gnomon	exon	26878100	26880434	.	-	.	ID=exon-E00000153857;Parent=Dalbomicans_M00000024688
-NC_047631.2	Gnomon	CDS	26878210	26880348	.	-	0	ID=cds-C00000024196;Parent=Dalbomicans_M00000024688
-NC_047631.2	AGAT	five_prime_UTR	26880349	26880434	.	-	.	ID=five_prime_utr-F00000021676;Parent=Dalbomicans_M00000024688
-NC_047631.2	AGAT	three_prime_UTR	26878100	26878209	.	-	.	ID=three_prime_utr-T00000021438;Parent=Dalbomicans_M00000024688
 NC_047631.2	Gnomon	gene	26880511	26887655	.	-	.	ID=gene-G00000015219;Name=LOC117574315;dbxref=GeneID:117574315;description=uncharacterized LOC117574315;gbkey=Gene;gene=LOC117574315;gene_biotype=protein_coding;gene_id=117574315;gene_name=LOC117574315;transcript_biotype=protein_coding;transcript_id=XP_051862853.1;transcript_name=XP_051862853.1
 NC_047631.2	Gnomon	mRNA	26880511	26887655	.	-	.	ID=Dalbomicans_M00000024689;Parent=gene-G00000015219;Name=XM_052006893.1;dbxref=GeneID:117574315 Genbank:XM_052006893.1;dmel_orthologs=rna-NM_141967.4;gbkey=mRNA;gene=LOC117574315;gene_biotype=protein_coding;gene_id=117574315;gene_name=LOC117574315;hog=N1.HOG0002060;model_evidence=Supporting evidence includes similarity to: 32 Proteins;product=uncharacterized LOC117574315;transcript_biotype=protein_coding;transcript_id=XM_052006893.1;transcript_name=XM_052006893.1
 NC_047631.2	Gnomon	exon	26880511	26880950	.	-	.	ID=exon-E00000153858;Parent=Dalbomicans_M00000024689
@@ -2415,35 +1682,6 @@ NC_047631.2	Gnomon	CDS	26892755	26893138	.	-	2	ID=cds-C00000024200;Parent=Dalbom
 NC_047631.2	Gnomon	CDS	26893195	26893348	.	-	0	ID=cds-C00000024200;Parent=Dalbomicans_M00000024692
 NC_047631.2	AGAT	five_prime_UTR	26893349	26893394	.	-	.	ID=five_prime_utr-F00000021680;Parent=Dalbomicans_M00000024692
 NC_047631.2	AGAT	three_prime_UTR	26891417	26891582	.	-	.	ID=three_prime_utr-T00000021442;Parent=Dalbomicans_M00000024692
-NC_047631.2	Gnomon	gene	26894006	26901209	.	-	.	ID=gene-G00000015223;Name=LOC117574239;dbxref=GeneID:117574239;description=monocarboxylate transporter 10;gbkey=Gene;gene=LOC117574239;gene_biotype=protein_coding;gene_id=117574239;gene_name=LOC117574239;transcript_biotype=protein_coding;transcript_id=XP_034113844.1;transcript_name=XP_034113844.1
-NC_047631.2	Gnomon	mRNA	26894006	26901209	.	-	.	ID=Dalbomicans_M00000024693;Parent=gene-G00000015223;Name=XM_034257952.2;dbxref=GeneID:117574239 Genbank:XM_034257952.2;dmel_orthologs=rna-NM_001202284.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574239;gene_biotype=protein_coding;gene_id=117574239;gene_name=LOC117574239;hog=N1.HOG0008774;model_evidence=Supporting evidence includes similarity to: 8 Proteins;product=monocarboxylate transporter 10%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034257952.2;transcript_name=XM_034257952.2
-NC_047631.2	Gnomon	exon	26894006	26894115	.	-	.	ID=exon-E00000153887;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	exon	26894811	26894909	.	-	.	ID=exon-E00000153888;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	exon	26894968	26895054	.	-	.	ID=exon-E00000153889;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	exon	26895119	26895902	.	-	.	ID=exon-E00000153890;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	exon	26895957	26896321	.	-	.	ID=exon-E00000153891;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	exon	26900828	26901209	.	-	.	ID=exon-E00000153892;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	CDS	26894087	26894115	.	-	2	ID=cds-C00000024201;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	CDS	26894811	26894909	.	-	2	ID=cds-C00000024201;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	CDS	26894968	26895054	.	-	2	ID=cds-C00000024201;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	CDS	26895119	26895902	.	-	0	ID=cds-C00000024201;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	CDS	26895957	26896321	.	-	2	ID=cds-C00000024201;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	CDS	26900828	26901209	.	-	0	ID=cds-C00000024201;Parent=Dalbomicans_M00000024693
-NC_047631.2	AGAT	three_prime_UTR	26894006	26894086	.	-	.	ID=three_prime_utr-T00000021443;Parent=Dalbomicans_M00000024693
-NC_047631.2	Gnomon	mRNA	26894241	26901209	.	-	.	ID=Dalbomicans_M00000024694;Parent=gene-G00000015223;Name=XM_034257953.2;dbxref=GeneID:117574239 Genbank:XM_034257953.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117574239;gene_biotype=protein_coding;gene_id=117574239;gene_name=LOC117574239;model_evidence=Supporting evidence includes similarity to: 8 Proteins;product=monocarboxylate transporter 10%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034257953.2;transcript_name=XM_034257953.2
-NC_047631.2	Gnomon	exon	26894241	26894385	.	-	.	ID=exon-E00000153893;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	exon	26894811	26894909	.	-	.	ID=exon-E00000153894;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	exon	26894968	26895054	.	-	.	ID=exon-E00000153895;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	exon	26895119	26895902	.	-	.	ID=exon-E00000153896;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	exon	26895957	26896321	.	-	.	ID=exon-E00000153897;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	exon	26900828	26901209	.	-	.	ID=exon-E00000153898;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	CDS	26894381	26894385	.	-	2	ID=cds-C00000024202;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	CDS	26894811	26894909	.	-	2	ID=cds-C00000024202;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	CDS	26894968	26895054	.	-	2	ID=cds-C00000024202;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	CDS	26895119	26895902	.	-	0	ID=cds-C00000024202;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	CDS	26895957	26896321	.	-	2	ID=cds-C00000024202;Parent=Dalbomicans_M00000024694
-NC_047631.2	Gnomon	CDS	26900828	26901209	.	-	0	ID=cds-C00000024202;Parent=Dalbomicans_M00000024694
-NC_047631.2	AGAT	three_prime_UTR	26894241	26894380	.	-	.	ID=three_prime_utr-T00000021444;Parent=Dalbomicans_M00000024694
 NC_047631.2	Gnomon	gene	28621823	28629855	.	+	.	ID=gene-G00000015416;Name=LOC117575862;dbxref=GeneID:117575862;description=cytochrome P450 4c3;gbkey=Gene;gene=LOC117575862;gene_biotype=protein_coding;gene_id=117575862;gene_name=LOC117575862;transcript_biotype=protein_coding;transcript_id=XP_034116174.1;transcript_name=XP_034116174.1
 NC_047631.2	Gnomon	mRNA	28621823	28629855	.	+	.	ID=Dalbomicans_M00000025066;Parent=gene-G00000015416;Name=XM_034260283.2;dbxref=GeneID:117575862 Genbank:XM_034260283.2;dmel_orthologs=rna-NM_079859.4;gbkey=mRNA;gene=LOC117575862;gene_biotype=protein_coding;gene_id=117575862;gene_name=LOC117575862;hog=N1.HOG0014894;model_evidence=Supporting evidence includes similarity to: 73 Proteins;product=cytochrome P450 4c3;transcript_biotype=protein_coding;transcript_id=XM_034260283.2;transcript_name=XM_034260283.2
 NC_047631.2	Gnomon	exon	28621823	28622109	.	+	.	ID=exon-E00000156210;Parent=Dalbomicans_M00000025066
@@ -2464,18 +1702,6 @@ NC_047631.2	Gnomon	CDS	28628897	28629176	.	+	0	ID=cds-C00000024569;Parent=Dalbom
 NC_047631.2	Gnomon	CDS	28629237	28629577	.	+	2	ID=cds-C00000024569;Parent=Dalbomicans_M00000025066
 NC_047631.2	AGAT	five_prime_UTR	28621823	28621874	.	+	.	ID=five_prime_utr-F00000022012;Parent=Dalbomicans_M00000025066
 NC_047631.2	AGAT	three_prime_UTR	28629578	28629855	.	+	.	ID=three_prime_utr-T00000021775;Parent=Dalbomicans_M00000025066
-NC_047631.2	Gnomon	gene	31610584	31617503	.	-	.	ID=gene-G00000015777;Name=LOC117573995;dbxref=GeneID:117573995;description=uncharacterized LOC117573995;gbkey=Gene;gene=LOC117573995;gene_biotype=protein_coding;gene_id=117573995;gene_name=LOC117573995;transcript_biotype=protein_coding;transcript_id=XP_034113434.1;transcript_name=XP_034113434.1
-NC_047631.2	Gnomon	mRNA	31610584	31617503	.	-	.	ID=Dalbomicans_M00000025608;Parent=gene-G00000015777;Name=XM_034257543.2;dbxref=GeneID:117573995 Genbank:XM_034257543.2;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117573995;gene_biotype=protein_coding;gene_id=117573995;gene_name=LOC117573995;hog=N1.HOG0013290;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=uncharacterized LOC117573995;transcript_biotype=protein_coding;transcript_id=XM_034257543.2;transcript_name=XM_034257543.2
-NC_047631.2	Gnomon	exon	31610584	31615246	.	-	.	ID=exon-E00000159476;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	exon	31615304	31615760	.	-	.	ID=exon-E00000159477;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	exon	31615825	31616067	.	-	.	ID=exon-E00000159478;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	exon	31616128	31617503	.	-	.	ID=exon-E00000159479;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	CDS	31612580	31615246	.	-	0	ID=cds-C00000025095;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	CDS	31615304	31615760	.	-	1	ID=cds-C00000025095;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	CDS	31615825	31616067	.	-	1	ID=cds-C00000025095;Parent=Dalbomicans_M00000025608
-NC_047631.2	Gnomon	CDS	31616128	31616945	.	-	0	ID=cds-C00000025095;Parent=Dalbomicans_M00000025608
-NC_047631.2	AGAT	five_prime_UTR	31616946	31617503	.	-	.	ID=five_prime_utr-F00000022481;Parent=Dalbomicans_M00000025608
-NC_047631.2	AGAT	three_prime_UTR	31610584	31612579	.	-	.	ID=three_prime_utr-T00000022240;Parent=Dalbomicans_M00000025608
 NC_047631.2	Gnomon	gene	31619694	31621647	.	-	.	ID=gene-G00000015779;Name=LOC117575410;dbxref=GeneID:117575410;description=cytochrome P450 CYP12A2-like;gbkey=Gene;gene=LOC117575410;gene_biotype=protein_coding;gene_id=117575410;gene_name=LOC117575410;transcript_biotype=protein_coding;transcript_id=XP_034115481.1;transcript_name=XP_034115481.1
 NC_047631.2	Gnomon	mRNA	31619694	31621647	.	-	.	ID=Dalbomicans_M00000025610;Parent=gene-G00000015779;Name=XM_034259590.2;dbxref=GeneID:117575410 Genbank:XM_034259590.2;dmel_orthologs=NA;gbkey=mRNA;gene=LOC117575410;gene_biotype=protein_coding;gene_id=117575410;gene_name=LOC117575410;hog=N1.HOG0002074;model_evidence=Supporting evidence includes similarity to: 38 Proteins;product=cytochrome P450 CYP12A2-like;transcript_biotype=protein_coding;transcript_id=XM_034259590.2;transcript_name=XM_034259590.2
 NC_047631.2	Gnomon	exon	31619694	31620346	.	-	.	ID=exon-E00000159484;Parent=Dalbomicans_M00000025610
@@ -2512,121 +1738,6 @@ NC_047631.2	Gnomon	CDS	31624906	31625947	.	-	1	ID=cds-C00000025099;Parent=Dalbom
 NC_047631.2	Gnomon	CDS	31626011	31626127	.	-	1	ID=cds-C00000025099;Parent=Dalbomicans_M00000025612
 NC_047631.2	Gnomon	CDS	31626184	31626575	.	-	0	ID=cds-C00000025099;Parent=Dalbomicans_M00000025612
 NC_047631.2	Gnomon	CDS	31626638	31626694	.	-	0	ID=cds-C00000025099;Parent=Dalbomicans_M00000025612
-NC_047631.2	Gnomon	gene	31627459	31665904	.	-	.	ID=gene-G00000015782;Name=LOC117573864;dbxref=GeneID:117573864;description=serine-rich adhesin for platelets;gbkey=Gene;gene=LOC117573864;gene_biotype=protein_coding;gene_id=117573864;gene_name=LOC117573864;transcript_biotype=protein_coding;transcript_id=XP_034113227.1;transcript_name=XP_034113227.1
-NC_047631.2	Gnomon	mRNA	31627459	31665904	.	-	.	ID=Dalbomicans_M00000025613;Parent=gene-G00000015782;Name=XM_034257336.2;dbxref=GeneID:117573864 Genbank:XM_034257336.2;dmel_orthologs=rna-NM_142524.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117573864;gene_biotype=protein_coding;gene_id=117573864;gene_name=LOC117573864;hog=N1.HOG0008330;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=serine-rich adhesin for platelets%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034257336.2;transcript_name=XM_034257336.2
-NC_047631.2	Gnomon	exon	31627459	31628426	.	-	.	ID=exon-E00000159498;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31628488	31629263	.	-	.	ID=exon-E00000159499;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31629331	31629468	.	-	.	ID=exon-E00000159500;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31629532	31629677	.	-	.	ID=exon-E00000159501;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31629742	31630446	.	-	.	ID=exon-E00000159502;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31631835	31635126	.	-	.	ID=exon-E00000159503;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31646569	31646641	.	-	.	ID=exon-E00000159504;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	exon	31664704	31665904	.	-	.	ID=exon-E00000159505;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	CDS	31628012	31628426	.	-	1	ID=cds-C00000025100;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	CDS	31628488	31629263	.	-	0	ID=cds-C00000025100;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	CDS	31629331	31629468	.	-	0	ID=cds-C00000025100;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	CDS	31629532	31629677	.	-	2	ID=cds-C00000025100;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	CDS	31629742	31630446	.	-	2	ID=cds-C00000025100;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	CDS	31631835	31635027	.	-	0	ID=cds-C00000025100;Parent=Dalbomicans_M00000025613
-NC_047631.2	AGAT	five_prime_UTR	31635028	31635126	.	-	.	ID=five_prime_utr-F00000022484;Parent=Dalbomicans_M00000025613
-NC_047631.2	AGAT	five_prime_UTR	31646569	31646641	.	-	.	ID=five_prime_utr-F00000022484;Parent=Dalbomicans_M00000025613
-NC_047631.2	AGAT	five_prime_UTR	31664704	31665904	.	-	.	ID=five_prime_utr-F00000022484;Parent=Dalbomicans_M00000025613
-NC_047631.2	AGAT	three_prime_UTR	31627459	31628011	.	-	.	ID=three_prime_utr-T00000022243;Parent=Dalbomicans_M00000025613
-NC_047631.2	Gnomon	mRNA	31627459	31665904	.	-	.	ID=Dalbomicans_M00000025614;Parent=gene-G00000015782;Name=XM_034257339.2;dbxref=GeneID:117573864 Genbank:XM_034257339.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117573864;gene_biotype=protein_coding;gene_id=117573864;gene_name=LOC117573864;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=serine-rich adhesin for platelets%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034257339.2;transcript_name=XM_034257339.2
-NC_047631.2	Gnomon	exon	31627459	31628426	.	-	.	ID=exon-E00000159506;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31628488	31629263	.	-	.	ID=exon-E00000159507;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31629331	31629459	.	-	.	ID=exon-E00000159508;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31629532	31629677	.	-	.	ID=exon-E00000159509;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31629742	31630446	.	-	.	ID=exon-E00000159510;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31631835	31635126	.	-	.	ID=exon-E00000159511;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31646569	31646641	.	-	.	ID=exon-E00000159512;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	exon	31664704	31665904	.	-	.	ID=exon-E00000159513;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	CDS	31628012	31628426	.	-	1	ID=cds-C00000025101;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	CDS	31628488	31629263	.	-	0	ID=cds-C00000025101;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	CDS	31629331	31629459	.	-	0	ID=cds-C00000025101;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	CDS	31629532	31629677	.	-	2	ID=cds-C00000025101;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	CDS	31629742	31630446	.	-	2	ID=cds-C00000025101;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	CDS	31631835	31635027	.	-	0	ID=cds-C00000025101;Parent=Dalbomicans_M00000025614
-NC_047631.2	AGAT	five_prime_UTR	31635028	31635126	.	-	.	ID=five_prime_utr-F00000022485;Parent=Dalbomicans_M00000025614
-NC_047631.2	AGAT	five_prime_UTR	31646569	31646641	.	-	.	ID=five_prime_utr-F00000022485;Parent=Dalbomicans_M00000025614
-NC_047631.2	AGAT	five_prime_UTR	31664704	31665904	.	-	.	ID=five_prime_utr-F00000022485;Parent=Dalbomicans_M00000025614
-NC_047631.2	AGAT	three_prime_UTR	31627459	31628011	.	-	.	ID=three_prime_utr-T00000022244;Parent=Dalbomicans_M00000025614
-NC_047631.2	Gnomon	gene	32838279	32842607	.	-	.	ID=gene-G00000015905;Name=LOC117574104;dbxref=GeneID:117574104;description=protein UBASH3A homolog;gbkey=Gene;gene=LOC117574104;gene_biotype=protein_coding;gene_id=117574104;gene_name=LOC117574104;transcript_biotype=protein_coding;transcript_id=XP_034113638.1;transcript_name=XP_034113638.1
-NC_047631.2	Gnomon	mRNA	32838279	32841611	.	-	.	ID=Dalbomicans_M00000025769;Parent=gene-G00000015905;Name=XM_034257749.2;dbxref=GeneID:117574104 Genbank:XM_034257749.2;gbkey=mRNA;gene=LOC117574104;gene_biotype=protein_coding;gene_id=117574104;gene_name=LOC117574104;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=protein UBASH3A homolog%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_034257749.2;transcript_name=XM_034257749.2
-NC_047631.2	Gnomon	exon	32838279	32839525	.	-	.	ID=exon-E00000160369;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	exon	32839587	32840474	.	-	.	ID=exon-E00000160370;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	exon	32840536	32840863	.	-	.	ID=exon-E00000160371;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	exon	32840934	32841050	.	-	.	ID=exon-E00000160372;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	exon	32841407	32841611	.	-	.	ID=exon-E00000160373;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	CDS	32839284	32839525	.	-	2	ID=cds-C00000025255;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	CDS	32839587	32840474	.	-	2	ID=cds-C00000025255;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	CDS	32840536	32840863	.	-	0	ID=cds-C00000025255;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	CDS	32840934	32841050	.	-	0	ID=cds-C00000025255;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	CDS	32841407	32841493	.	-	0	ID=cds-C00000025255;Parent=Dalbomicans_M00000025769
-NC_047631.2	AGAT	five_prime_UTR	32841494	32841611	.	-	.	ID=five_prime_utr-F00000022621;Parent=Dalbomicans_M00000025769
-NC_047631.2	AGAT	three_prime_UTR	32838279	32839283	.	-	.	ID=three_prime_utr-T00000022380;Parent=Dalbomicans_M00000025769
-NC_047631.2	Gnomon	mRNA	32838279	32841611	.	-	.	ID=Dalbomicans_M00000025770;Parent=gene-G00000015905;Name=XM_034257752.2;dbxref=GeneID:117574104 Genbank:XM_034257752.2;gbkey=mRNA;gene=LOC117574104;gene_biotype=protein_coding;gene_id=117574104;gene_name=LOC117574104;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=protein UBASH3A homolog%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XM_034257752.2;transcript_name=XM_034257752.2
-NC_047631.2	Gnomon	exon	32838279	32839525	.	-	.	ID=exon-E00000160374;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	exon	32839587	32840474	.	-	.	ID=exon-E00000160375;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	exon	32840536	32840863	.	-	.	ID=exon-E00000160376;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	exon	32841407	32841611	.	-	.	ID=exon-E00000160377;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	CDS	32839284	32839525	.	-	2	ID=cds-C00000025256;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	CDS	32839587	32840474	.	-	2	ID=cds-C00000025256;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	CDS	32840536	32840863	.	-	0	ID=cds-C00000025256;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	CDS	32841407	32841493	.	-	0	ID=cds-C00000025256;Parent=Dalbomicans_M00000025770
-NC_047631.2	AGAT	five_prime_UTR	32841494	32841611	.	-	.	ID=five_prime_utr-F00000022622;Parent=Dalbomicans_M00000025770
-NC_047631.2	AGAT	three_prime_UTR	32838279	32839283	.	-	.	ID=three_prime_utr-T00000022381;Parent=Dalbomicans_M00000025770
-NC_047631.2	Gnomon	mRNA	32838279	32841757	.	-	.	ID=Dalbomicans_M00000025771;Parent=gene-G00000015905;Name=XM_034257750.2;dbxref=GeneID:117574104 Genbank:XM_034257750.2;gbkey=mRNA;gene=LOC117574104;gene_biotype=protein_coding;gene_id=117574104;gene_name=LOC117574104;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=protein UBASH3A homolog%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_034257750.2;transcript_name=XM_034257750.2
-NC_047631.2	Gnomon	exon	32838279	32839525	.	-	.	ID=exon-E00000160378;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	exon	32839587	32840474	.	-	.	ID=exon-E00000160379;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	exon	32840536	32840863	.	-	.	ID=exon-E00000160380;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	exon	32840934	32841050	.	-	.	ID=exon-E00000160381;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	exon	32841407	32841508	.	-	.	ID=exon-E00000160382;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	exon	32841686	32841757	.	-	.	ID=exon-E00000160383;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	CDS	32839284	32839525	.	-	2	ID=cds-C00000025257;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	CDS	32839587	32840474	.	-	2	ID=cds-C00000025257;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	CDS	32840536	32840863	.	-	0	ID=cds-C00000025257;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	CDS	32840934	32841050	.	-	0	ID=cds-C00000025257;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	CDS	32841407	32841493	.	-	0	ID=cds-C00000025257;Parent=Dalbomicans_M00000025771
-NC_047631.2	AGAT	five_prime_UTR	32841494	32841508	.	-	.	ID=five_prime_utr-F00000022623;Parent=Dalbomicans_M00000025771
-NC_047631.2	AGAT	five_prime_UTR	32841686	32841757	.	-	.	ID=five_prime_utr-F00000022623;Parent=Dalbomicans_M00000025771
-NC_047631.2	AGAT	three_prime_UTR	32838279	32839283	.	-	.	ID=three_prime_utr-T00000022382;Parent=Dalbomicans_M00000025771
-NC_047631.2	Gnomon	mRNA	32838279	32842607	.	-	.	ID=Dalbomicans_M00000025772;Parent=gene-G00000015905;Name=XM_034257747.2;dbxref=GeneID:117574104 Genbank:XM_034257747.2;dmel_orthologs=NA;gbkey=mRNA;gene=LOC117574104;gene_biotype=protein_coding;gene_id=117574104;gene_name=LOC117574104;hog=N1.HOG0007314;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=protein UBASH3A homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_034257747.2;transcript_name=XM_034257747.2
-NC_047631.2	Gnomon	exon	32838279	32839525	.	-	.	ID=exon-E00000160384;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32839587	32840474	.	-	.	ID=exon-E00000160385;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32840536	32840863	.	-	.	ID=exon-E00000160386;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32840934	32841103	.	-	.	ID=exon-E00000160387;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32841407	32841508	.	-	.	ID=exon-E00000160388;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32841686	32841881	.	-	.	ID=exon-E00000160389;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32841941	32842181	.	-	.	ID=exon-E00000160390;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	exon	32842337	32842607	.	-	.	ID=exon-E00000160391;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32839284	32839525	.	-	2	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32839587	32840474	.	-	2	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32840536	32840863	.	-	0	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32840934	32841103	.	-	2	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32841407	32841508	.	-	2	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32841686	32841881	.	-	0	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32841941	32842181	.	-	1	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	CDS	32842337	32842452	.	-	0	ID=cds-C00000025258;Parent=Dalbomicans_M00000025772
-NC_047631.2	AGAT	five_prime_UTR	32842453	32842607	.	-	.	ID=five_prime_utr-F00000022624;Parent=Dalbomicans_M00000025772
-NC_047631.2	AGAT	three_prime_UTR	32838279	32839283	.	-	.	ID=three_prime_utr-T00000022383;Parent=Dalbomicans_M00000025772
-NC_047631.2	Gnomon	mRNA	32838279	32842607	.	-	.	ID=Dalbomicans_M00000025773;Parent=gene-G00000015905;Name=XM_034257748.2;dbxref=GeneID:117574104 Genbank:XM_034257748.2;gbkey=mRNA;gene=LOC117574104;gene_biotype=protein_coding;gene_id=117574104;gene_name=LOC117574104;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=protein UBASH3A homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_034257748.2;transcript_name=XM_034257748.2
-NC_047631.2	Gnomon	exon	32838279	32839525	.	-	.	ID=exon-E00000160392;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	exon	32839587	32840474	.	-	.	ID=exon-E00000160393;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	exon	32840536	32840863	.	-	.	ID=exon-E00000160394;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	exon	32840934	32841103	.	-	.	ID=exon-E00000160395;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	exon	32841686	32841881	.	-	.	ID=exon-E00000160396;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	exon	32841941	32842181	.	-	.	ID=exon-E00000160397;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	exon	32842337	32842607	.	-	.	ID=exon-E00000160398;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32839284	32839525	.	-	2	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32839587	32840474	.	-	2	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32840536	32840863	.	-	0	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32840934	32841103	.	-	2	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32841686	32841881	.	-	0	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32841941	32842181	.	-	1	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	Gnomon	CDS	32842337	32842452	.	-	0	ID=cds-C00000025259;Parent=Dalbomicans_M00000025773
-NC_047631.2	AGAT	five_prime_UTR	32842453	32842607	.	-	.	ID=five_prime_utr-F00000022625;Parent=Dalbomicans_M00000025773
-NC_047631.2	AGAT	three_prime_UTR	32838279	32839283	.	-	.	ID=three_prime_utr-T00000022384;Parent=Dalbomicans_M00000025773
 NC_047631.2	Gnomon	gene	34222939	34224881	.	-	.	ID=gene-G00000016059;Name=LOC117573752;dbxref=GeneID:117573752;description=probable cytochrome P450 6d4;gbkey=Gene;gene=LOC117573752;gene_biotype=protein_coding;gene_id=117573752;gene_name=LOC117573752;transcript_biotype=protein_coding;transcript_id=XP_034113027.1;transcript_name=XP_034113027.1
 NC_047631.2	Gnomon	mRNA	34222939	34224881	.	-	.	ID=Dalbomicans_M00000026002;Parent=gene-G00000016059;Name=XM_034257136.2;dbxref=GeneID:117573752 Genbank:XM_034257136.2;dmel_orthologs=rna-NM_142825.4;gbkey=mRNA;gene=LOC117573752;gene_biotype=protein_coding;gene_id=117573752;gene_name=LOC117573752;hog=N1.HOG0002015;model_evidence=Supporting evidence includes similarity to: 41 Proteins;product=probable cytochrome P450 6d4;transcript_biotype=protein_coding;transcript_id=XM_034257136.2;transcript_name=XM_034257136.2
 NC_047631.2	Gnomon	exon	34222939	34223875	.	-	.	ID=exon-E00000161599;Parent=Dalbomicans_M00000026002
@@ -2658,34 +1769,6 @@ NC_047631.2	Gnomon	CDS	34226249	34226451	.	-	1	ID=cds-C00000025483;Parent=Dalbom
 NC_047631.2	Gnomon	CDS	34226505	34227193	.	-	0	ID=cds-C00000025483;Parent=Dalbomicans_M00000026004
 NC_047631.2	AGAT	five_prime_UTR	34227194	34227425	.	-	.	ID=five_prime_utr-F00000022822;Parent=Dalbomicans_M00000026004
 NC_047631.2	AGAT	three_prime_UTR	34225520	34225534	.	-	.	ID=three_prime_utr-T00000022577;Parent=Dalbomicans_M00000026004
-NC_047631.2	Gnomon	gene	34227517	34234779	.	-	.	ID=gene-G00000016061;Name=LOC117573749;dbxref=GeneID:117573749;description=activating signal cointegrator 1 complex subunit 3;gbkey=Gene;gene=LOC117573749;gene_biotype=protein_coding;gene_id=117573749;gene_name=LOC117573749;transcript_biotype=protein_coding;transcript_id=XP_034113020.1;transcript_name=XP_034113020.1
-NC_047631.2	Gnomon	mRNA	34227517	34234779	.	-	.	ID=Dalbomicans_M00000026005;Parent=gene-G00000016061;Name=XM_034257129.1;dbxref=GeneID:117573749 Genbank:XM_034257129.1;dmel_orthologs=rna-NM_142215.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC117573749;gene_biotype=protein_coding;gene_id=117573749;gene_name=LOC117573749;hog=N1.HOG0010604;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=activating signal cointegrator 1 complex subunit 3;transcript_biotype=protein_coding;transcript_id=XM_034257129.1;transcript_name=XM_034257129.1
-NC_047631.2	Gnomon	exon	34227517	34228247	.	-	.	ID=exon-E00000161609;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	exon	34228308	34231196	.	-	.	ID=exon-E00000161610;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	exon	34231258	34231666	.	-	.	ID=exon-E00000161611;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	exon	34231722	34232697	.	-	.	ID=exon-E00000161612;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	exon	34232755	34234433	.	-	.	ID=exon-E00000161613;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	exon	34234543	34234779	.	-	.	ID=exon-E00000161614;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	CDS	34227789	34228247	.	-	0	ID=cds-C00000025484;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	CDS	34228308	34231196	.	-	0	ID=cds-C00000025484;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	CDS	34231258	34231666	.	-	1	ID=cds-C00000025484;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	CDS	34231722	34232697	.	-	2	ID=cds-C00000025484;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	CDS	34232755	34234433	.	-	1	ID=cds-C00000025484;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	CDS	34234543	34234682	.	-	0	ID=cds-C00000025484;Parent=Dalbomicans_M00000026005
-NC_047631.2	AGAT	five_prime_UTR	34234683	34234779	.	-	.	ID=five_prime_utr-F00000022823;Parent=Dalbomicans_M00000026005
-NC_047631.2	AGAT	three_prime_UTR	34227517	34227788	.	-	.	ID=three_prime_utr-T00000022578;Parent=Dalbomicans_M00000026005
-NC_047631.2	Gnomon	gene	34674015	34676996	.	+	.	ID=gene-G00000016102;Name=LOC117573738;dbxref=GeneID:117573738;description=DNA ligase 3;gbkey=Gene;gene=LOC117573738;gene_biotype=protein_coding;gene_id=117573738;gene_name=LOC117573738;transcript_biotype=protein_coding;transcript_id=XP_034113007.1;transcript_name=XP_034113007.1
-NC_047631.2	Gnomon	mRNA	34674015	34676996	.	+	.	ID=Dalbomicans_M00000026091;Parent=gene-G00000016102;Name=XM_034257116.2;dbxref=GeneID:117573738 Genbank:XM_034257116.2;dmel_orthologs=rna-NM_141930.3;gbkey=mRNA;gene=LOC117573738;gene_biotype=protein_coding;gene_id=117573738;gene_name=LOC117573738;hog=N1.HOG0007917;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=DNA ligase 3;transcript_biotype=protein_coding;transcript_id=XM_034257116.2;transcript_name=XM_034257116.2
-NC_047631.2	Gnomon	exon	34674015	34674457	.	+	.	ID=exon-E00000162367;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	exon	34674514	34675285	.	+	.	ID=exon-E00000162368;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	exon	34675451	34676623	.	+	.	ID=exon-E00000162369;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	exon	34676683	34676996	.	+	.	ID=exon-E00000162370;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	CDS	34674094	34674457	.	+	0	ID=cds-C00000025570;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	CDS	34674514	34675285	.	+	2	ID=cds-C00000025570;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	CDS	34675451	34676623	.	+	1	ID=cds-C00000025570;Parent=Dalbomicans_M00000026091
-NC_047631.2	Gnomon	CDS	34676683	34676794	.	+	1	ID=cds-C00000025570;Parent=Dalbomicans_M00000026091
-NC_047631.2	AGAT	five_prime_UTR	34674015	34674093	.	+	.	ID=five_prime_utr-F00000022903;Parent=Dalbomicans_M00000026091
-NC_047631.2	AGAT	three_prime_UTR	34676795	34676996	.	+	.	ID=three_prime_utr-T00000022658;Parent=Dalbomicans_M00000026091
 NC_047631.2	Gnomon	gene	34677332	34679616	.	+	.	ID=gene-G00000016103;Name=LOC117573741;dbxref=GeneID:117573741;description=probable cytochrome P450 9f2;gbkey=Gene;gene=LOC117573741;gene_biotype=protein_coding;gene_id=117573741;gene_name=LOC117573741;transcript_biotype=protein_coding;transcript_id=XP_034113010.1;transcript_name=XP_034113010.1
 NC_047631.2	Gnomon	mRNA	34677332	34679616	.	+	.	ID=Dalbomicans_M00000026092;Parent=gene-G00000016103;Name=XM_034257119.2;dbxref=GeneID:117573741 Genbank:XM_034257119.2;dmel_orthologs=rna-NM_001363930.1|rna-NM_141932.3;gbkey=mRNA;gene=LOC117573741;gene_biotype=protein_coding;gene_id=117573741;gene_name=LOC117573741;hog=N1.HOG0005278;model_evidence=Supporting evidence includes similarity to: 71 Proteins;product=probable cytochrome P450 9f2;transcript_biotype=protein_coding;transcript_id=XM_034257119.2;transcript_name=XM_034257119.2
 NC_047631.2	Gnomon	exon	34677332	34677643	.	+	.	ID=exon-E00000162371;Parent=Dalbomicans_M00000026092

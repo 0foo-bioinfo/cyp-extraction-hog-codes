@@ -113,14 +113,6 @@ NW_025063860.1	Gnomon	CDS	17169414	17169976	.	-	1	ID=cds-C00000003143;Parent=Dbi
 NW_025063860.1	Gnomon	CDS	17170044	17170672	.	-	0	ID=cds-C00000003143;Parent=Dbipectinat_M00000003170
 NW_025063860.1	AGAT	five_prime_UTR	17170673	17170692	.	-	.	ID=five_prime_utr-F00000002705;Parent=Dbipectinat_M00000003170
 NW_025063860.1	AGAT	three_prime_UTR	17168961	17169006	.	-	.	ID=three_prime_utr-T00000002655;Parent=Dbipectinat_M00000003170
-NW_025063860.1	Gnomon	gene	17706460	17707367	.	-	.	ID=gene-G00000002387;Name=LOC108134089;dbxref=GeneID:108134089;gbkey=Gene;gene=LOC108134089;gene_biotype=protein_coding;gene_id=108134089;gene_name=LOC108134089;transcript_biotype=protein_coding;transcript_id=XP_017109759.1;transcript_name=XP_017109759.1
-NW_025063860.1	Gnomon	mRNA	17706460	17707367	.	-	.	ID=Dbipectinat_M00000003230;Parent=gene-G00000002387;Name=XM_017254270.2;dbxref=GeneID:108134089 GenBank:XM_017254270.2;dmel_orthologs=rna-NM_001300179.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108134089;gene_biotype=protein_coding;gene_id=108134089;gene_name=LOC108134089;hog=N1.HOG0010876;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=charged multivesicular body protein 1b;transcript_biotype=protein_coding;transcript_id=XM_017254270.2;transcript_name=XM_017254270.2
-NW_025063860.1	Gnomon	exon	17706460	17707123	.	-	.	ID=exon-E00000016514;Parent=Dbipectinat_M00000003230
-NW_025063860.1	Gnomon	exon	17707199	17707367	.	-	.	ID=exon-E00000016515;Parent=Dbipectinat_M00000003230
-NW_025063860.1	Gnomon	CDS	17706534	17707123	.	-	2	ID=cds-C00000003203;Parent=Dbipectinat_M00000003230
-NW_025063860.1	Gnomon	CDS	17707199	17707220	.	-	0	ID=cds-C00000003203;Parent=Dbipectinat_M00000003230
-NW_025063860.1	AGAT	five_prime_UTR	17707221	17707367	.	-	.	ID=five_prime_utr-F00000002751;Parent=Dbipectinat_M00000003230
-NW_025063860.1	AGAT	three_prime_UTR	17706460	17706533	.	-	.	ID=three_prime_utr-T00000002696;Parent=Dbipectinat_M00000003230
 NW_025063860.1	Gnomon	gene	24337706	24352349	.	-	.	ID=gene-G00000003008;Name=LOC108132090;dbxref=GeneID:108132090;gbkey=Gene;gene=LOC108132090;gene_biotype=protein_coding;gene_id=108132090;gene_name=LOC108132090;transcript_biotype=protein_coding;transcript_id=XP_043067847.1;transcript_name=XP_043067847.1
 NW_025063860.1	Gnomon	mRNA	24337706	24352349	.	-	.	ID=Dbipectinat_M00000004106;Parent=gene-G00000003008;Name=XM_043211912.1;dbxref=GeneID:108132090 GenBank:XM_043211912.1;dmel_orthologs=rna-NM_139718.3|rna-NM_001110990.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132090;gene_biotype=protein_coding;gene_id=108132090;gene_name=LOC108132090;hog=N1.HOG0004838;model_evidence=Supporting evidence includes similarity to: 16 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=cytochrome P450 307a1;transcript_biotype=protein_coding;transcript_id=XM_043211912.1;transcript_name=XM_043211912.1
 NW_025063860.1	Gnomon	exon	24337706	24339157	.	-	.	ID=exon-E00000020909;Parent=Dbipectinat_M00000004106
@@ -129,53 +121,6 @@ NW_025063860.1	Gnomon	CDS	24337854	24339157	.	-	2	ID=cds-C00000004070;Parent=Dbi
 NW_025063860.1	Gnomon	CDS	24351808	24352216	.	-	0	ID=cds-C00000004070;Parent=Dbipectinat_M00000004106
 NW_025063860.1	AGAT	five_prime_UTR	24352217	24352349	.	-	.	ID=five_prime_utr-F00000003483;Parent=Dbipectinat_M00000004106
 NW_025063860.1	AGAT	three_prime_UTR	24337706	24337853	.	-	.	ID=three_prime_utr-T00000003399;Parent=Dbipectinat_M00000004106
-NW_025063870.1	Gnomon	gene	6169674	6173514	.	+	.	ID=gene-G00000003737;Name=LOC108124835;dbxref=GeneID:108124835;gbkey=Gene;gene=LOC108124835;gene_biotype=protein_coding;gene_id=108124835;gene_name=LOC108124835;transcript_biotype=protein_coding;transcript_id=XP_017096182.1;transcript_name=XP_017096182.1
-NW_025063870.1	Gnomon	mRNA	6169674	6173514	.	+	.	ID=Dbipectinat_M00000005052;Parent=gene-G00000003737;Name=XM_017240693.2;dbxref=GeneID:108124835 GenBank:XM_017240693.2;dmel_orthologs=rna-NM_130606.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108124835;gene_biotype=protein_coding;gene_id=108124835;gene_name=LOC108124835;hog=N1.HOG0008785;model_evidence=Supporting evidence includes similarity to: 5 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017240693.2;transcript_name=XM_017240693.2
-NW_025063870.1	Gnomon	exon	6169674	6169812	.	+	.	ID=exon-E00000025243;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6169876	6170138	.	+	.	ID=exon-E00000025244;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6170419	6170605	.	+	.	ID=exon-E00000025245;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6170758	6171019	.	+	.	ID=exon-E00000025246;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6171080	6171262	.	+	.	ID=exon-E00000025247;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6171326	6171658	.	+	.	ID=exon-E00000025248;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6171851	6172703	.	+	.	ID=exon-E00000025249;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6172765	6172951	.	+	.	ID=exon-E00000025250;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6173013	6173237	.	+	.	ID=exon-E00000025251;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	exon	6173304	6173514	.	+	.	ID=exon-E00000025252;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6170013	6170138	.	+	0	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6170419	6170605	.	+	0	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6170758	6171019	.	+	2	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6171080	6171262	.	+	1	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6171326	6171658	.	+	1	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6171851	6172703	.	+	1	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6172765	6172951	.	+	0	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6173013	6173237	.	+	2	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	CDS	6173304	6173479	.	+	2	ID=cds-C00000005013;Parent=Dbipectinat_M00000005052
-NW_025063870.1	AGAT	five_prime_UTR	6169674	6169812	.	+	.	ID=five_prime_utr-F00000004170;Parent=Dbipectinat_M00000005052
-NW_025063870.1	AGAT	five_prime_UTR	6169876	6170012	.	+	.	ID=five_prime_utr-F00000004170;Parent=Dbipectinat_M00000005052
-NW_025063870.1	AGAT	three_prime_UTR	6173480	6173514	.	+	.	ID=three_prime_utr-T00000004074;Parent=Dbipectinat_M00000005052
-NW_025063870.1	Gnomon	mRNA	6169674	6173514	.	+	.	ID=Dbipectinat_M00000005053;Parent=gene-G00000003737;Name=XM_017240694.2;dbxref=GeneID:108124835 GenBank:XM_017240694.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108124835;gene_biotype=protein_coding;gene_id=108124835;gene_name=LOC108124835;model_evidence=Supporting evidence includes similarity to: 5 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017240694.2;transcript_name=XM_017240694.2
-NW_025063870.1	Gnomon	exon	6169674	6169812	.	+	.	ID=exon-E00000025253;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6169873	6170138	.	+	.	ID=exon-E00000025254;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6170419	6170605	.	+	.	ID=exon-E00000025255;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6170758	6171019	.	+	.	ID=exon-E00000025256;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6171080	6171262	.	+	.	ID=exon-E00000025257;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6171326	6171658	.	+	.	ID=exon-E00000025258;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6171851	6172703	.	+	.	ID=exon-E00000025259;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6172765	6172951	.	+	.	ID=exon-E00000025260;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6173013	6173237	.	+	.	ID=exon-E00000025261;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	exon	6173304	6173514	.	+	.	ID=exon-E00000025262;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6170013	6170138	.	+	0	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6170419	6170605	.	+	0	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6170758	6171019	.	+	2	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6171080	6171262	.	+	1	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6171326	6171658	.	+	1	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6171851	6172703	.	+	1	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6172765	6172951	.	+	0	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6173013	6173237	.	+	2	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	Gnomon	CDS	6173304	6173479	.	+	2	ID=cds-C00000005014;Parent=Dbipectinat_M00000005053
-NW_025063870.1	AGAT	five_prime_UTR	6169674	6169812	.	+	.	ID=five_prime_utr-F00000004171;Parent=Dbipectinat_M00000005053
-NW_025063870.1	AGAT	five_prime_UTR	6169873	6170012	.	+	.	ID=five_prime_utr-F00000004171;Parent=Dbipectinat_M00000005053
-NW_025063870.1	AGAT	three_prime_UTR	6173480	6173514	.	+	.	ID=three_prime_utr-T00000004075;Parent=Dbipectinat_M00000005053
 NW_025063870.1	Gnomon	gene	6313629	6315462	.	-	.	ID=gene-G00000003756;Name=LOC108124818;dbxref=GeneID:108124818;gbkey=Gene;gene=LOC108124818;gene_biotype=protein_coding;gene_id=108124818;gene_name=LOC108124818;transcript_biotype=protein_coding;transcript_id=XP_017096155.1;transcript_name=XP_017096155.1
 NW_025063870.1	Gnomon	mRNA	6313629	6315462	.	-	.	ID=Dbipectinat_M00000005078;Parent=gene-G00000003756;Name=XM_017240666.2;dbxref=GeneID:108124818 GenBank:XM_017240666.2;dmel_orthologs=rna-NM_001272250.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108124818;gene_biotype=protein_coding;gene_id=108124818;gene_name=LOC108124818;hog=N1.HOG0004735;model_evidence=Supporting evidence includes similarity to: 81 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 4d14;transcript_biotype=protein_coding;transcript_id=XM_017240666.2;transcript_name=XM_017240666.2
 NW_025063870.1	Gnomon	exon	6313629	6314047	.	-	.	ID=exon-E00000025381;Parent=Dbipectinat_M00000005078
@@ -251,47 +196,6 @@ NW_025063870.1	Gnomon	exon	9110137	9112391	.	-	.	ID=exon-E00000027550;Parent=Dbi
 NW_025063870.1	Gnomon	CDS	9110619	9112268	.	-	0	ID=cds-C00000005499;Parent=Dbipectinat_M00000005544
 NW_025063870.1	AGAT	five_prime_UTR	9112269	9112391	.	-	.	ID=five_prime_utr-F00000004591;Parent=Dbipectinat_M00000005544
 NW_025063870.1	AGAT	three_prime_UTR	9110137	9110618	.	-	.	ID=three_prime_utr-T00000004486;Parent=Dbipectinat_M00000005544
-NW_025063870.1	Gnomon	gene	9985963	10004604	.	+	.	ID=gene-G00000004194;Name=LOC108120127;dbxref=GeneID:108120127;gbkey=Gene;gene=LOC108120127;gene_biotype=protein_coding;gene_id=108120127;gene_name=LOC108120127;transcript_biotype=protein_coding;transcript_id=XP_017089135.2;transcript_name=XP_017089135.2
-NW_025063870.1	Gnomon	mRNA	9985963	10001612	.	+	.	ID=Dbipectinat_M00000005683;Parent=gene-G00000004194;Name=XM_043210141.1;dbxref=GeneID:108120127 GenBank:XM_043210141.1;dmel_orthologs=NA;gbkey=mRNA;gene=LOC108120127;gene_biotype=protein_coding;gene_id=108120127;gene_name=LOC108120127;hog=N1.HOG0009865;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_043210141.1;transcript_name=XM_043210141.1
-NW_025063870.1	Gnomon	exon	9985963	9986342	.	+	.	ID=exon-E00000028347;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9991874	9993067	.	+	.	ID=exon-E00000028348;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9993133	9993436	.	+	.	ID=exon-E00000028349;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9993494	9994436	.	+	.	ID=exon-E00000028350;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9994504	9994810	.	+	.	ID=exon-E00000028351;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9994873	9995150	.	+	.	ID=exon-E00000028352;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9995221	9995373	.	+	.	ID=exon-E00000028353;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9997593	9998233	.	+	.	ID=exon-E00000028354;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	exon	9998294	10001612	.	+	.	ID=exon-E00000028355;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9992232	9993067	.	+	0	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9993133	9993436	.	+	1	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9993494	9994436	.	+	0	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9994504	9994810	.	+	2	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9994873	9995150	.	+	1	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9995221	9995373	.	+	2	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9997593	9998233	.	+	2	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	CDS	9998294	10001188	.	+	0	ID=cds-C00000005638;Parent=Dbipectinat_M00000005683
-NW_025063870.1	AGAT	five_prime_UTR	9985963	9986342	.	+	.	ID=five_prime_utr-F00000004715;Parent=Dbipectinat_M00000005683
-NW_025063870.1	AGAT	five_prime_UTR	9991874	9992231	.	+	.	ID=five_prime_utr-F00000004715;Parent=Dbipectinat_M00000005683
-NW_025063870.1	AGAT	three_prime_UTR	10001189	10001612	.	+	.	ID=three_prime_utr-T00000004610;Parent=Dbipectinat_M00000005683
-NW_025063870.1	Gnomon	mRNA	9985963	10004604	.	+	.	ID=Dbipectinat_M00000005684;Parent=gene-G00000004194;Name=XM_017233646.2;dbxref=GeneID:108120127 GenBank:XM_017233646.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108120127;gene_biotype=protein_coding;gene_id=108120127;gene_name=LOC108120127;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=breast carcinoma-amplified sequence 3 homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017233646.2;transcript_name=XM_017233646.2
-NW_025063870.1	Gnomon	exon	9985963	9986342	.	+	.	ID=exon-E00000028356;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	9991874	9993067	.	+	.	ID=exon-E00000028357;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	9993133	9993436	.	+	.	ID=exon-E00000028358;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	9993494	9994436	.	+	.	ID=exon-E00000028359;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	9994504	9994810	.	+	.	ID=exon-E00000028360;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	9994873	9995150	.	+	.	ID=exon-E00000028361;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	9995221	9995373	.	+	.	ID=exon-E00000028362;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	exon	10004014	10004604	.	+	.	ID=exon-E00000028363;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	9992232	9993067	.	+	0	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	9993133	9993436	.	+	1	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	9993494	9994436	.	+	0	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	9994504	9994810	.	+	2	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	9994873	9995150	.	+	1	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	9995221	9995373	.	+	2	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	Gnomon	CDS	10004014	10004534	.	+	2	ID=cds-C00000005639;Parent=Dbipectinat_M00000005684
-NW_025063870.1	AGAT	five_prime_UTR	9985963	9986342	.	+	.	ID=five_prime_utr-F00000004716;Parent=Dbipectinat_M00000005684
-NW_025063870.1	AGAT	five_prime_UTR	9991874	9992231	.	+	.	ID=five_prime_utr-F00000004716;Parent=Dbipectinat_M00000005684
-NW_025063870.1	AGAT	three_prime_UTR	10004535	10004604	.	+	.	ID=three_prime_utr-T00000004611;Parent=Dbipectinat_M00000005684
 NW_025063870.1	Gnomon	gene	10013446	10015978	.	+	.	ID=gene-G00000004197;Name=LOC108120122;dbxref=GeneID:108120122;gbkey=Gene;gene=LOC108120122;gene_biotype=protein_coding;gene_id=108120122;gene_name=LOC108120122;transcript_biotype=protein_coding;transcript_id=XP_017089127.2;transcript_name=XP_017089127.2
 NW_025063870.1	Gnomon	mRNA	10013446	10015978	.	+	.	ID=Dbipectinat_M00000005687;Parent=gene-G00000004197;Name=XM_017233638.2;dbxref=GeneID:108120122 GenBank:XM_017233638.2;dmel_orthologs=rna-NM_132524.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108120122;gene_biotype=protein_coding;gene_id=108120122;gene_name=LOC108120122;hog=N1.HOG0008727;model_evidence=Supporting evidence includes similarity to: 14 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=probable cytochrome P450 28c1;transcript_biotype=protein_coding;transcript_id=XM_017233638.2;transcript_name=XM_017233638.2
 NW_025063870.1	Gnomon	exon	10013446	10013634	.	+	.	ID=exon-E00000028367;Parent=Dbipectinat_M00000005687
@@ -336,51 +240,6 @@ NW_025063870.1	AUGUSTUS	intron	10885396	10885452	1	+	.	ID=intron-I00000000393;Pa
 NW_025063870.1	AUGUSTUS	intron	10885806	10885862	1	+	.	ID=intron-I00000000394;Parent=Dbipectinat_M00000005758
 NW_025063870.1	AUGUSTUS	start_codon	10884814	10884816	.	+	0	ID=start_codon-S00000000482;Parent=Dbipectinat_M00000005758
 NW_025063870.1	AUGUSTUS	stop_codon	10886436	10886438	.	+	0	ID=stop_codon-ST00000000482;Parent=Dbipectinat_M00000005758
-NW_025063870.1	Gnomon	gene	12320483	12326941	.	-	.	ID=gene-G00000004356;Name=LOC108133475;dbxref=GeneID:108133475;gbkey=Gene;gene=LOC108133475;gene_biotype=protein_coding;gene_id=108133475;gene_name=LOC108133475;transcript_biotype=protein_coding;transcript_id=XP_017108902.1;transcript_name=XP_017108902.1
-NW_025063870.1	Gnomon	mRNA	12320483	12326941	.	-	.	ID=Dbipectinat_M00000005942;Parent=gene-G00000004356;Name=XM_017253413.2;dbxref=GeneID:108133475 GenBank:XM_017253413.2;dmel_orthologs=rna-NM_130604.4;gbkey=mRNA;gene=LOC108133475;gene_biotype=protein_coding;gene_id=108133475;gene_name=LOC108133475;hog=N1.HOG0010065;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=WD repeat-containing protein 7;transcript_biotype=protein_coding;transcript_id=XM_017253413.2;transcript_name=XM_017253413.2
-NW_025063870.1	Gnomon	exon	12320483	12325217	.	-	.	ID=exon-E00000030690;Parent=Dbipectinat_M00000005942
-NW_025063870.1	Gnomon	exon	12326186	12326941	.	-	.	ID=exon-E00000030691;Parent=Dbipectinat_M00000005942
-NW_025063870.1	Gnomon	CDS	12320542	12325131	.	-	0	ID=cds-C00000005897;Parent=Dbipectinat_M00000005942
-NW_025063870.1	AGAT	five_prime_UTR	12325132	12325217	.	-	.	ID=five_prime_utr-F00000004929;Parent=Dbipectinat_M00000005942
-NW_025063870.1	AGAT	five_prime_UTR	12326186	12326941	.	-	.	ID=five_prime_utr-F00000004929;Parent=Dbipectinat_M00000005942
-NW_025063870.1	AGAT	three_prime_UTR	12320483	12320541	.	-	.	ID=three_prime_utr-T00000004817;Parent=Dbipectinat_M00000005942
-NW_025063870.1	Gnomon	gene	13119698	13124207	.	+	.	ID=gene-G00000004484;Name=LOC108124089;dbxref=GeneID:108124089;gbkey=Gene;gene=LOC108124089;gene_biotype=protein_coding;gene_id=108124089;gene_name=LOC108124089;transcript_biotype=protein_coding;transcript_id=XP_017095113.2;transcript_name=XP_017095113.2
-NW_025063870.1	Gnomon	mRNA	13119698	13124207	.	+	.	ID=Dbipectinat_M00000006108;Parent=gene-G00000004484;Name=XM_017239624.2;dbxref=GeneID:108124089 GenBank:XM_017239624.2;dmel_orthologs=rna-NM_080314.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108124089;gene_biotype=protein_coding;gene_id=108124089;gene_name=LOC108124089;hog=N1.HOG0005092;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=chromosome-associated kinesin KIF4;transcript_biotype=protein_coding;transcript_id=XM_017239624.2;transcript_name=XM_017239624.2
-NW_025063870.1	Gnomon	exon	13119698	13120020	.	+	.	ID=exon-E00000031363;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	exon	13120088	13120767	.	+	.	ID=exon-E00000031364;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	exon	13120825	13120976	.	+	.	ID=exon-E00000031365;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	exon	13121034	13123333	.	+	.	ID=exon-E00000031366;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	exon	13123430	13123992	.	+	.	ID=exon-E00000031367;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	exon	13124053	13124207	.	+	.	ID=exon-E00000031368;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	CDS	13120088	13120767	.	+	0	ID=cds-C00000006061;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	CDS	13120825	13120976	.	+	1	ID=cds-C00000006061;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	CDS	13121034	13123333	.	+	2	ID=cds-C00000006061;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	CDS	13123430	13123992	.	+	0	ID=cds-C00000006061;Parent=Dbipectinat_M00000006108
-NW_025063870.1	Gnomon	CDS	13124053	13124098	.	+	1	ID=cds-C00000006061;Parent=Dbipectinat_M00000006108
-NW_025063870.1	AGAT	five_prime_UTR	13119698	13120020	.	+	.	ID=five_prime_utr-F00000005065;Parent=Dbipectinat_M00000006108
-NW_025063870.1	AGAT	three_prime_UTR	13124099	13124207	.	+	.	ID=three_prime_utr-T00000004953;Parent=Dbipectinat_M00000006108
-NW_025063897.1	Gnomon	gene	269252	275712	.	+	.	ID=gene-G00000004764;Name=LOC108118842;dbxref=GeneID:108118842;gbkey=Gene;gene=LOC108118842;gene_biotype=protein_coding;gene_id=108118842;gene_name=LOC108118842;transcript_biotype=protein_coding;transcript_id=XP_017087232.2;transcript_name=XP_017087232.2
-NW_025063897.1	Gnomon	mRNA	269252	275712	.	+	.	ID=Dbipectinat_M00000006546;Parent=gene-G00000004764;Name=XM_017231743.2;dbxref=GeneID:108118842 GenBank:XM_017231743.2;dmel_orthologs=rna-NM_136902.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108118842;gene_biotype=protein_coding;gene_id=108118842;gene_name=LOC108118842;hog=N1.HOG0011852;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments;product=proteasome-associated protein ECM29 homolog;transcript_biotype=protein_coding;transcript_id=XM_017231743.2;transcript_name=XM_017231743.2
-NW_025063897.1	Gnomon	exon	269252	269289	.	+	.	ID=exon-E00000034671;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	269419	269549	.	+	.	ID=exon-E00000034672;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	269660	270540	.	+	.	ID=exon-E00000034673;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	270602	271087	.	+	.	ID=exon-E00000034674;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	271149	271615	.	+	.	ID=exon-E00000034675;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	271669	272031	.	+	.	ID=exon-E00000034676;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	272090	272725	.	+	.	ID=exon-E00000034677;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	272793	274024	.	+	.	ID=exon-E00000034678;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	exon	274086	275712	.	+	.	ID=exon-E00000034679;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	269262	269289	.	+	0	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	269419	269549	.	+	2	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	269660	270540	.	+	0	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	270602	271087	.	+	1	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	271149	271615	.	+	1	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	271669	272031	.	+	2	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	272090	272725	.	+	2	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	272793	274024	.	+	2	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	Gnomon	CDS	274086	275525	.	+	0	ID=cds-C00000006497;Parent=Dbipectinat_M00000006546
-NW_025063897.1	AGAT	five_prime_UTR	269252	269261	.	+	.	ID=five_prime_utr-F00000005432;Parent=Dbipectinat_M00000006546
-NW_025063897.1	AGAT	three_prime_UTR	275526	275712	.	+	.	ID=three_prime_utr-T00000005299;Parent=Dbipectinat_M00000006546
 NW_025063897.1	Gnomon	gene	275787	277372	.	-	.	ID=gene-G00000004765;Name=LOC108118845;dbxref=GeneID:108118845;gbkey=Gene;gene=LOC108118845;gene_biotype=protein_coding;gene_id=108118845;gene_name=LOC108118845;transcript_biotype=protein_coding;transcript_id=XP_017087235.2;transcript_name=XP_017087235.2
 NW_025063897.1	Gnomon	mRNA	275787	277372	.	-	.	ID=Dbipectinat_M00000006547;Parent=gene-G00000004765;Name=XM_017231746.2;dbxref=GeneID:108118845 GenBank:XM_017231746.2;dmel_orthologs=rna-NM_136901.2;gbkey=mRNA;gene=LOC108118845;gene_biotype=protein_coding;gene_id=108118845;gene_name=LOC108118845;hog=N1.HOG0016885;model_evidence=Supporting evidence includes similarity to: 26 Proteins%2C and 93%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 6t3;transcript_biotype=protein_coding;transcript_id=XM_017231746.2;transcript_name=XM_017231746.2
 NW_025063897.1	Gnomon	exon	275787	276087	.	-	.	ID=exon-E00000034680;Parent=Dbipectinat_M00000006547
@@ -419,124 +278,6 @@ NW_025063897.1	Gnomon	CDS	280278	281078	.	-	0	ID=cds-C00000006501;Parent=Dbipect
 NW_025063897.1	Gnomon	CDS	281146	281610	.	-	0	ID=cds-C00000006501;Parent=Dbipectinat_M00000006550
 NW_025063897.1	AGAT	five_prime_UTR	281611	281624	.	-	.	ID=five_prime_utr-F00000005435;Parent=Dbipectinat_M00000006550
 NW_025063897.1	AGAT	three_prime_UTR	279537	279877	.	-	.	ID=three_prime_utr-T00000005303;Parent=Dbipectinat_M00000006550
-NW_025063897.1	Gnomon	gene	282419	284511	.	-	.	ID=gene-G00000004768;Name=LOC108118847;dbxref=GeneID:108118847;gbkey=Gene;gene=LOC108118847;gene_biotype=protein_coding;gene_id=108118847;gene_name=LOC108118847;transcript_biotype=protein_coding;transcript_id=XP_017087236.2;transcript_name=XP_017087236.2
-NW_025063897.1	Gnomon	mRNA	282419	284511	.	-	.	ID=Dbipectinat_M00000006551;Parent=gene-G00000004768;Name=XM_017231747.2;dbxref=GeneID:108118847 GenBank:XM_017231747.2;dmel_orthologs=Dmelanogast_M00000015120;gbkey=mRNA;gene=LOC108118847;gene_biotype=protein_coding;gene_id=108118847;gene_name=LOC108118847;hog=N1.HOG0011853;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=methyltransferase-like protein 25;transcript_biotype=protein_coding;transcript_id=XM_017231747.2;transcript_name=XM_017231747.2
-NW_025063897.1	Gnomon	exon	282419	283337	.	-	.	ID=exon-E00000034692;Parent=Dbipectinat_M00000006551
-NW_025063897.1	Gnomon	exon	283889	284080	.	-	.	ID=exon-E00000034693;Parent=Dbipectinat_M00000006551
-NW_025063897.1	Gnomon	exon	284131	284511	.	-	.	ID=exon-E00000034694;Parent=Dbipectinat_M00000006551
-NW_025063897.1	Gnomon	CDS	282438	283337	.	-	0	ID=cds-C00000006502;Parent=Dbipectinat_M00000006551
-NW_025063897.1	Gnomon	CDS	283889	284080	.	-	0	ID=cds-C00000006502;Parent=Dbipectinat_M00000006551
-NW_025063897.1	Gnomon	CDS	284131	284511	.	-	0	ID=cds-C00000006502;Parent=Dbipectinat_M00000006551
-NW_025063897.1	AGAT	three_prime_UTR	282419	282437	.	-	.	ID=three_prime_utr-T00000005304;Parent=Dbipectinat_M00000006551
-NW_025063897.1	Gnomon	gene	289623	299491	.	+	.	ID=gene-G00000004771;Name=LOC108118833;dbxref=GeneID:108118833;gbkey=Gene;gene=LOC108118833;gene_biotype=protein_coding;gene_id=108118833;gene_name=LOC108118833;transcript_biotype=protein_coding;transcript_id=XP_017087206.2;transcript_name=XP_017087206.2
-NW_025063897.1	Gnomon	mRNA	289623	299491	.	+	.	ID=Dbipectinat_M00000006554;Parent=gene-G00000004771;Name=XM_017231716.2;dbxref=GeneID:108118833 GenBank:XM_017231716.2;dmel_orthologs=rna-NM_137155.5;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108118833;gene_biotype=protein_coding;gene_id=108118833;gene_name=LOC108118833;hog=N1.HOG0012822;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=uncharacterized LOC108118833%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017231716.2;transcript_name=XM_017231716.2
-NW_025063897.1	Gnomon	exon	289623	289794	.	+	.	ID=exon-E00000034697;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	290249	290526	.	+	.	ID=exon-E00000034698;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	291612	291737	.	+	.	ID=exon-E00000034699;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	291807	292025	.	+	.	ID=exon-E00000034700;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	292084	292410	.	+	.	ID=exon-E00000034701;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	292472	293162	.	+	.	ID=exon-E00000034702;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	294549	295095	.	+	.	ID=exon-E00000034703;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	295153	295258	.	+	.	ID=exon-E00000034704;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	295318	295420	.	+	.	ID=exon-E00000034705;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	295475	297784	.	+	.	ID=exon-E00000034706;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	297843	298319	.	+	.	ID=exon-E00000034707;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	exon	298383	299491	.	+	.	ID=exon-E00000034708;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	290344	290526	.	+	0	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	291612	291737	.	+	0	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	291807	292025	.	+	0	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	292084	292410	.	+	0	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	292472	293162	.	+	0	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	294549	295095	.	+	2	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	295153	295258	.	+	1	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	295318	295420	.	+	0	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	295475	297784	.	+	2	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	297843	298319	.	+	2	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	CDS	298383	299155	.	+	2	ID=cds-C00000006505;Parent=Dbipectinat_M00000006554
-NW_025063897.1	AGAT	five_prime_UTR	289623	289794	.	+	.	ID=five_prime_utr-F00000005438;Parent=Dbipectinat_M00000006554
-NW_025063897.1	AGAT	five_prime_UTR	290249	290343	.	+	.	ID=five_prime_utr-F00000005438;Parent=Dbipectinat_M00000006554
-NW_025063897.1	AGAT	three_prime_UTR	299156	299491	.	+	.	ID=three_prime_utr-T00000005306;Parent=Dbipectinat_M00000006554
-NW_025063897.1	Gnomon	mRNA	289623	299491	.	+	.	ID=Dbipectinat_M00000006555;Parent=gene-G00000004771;Name=XM_017231717.2;dbxref=GeneID:108118833 GenBank:XM_017231717.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108118833;gene_biotype=protein_coding;gene_id=108118833;gene_name=LOC108118833;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=uncharacterized LOC108118833%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017231717.2;transcript_name=XM_017231717.2
-NW_025063897.1	Gnomon	exon	289623	289794	.	+	.	ID=exon-E00000034709;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	290249	290526	.	+	.	ID=exon-E00000034710;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	291612	291737	.	+	.	ID=exon-E00000034711;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	291807	292025	.	+	.	ID=exon-E00000034712;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	292084	292410	.	+	.	ID=exon-E00000034713;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	292475	293162	.	+	.	ID=exon-E00000034714;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	294549	295095	.	+	.	ID=exon-E00000034715;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	295153	295258	.	+	.	ID=exon-E00000034716;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	295318	295420	.	+	.	ID=exon-E00000034717;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	295475	297784	.	+	.	ID=exon-E00000034718;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	297843	298319	.	+	.	ID=exon-E00000034719;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	exon	298383	299491	.	+	.	ID=exon-E00000034720;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	290344	290526	.	+	0	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	291612	291737	.	+	0	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	291807	292025	.	+	0	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	292084	292410	.	+	0	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	292475	293162	.	+	0	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	294549	295095	.	+	2	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	295153	295258	.	+	1	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	295318	295420	.	+	0	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	295475	297784	.	+	2	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	297843	298319	.	+	2	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	CDS	298383	299155	.	+	2	ID=cds-C00000006506;Parent=Dbipectinat_M00000006555
-NW_025063897.1	AGAT	five_prime_UTR	289623	289794	.	+	.	ID=five_prime_utr-F00000005439;Parent=Dbipectinat_M00000006555
-NW_025063897.1	AGAT	five_prime_UTR	290249	290343	.	+	.	ID=five_prime_utr-F00000005439;Parent=Dbipectinat_M00000006555
-NW_025063897.1	AGAT	three_prime_UTR	299156	299491	.	+	.	ID=three_prime_utr-T00000005307;Parent=Dbipectinat_M00000006555
-NW_025063897.1	Gnomon	mRNA	289623	299491	.	+	.	ID=Dbipectinat_M00000006556;Parent=gene-G00000004771;Name=XM_017231718.2;dbxref=GeneID:108118833 GenBank:XM_017231718.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108118833;gene_biotype=protein_coding;gene_id=108118833;gene_name=LOC108118833;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=uncharacterized LOC108118833%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017231718.2;transcript_name=XM_017231718.2
-NW_025063897.1	Gnomon	exon	289623	289794	.	+	.	ID=exon-E00000034721;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	290249	290526	.	+	.	ID=exon-E00000034722;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	291612	291737	.	+	.	ID=exon-E00000034723;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	291807	292025	.	+	.	ID=exon-E00000034724;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	292084	292410	.	+	.	ID=exon-E00000034725;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	292472	293162	.	+	.	ID=exon-E00000034726;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	294819	295095	.	+	.	ID=exon-E00000034727;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	295153	295258	.	+	.	ID=exon-E00000034728;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	295318	295420	.	+	.	ID=exon-E00000034729;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	295475	297784	.	+	.	ID=exon-E00000034730;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	297843	298319	.	+	.	ID=exon-E00000034731;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	exon	298383	299491	.	+	.	ID=exon-E00000034732;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	290344	290526	.	+	0	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	291612	291737	.	+	0	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	291807	292025	.	+	0	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	292084	292410	.	+	0	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	292472	293162	.	+	0	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	294819	295095	.	+	2	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	295153	295258	.	+	1	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	295318	295420	.	+	0	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	295475	297784	.	+	2	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	297843	298319	.	+	2	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	CDS	298383	299155	.	+	2	ID=cds-C00000006507;Parent=Dbipectinat_M00000006556
-NW_025063897.1	AGAT	five_prime_UTR	289623	289794	.	+	.	ID=five_prime_utr-F00000005440;Parent=Dbipectinat_M00000006556
-NW_025063897.1	AGAT	five_prime_UTR	290249	290343	.	+	.	ID=five_prime_utr-F00000005440;Parent=Dbipectinat_M00000006556
-NW_025063897.1	AGAT	three_prime_UTR	299156	299491	.	+	.	ID=three_prime_utr-T00000005308;Parent=Dbipectinat_M00000006556
-NW_025063897.1	Gnomon	mRNA	289623	299491	.	+	.	ID=Dbipectinat_M00000006557;Parent=gene-G00000004771;Name=XM_017231719.2;dbxref=GeneID:108118833 GenBank:XM_017231719.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108118833;gene_biotype=protein_coding;gene_id=108118833;gene_name=LOC108118833;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=uncharacterized LOC108118833%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_017231719.2;transcript_name=XM_017231719.2
-NW_025063897.1	Gnomon	exon	289623	289794	.	+	.	ID=exon-E00000034733;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	290249	290526	.	+	.	ID=exon-E00000034734;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	291612	291737	.	+	.	ID=exon-E00000034735;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	291807	292025	.	+	.	ID=exon-E00000034736;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	292084	292410	.	+	.	ID=exon-E00000034737;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	292472	293162	.	+	.	ID=exon-E00000034738;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	294834	295095	.	+	.	ID=exon-E00000034739;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	295153	295258	.	+	.	ID=exon-E00000034740;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	295318	295420	.	+	.	ID=exon-E00000034741;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	295475	297784	.	+	.	ID=exon-E00000034742;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	297843	298319	.	+	.	ID=exon-E00000034743;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	exon	298383	299491	.	+	.	ID=exon-E00000034744;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	290344	290526	.	+	0	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	291612	291737	.	+	0	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	291807	292025	.	+	0	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	292084	292410	.	+	0	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	292472	293162	.	+	0	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	294834	295095	.	+	2	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	295153	295258	.	+	1	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	295318	295420	.	+	0	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	295475	297784	.	+	2	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	297843	298319	.	+	2	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	Gnomon	CDS	298383	299155	.	+	2	ID=cds-C00000006508;Parent=Dbipectinat_M00000006557
-NW_025063897.1	AGAT	five_prime_UTR	289623	289794	.	+	.	ID=five_prime_utr-F00000005441;Parent=Dbipectinat_M00000006557
-NW_025063897.1	AGAT	five_prime_UTR	290249	290343	.	+	.	ID=five_prime_utr-F00000005441;Parent=Dbipectinat_M00000006557
-NW_025063897.1	AGAT	three_prime_UTR	299156	299491	.	+	.	ID=three_prime_utr-T00000005309;Parent=Dbipectinat_M00000006557
 NW_025063897.1	Gnomon	gene	2423443	2425377	.	+	.	ID=gene-G00000005089;Name=LOC108122970;dbxref=GeneID:108122970;gbkey=Gene;gene=LOC108122970;gene_biotype=protein_coding;gene_id=108122970;gene_name=LOC108122970;transcript_biotype=protein_coding;transcript_id=XP_017093342.2;transcript_name=XP_017093342.2
 NW_025063897.1	Gnomon	mRNA	2423443	2425377	.	+	.	ID=Dbipectinat_M00000007030;Parent=gene-G00000005089;Name=XM_017237853.2;dbxref=GeneID:108122970 GenBank:XM_017237853.2;dmel_orthologs=rna-NM_078921.4|rna-NM_078922.4;gbkey=mRNA;gene=LOC108122970;gene_biotype=protein_coding;gene_id=108122970;gene_name=LOC108122970;hog=N1.HOG0004554;model_evidence=Supporting evidence includes similarity to: 58 Proteins%2C and 96%25 coverage of the annotated genomic feature by RNAseq alignments;product=cytochrome P450 9b2-like;transcript_biotype=protein_coding;transcript_id=XM_017237853.2;transcript_name=XM_017237853.2
 NW_025063897.1	Gnomon	exon	2423443	2423768	.	+	.	ID=exon-E00000037523;Parent=Dbipectinat_M00000007030
@@ -572,16 +313,6 @@ NW_025063897.1	Gnomon	CDS	2430389	2431025	.	+	0	ID=cds-C00000006980;Parent=Dbipe
 NW_025063897.1	Gnomon	CDS	2431087	2431253	.	+	2	ID=cds-C00000006980;Parent=Dbipectinat_M00000007032
 NW_025063897.1	AGAT	five_prime_UTR	2429425	2429560	.	+	.	ID=five_prime_utr-F00000005849;Parent=Dbipectinat_M00000007032
 NW_025063897.1	AGAT	three_prime_UTR	2431254	2431388	.	+	.	ID=three_prime_utr-T00000005709;Parent=Dbipectinat_M00000007032
-NW_025063897.1	Gnomon	gene	2925142	2926894	.	-	.	ID=gene-G00000005181;Name=LOC108123176;dbxref=GeneID:108123176;gbkey=Gene;gene=LOC108123176;gene_biotype=protein_coding;gene_id=108123176;gene_name=LOC108123176;transcript_biotype=protein_coding;transcript_id=XP_017093720.1;transcript_name=XP_017093720.1
-NW_025063897.1	Gnomon	mRNA	2925142	2926894	.	-	.	ID=Dbipectinat_M00000007143;Parent=gene-G00000005181;Name=XM_017238231.2;dbxref=GeneID:108123176 GenBank:XM_017238231.2;dmel_orthologs=rna-NM_080264.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108123176;gene_biotype=protein_coding;gene_id=108123176;gene_name=LOC108123176;hog=N1.HOG0012542;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=uncharacterized LOC108123176;transcript_biotype=protein_coding;transcript_id=XM_017238231.2;transcript_name=XM_017238231.2
-NW_025063897.1	Gnomon	exon	2925142	2926185	.	-	.	ID=exon-E00000037990;Parent=Dbipectinat_M00000007143
-NW_025063897.1	Gnomon	exon	2926252	2926377	.	-	.	ID=exon-E00000037991;Parent=Dbipectinat_M00000007143
-NW_025063897.1	Gnomon	exon	2926579	2926894	.	-	.	ID=exon-E00000037992;Parent=Dbipectinat_M00000007143
-NW_025063897.1	Gnomon	CDS	2925350	2926185	.	-	2	ID=cds-C00000007091;Parent=Dbipectinat_M00000007143
-NW_025063897.1	Gnomon	CDS	2926252	2926377	.	-	2	ID=cds-C00000007091;Parent=Dbipectinat_M00000007143
-NW_025063897.1	Gnomon	CDS	2926579	2926651	.	-	0	ID=cds-C00000007091;Parent=Dbipectinat_M00000007143
-NW_025063897.1	AGAT	five_prime_UTR	2926652	2926894	.	-	.	ID=five_prime_utr-F00000005945;Parent=Dbipectinat_M00000007143
-NW_025063897.1	AGAT	three_prime_UTR	2925142	2925349	.	-	.	ID=three_prime_utr-T00000005804;Parent=Dbipectinat_M00000007143
 NW_025063897.1	Gnomon	gene	3883726	3886709	.	+	.	ID=gene-G00000005273;Name=LOC108123164;dbxref=GeneID:108123164;gbkey=Gene;gene=LOC108123164;gene_biotype=protein_coding;gene_id=108123164;gene_name=LOC108123164;transcript_biotype=protein_coding;transcript_id=XP_017093700.2;transcript_name=XP_017093700.2
 NW_025063897.1	Gnomon	mRNA	3883726	3886709	.	+	.	ID=Dbipectinat_M00000007298;Parent=gene-G00000005273;Name=XM_017238211.2;dbxref=GeneID:108123164 GenBank:XM_017238211.2;dmel_orthologs=rna-NM_001299221.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108123164;gene_biotype=protein_coding;gene_id=108123164;gene_name=LOC108123164;hog=N1.HOG0013475;model_evidence=Supporting evidence includes similarity to: 31 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 6u1;transcript_biotype=protein_coding;transcript_id=XM_017238211.2;transcript_name=XM_017238211.2
 NW_025063897.1	Gnomon	exon	3883726	3883886	.	+	.	ID=exon-E00000038965;Parent=Dbipectinat_M00000007298
@@ -729,22 +460,6 @@ NW_025063897.1	Gnomon	CDS	11207096	11207510	.	+	2	ID=cds-C00000009026;Parent=Dbi
 NW_025063897.1	Gnomon	CDS	11208188	11209685	.	+	1	ID=cds-C00000009026;Parent=Dbipectinat_M00000009115
 NW_025063897.1	AGAT	five_prime_UTR	11205779	11205930	.	+	.	ID=five_prime_utr-F00000007682;Parent=Dbipectinat_M00000009115
 NW_025063897.1	AGAT	three_prime_UTR	11209686	11209747	.	+	.	ID=three_prime_utr-T00000007515;Parent=Dbipectinat_M00000009115
-NW_025063897.1	Gnomon	gene	11280144	11293908	.	+	.	ID=gene-G00000006500;Name=LOC108131580;dbxref=GeneID:108131580;gbkey=Gene;gene=LOC108131580;gene_biotype=protein_coding;gene_id=108131580;gene_name=LOC108131580;transcript_biotype=protein_coding;transcript_id=XP_017106015.2;transcript_name=XP_017106015.2
-NW_025063897.1	Gnomon	mRNA	11280144	11293908	.	+	.	ID=Dbipectinat_M00000009127;Parent=gene-G00000006500;Name=XM_017250526.2;dbxref=GeneID:108131580 GenBank:XM_017250526.2;dmel_orthologs=rna-NM_078937.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108131580;gene_biotype=protein_coding;gene_id=108131580;gene_name=LOC108131580;hog=N1.HOG0007465;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=protein patched;transcript_biotype=protein_coding;transcript_id=XM_017250526.2;transcript_name=XM_017250526.2
-NW_025063897.1	Gnomon	exon	11280144	11281198	.	+	.	ID=exon-E00000050285;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	exon	11289168	11289721	.	+	.	ID=exon-E00000050286;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	exon	11289840	11291769	.	+	.	ID=exon-E00000050287;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	exon	11291831	11292038	.	+	.	ID=exon-E00000050288;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	exon	11292102	11292373	.	+	.	ID=exon-E00000050289;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	exon	11292440	11293908	.	+	.	ID=exon-E00000050290;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	CDS	11281070	11281198	.	+	0	ID=cds-C00000009037;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	CDS	11289168	11289721	.	+	0	ID=cds-C00000009037;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	CDS	11289840	11291769	.	+	1	ID=cds-C00000009037;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	CDS	11291831	11292038	.	+	0	ID=cds-C00000009037;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	CDS	11292102	11292373	.	+	2	ID=cds-C00000009037;Parent=Dbipectinat_M00000009127
-NW_025063897.1	Gnomon	CDS	11292440	11293231	.	+	0	ID=cds-C00000009037;Parent=Dbipectinat_M00000009127
-NW_025063897.1	AGAT	five_prime_UTR	11280144	11281069	.	+	.	ID=five_prime_utr-F00000007692;Parent=Dbipectinat_M00000009127
-NW_025063897.1	AGAT	three_prime_UTR	11293232	11293908	.	+	.	ID=three_prime_utr-T00000007525;Parent=Dbipectinat_M00000009127
 NW_025063897.1	Gnomon	gene	12015680	12017644	.	+	.	ID=gene-G00000006623;Name=LOC108131464;dbxref=GeneID:108131464;gbkey=Gene;gene=LOC108131464;gene_biotype=protein_coding;gene_id=108131464;gene_name=LOC108131464;transcript_biotype=protein_coding;transcript_id=XP_017105832.2;transcript_name=XP_017105832.2
 NW_025063897.1	Gnomon	mRNA	12015680	12017644	.	+	.	ID=Dbipectinat_M00000009288;Parent=gene-G00000006623;Name=XM_017250343.2;dbxref=GeneID:108131464 GenBank:XM_017250343.2;dmel_orthologs=rna-NM_001299375.1|rna-NM_206090.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108131464;gene_biotype=protein_coding;gene_id=108131464;gene_name=LOC108131464;hog=N1.HOG0005669;model_evidence=Supporting evidence includes similarity to: 44 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 12d1 proximal%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017250343.2;transcript_name=XM_017250343.2
 NW_025063897.1	Gnomon	exon	12015680	12015875	.	+	.	ID=exon-E00000051109;Parent=Dbipectinat_M00000009288
@@ -757,29 +472,6 @@ NW_025063897.1	Gnomon	CDS	12016327	12016443	.	+	1	ID=cds-C00000009197;Parent=Dbi
 NW_025063897.1	Gnomon	CDS	12016499	12017519	.	+	1	ID=cds-C00000009197;Parent=Dbipectinat_M00000009288
 NW_025063897.1	AGAT	five_prime_UTR	12015680	12015773	.	+	.	ID=five_prime_utr-F00000007841;Parent=Dbipectinat_M00000009288
 NW_025063897.1	AGAT	three_prime_UTR	12017520	12017644	.	+	.	ID=three_prime_utr-T00000007672;Parent=Dbipectinat_M00000009288
-NW_025063897.1	Gnomon	gene	12841060	12869114	.	+	.	ID=gene-G00000006726;Name=LOC108131638;dbxref=GeneID:108131638;gbkey=Gene;gene=LOC108131638;gene_biotype=protein_coding;gene_id=108131638;gene_name=LOC108131638;transcript_biotype=protein_coding;transcript_id=XP_017106109.2;transcript_name=XP_017106109.2
-NW_025063897.1	Gnomon	mRNA	12841060	12869114	.	+	.	ID=Dbipectinat_M00000009447;Parent=gene-G00000006726;Name=XM_017250620.2;dbxref=GeneID:108131638 GenBank:XM_017250620.2;dmel_orthologs=rna-NM_078992.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108131638;gene_biotype=protein_coding;gene_id=108131638;gene_name=LOC108131638;hog=N1.HOG0007960;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 97%25 coverage of the annotated genomic feature by RNAseq alignments;product=neogenin;transcript_biotype=protein_coding;transcript_id=XM_017250620.2;transcript_name=XM_017250620.2
-NW_025063897.1	Gnomon	exon	12841060	12841165	.	+	.	ID=exon-E00000052274;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12862786	12864003	.	+	.	ID=exon-E00000052275;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12864631	12865258	.	+	.	ID=exon-E00000052276;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12865490	12865772	.	+	.	ID=exon-E00000052277;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12865834	12866043	.	+	.	ID=exon-E00000052278;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12866101	12867431	.	+	.	ID=exon-E00000052279;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12867491	12867738	.	+	.	ID=exon-E00000052280;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12867798	12867978	.	+	.	ID=exon-E00000052281;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12868689	12868822	.	+	.	ID=exon-E00000052282;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	exon	12868883	12869114	.	+	.	ID=exon-E00000052283;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12841060	12841165	.	+	0	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12862786	12864003	.	+	2	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12864631	12865258	.	+	2	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12865490	12865772	.	+	1	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12865834	12866043	.	+	0	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12866101	12867431	.	+	0	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12867491	12867738	.	+	1	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12867798	12867978	.	+	2	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12868689	12868822	.	+	1	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	Gnomon	CDS	12868883	12869112	.	+	2	ID=cds-C00000009356;Parent=Dbipectinat_M00000009447
-NW_025063897.1	AGAT	three_prime_UTR	12869113	12869114	.	+	.	ID=three_prime_utr-T00000007811;Parent=Dbipectinat_M00000009447
 NW_025063897.1	Gnomon	gene	12874772	12877689	.	+	.	ID=gene-G00000006730;Name=LOC108131639;dbxref=GeneID:108131639;gbkey=Gene;gene=LOC108131639;gene_biotype=protein_coding;gene_id=108131639;gene_name=LOC108131639;transcript_biotype=protein_coding;transcript_id=XP_017106112.2;transcript_name=XP_017106112.2
 NW_025063897.1	Gnomon	mRNA	12874772	12877689	.	+	.	ID=Dbipectinat_M00000009451;Parent=gene-G00000006730;Name=XM_017250623.2;dbxref=GeneID:108131639 GenBank:XM_017250623.2;dmel_orthologs=rna-NM_136952.3;gbkey=mRNA;gene=LOC108131639;gene_biotype=protein_coding;gene_id=108131639;gene_name=LOC108131639;hog=N1.HOG0013382;model_evidence=Supporting evidence includes similarity to: 43 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 301a1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017250623.2;transcript_name=XM_017250623.2
 NW_025063897.1	Gnomon	exon	12874772	12875260	.	+	.	ID=exon-E00000052291;Parent=Dbipectinat_M00000009451
@@ -885,95 +577,6 @@ NW_025063897.1	Gnomon	exon	14381753	14383736	.	+	.	ID=exon-E00000054223;Parent=D
 NW_025063897.1	Gnomon	CDS	14381992	14383557	.	+	0	ID=cds-C00000009694;Parent=Dbipectinat_M00000009787
 NW_025063897.1	AGAT	five_prime_UTR	14381753	14381991	.	+	.	ID=five_prime_utr-F00000008295;Parent=Dbipectinat_M00000009787
 NW_025063897.1	AGAT	three_prime_UTR	14383558	14383736	.	+	.	ID=three_prime_utr-T00000008109;Parent=Dbipectinat_M00000009787
-NW_025063897.1	Gnomon	gene	14383957	14409472	.	-	.	ID=gene-G00000006970;Name=LOC108133149;dbxref=GeneID:108133149;gbkey=Gene;gene=LOC108133149;gene_biotype=protein_coding;gene_id=108133149;gene_name=LOC108133149;transcript_biotype=protein_coding;transcript_id=XP_043066148.1;transcript_name=XP_043066148.1
-NW_025063897.1	Gnomon	mRNA	14383957	14400141	.	-	.	ID=Dbipectinat_M00000009788;Parent=gene-G00000006970;Name=XM_017252948.2;dbxref=GeneID:108133149 GenBank:XM_017252948.2;dmel_orthologs=rna-NM_001103848.2;gbkey=mRNA;gene=LOC108133149;gene_biotype=protein_coding;gene_id=108133149;gene_name=LOC108133149;hog=N1.HOG0011065;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017252948.2;transcript_name=XM_017252948.2
-NW_025063897.1	Gnomon	exon	14383957	14384695	.	-	.	ID=exon-E00000054224;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14384764	14384964	.	-	.	ID=exon-E00000054225;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14385071	14385283	.	-	.	ID=exon-E00000054226;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14385344	14385590	.	-	.	ID=exon-E00000054227;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14385652	14386083	.	-	.	ID=exon-E00000054228;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14386480	14387825	.	-	.	ID=exon-E00000054229;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14387888	14388333	.	-	.	ID=exon-E00000054230;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14392345	14392825	.	-	.	ID=exon-E00000054231;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14392972	14393258	.	-	.	ID=exon-E00000054232;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14397768	14397811	.	-	.	ID=exon-E00000054233;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	exon	14399637	14400141	.	-	.	ID=exon-E00000054234;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14384528	14384695	.	-	0	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14384764	14384964	.	-	0	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14385071	14385283	.	-	0	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14385344	14385590	.	-	1	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14385652	14386083	.	-	1	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14386480	14387825	.	-	0	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14387888	14388333	.	-	2	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14392345	14392825	.	-	0	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14392972	14393258	.	-	2	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14397768	14397811	.	-	1	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	CDS	14399637	14399785	.	-	0	ID=cds-C00000009695;Parent=Dbipectinat_M00000009788
-NW_025063897.1	AGAT	five_prime_UTR	14399786	14400141	.	-	.	ID=five_prime_utr-F00000008296;Parent=Dbipectinat_M00000009788
-NW_025063897.1	AGAT	three_prime_UTR	14383957	14384527	.	-	.	ID=three_prime_utr-T00000008110;Parent=Dbipectinat_M00000009788
-NW_025063897.1	Gnomon	mRNA	14383958	14386328	.	-	.	ID=Dbipectinat_M00000009789;Parent=gene-G00000006970;Name=XM_017252953.2;dbxref=GeneID:108133149 GenBank:XM_017252953.2;gbkey=mRNA;gene=LOC108133149;gene_biotype=protein_coding;gene_id=108133149;gene_name=LOC108133149;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_017252953.2;transcript_name=XM_017252953.2
-NW_025063897.1	Gnomon	exon	14383958	14384695	.	-	.	ID=exon-E00000054235;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	exon	14384764	14384964	.	-	.	ID=exon-E00000054236;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	exon	14385071	14385283	.	-	.	ID=exon-E00000054237;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	exon	14385344	14385590	.	-	.	ID=exon-E00000054238;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	exon	14385652	14386083	.	-	.	ID=exon-E00000054239;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	exon	14386162	14386328	.	-	.	ID=exon-E00000054240;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	CDS	14384528	14384695	.	-	0	ID=cds-C00000009696;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	CDS	14384764	14384964	.	-	0	ID=cds-C00000009696;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	CDS	14385071	14385283	.	-	0	ID=cds-C00000009696;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	CDS	14385344	14385590	.	-	1	ID=cds-C00000009696;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	CDS	14385652	14386083	.	-	1	ID=cds-C00000009696;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	CDS	14386162	14386244	.	-	0	ID=cds-C00000009696;Parent=Dbipectinat_M00000009789
-NW_025063897.1	AGAT	five_prime_UTR	14386245	14386328	.	-	.	ID=five_prime_utr-F00000008297;Parent=Dbipectinat_M00000009789
-NW_025063897.1	AGAT	three_prime_UTR	14383958	14384527	.	-	.	ID=three_prime_utr-T00000008111;Parent=Dbipectinat_M00000009789
-NW_025063897.1	Gnomon	mRNA	14383958	14394120	.	-	.	ID=Dbipectinat_M00000009790;Parent=gene-G00000006970;Name=XM_017252949.2;dbxref=GeneID:108133149 GenBank:XM_017252949.2;gbkey=mRNA;gene=LOC108133149;gene_biotype=protein_coding;gene_id=108133149;gene_name=LOC108133149;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017252949.2;transcript_name=XM_017252949.2
-NW_025063897.1	Gnomon	exon	14383958	14384695	.	-	.	ID=exon-E00000054241;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14384764	14384964	.	-	.	ID=exon-E00000054242;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14385071	14385283	.	-	.	ID=exon-E00000054243;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14385344	14385590	.	-	.	ID=exon-E00000054244;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14385652	14386083	.	-	.	ID=exon-E00000054245;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14386480	14387825	.	-	.	ID=exon-E00000054246;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14387888	14388333	.	-	.	ID=exon-E00000054247;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14392345	14392825	.	-	.	ID=exon-E00000054248;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14392972	14393258	.	-	.	ID=exon-E00000054249;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	exon	14393908	14394120	.	-	.	ID=exon-E00000054250;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14384528	14384695	.	-	0	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14384764	14384964	.	-	0	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14385071	14385283	.	-	0	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14385344	14385590	.	-	1	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14385652	14386083	.	-	1	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14386480	14387825	.	-	0	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14387888	14388333	.	-	2	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14392345	14392825	.	-	0	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14392972	14393258	.	-	2	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	CDS	14393908	14393974	.	-	0	ID=cds-C00000009697;Parent=Dbipectinat_M00000009790
-NW_025063897.1	AGAT	five_prime_UTR	14393975	14394120	.	-	.	ID=five_prime_utr-F00000008298;Parent=Dbipectinat_M00000009790
-NW_025063897.1	AGAT	three_prime_UTR	14383958	14384527	.	-	.	ID=three_prime_utr-T00000008112;Parent=Dbipectinat_M00000009790
-NW_025063897.1	Gnomon	mRNA	14383958	14409472	.	-	.	ID=Dbipectinat_M00000009791;Parent=gene-G00000006970;Name=XM_043210213.1;dbxref=GeneID:108133149 GenBank:XM_043210213.1;gbkey=mRNA;gene=LOC108133149;gene_biotype=protein_coding;gene_id=108133149;gene_name=LOC108133149;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=KN motif and ankyrin repeat domain-containing protein 1%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_043210213.1;transcript_name=XM_043210213.1
-NW_025063897.1	Gnomon	exon	14383958	14384695	.	-	.	ID=exon-E00000054251;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14384764	14384964	.	-	.	ID=exon-E00000054252;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14385071	14385283	.	-	.	ID=exon-E00000054253;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14385344	14385590	.	-	.	ID=exon-E00000054254;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14385652	14386083	.	-	.	ID=exon-E00000054255;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14386480	14387825	.	-	.	ID=exon-E00000054256;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14387888	14388333	.	-	.	ID=exon-E00000054257;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14392345	14392825	.	-	.	ID=exon-E00000054258;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14392972	14393258	.	-	.	ID=exon-E00000054259;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14397768	14397811	.	-	.	ID=exon-E00000054260;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	exon	14409383	14409472	.	-	.	ID=exon-E00000054261;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14384528	14384695	.	-	0	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14384764	14384964	.	-	0	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14385071	14385283	.	-	0	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14385344	14385590	.	-	1	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14385652	14386083	.	-	1	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14386480	14387825	.	-	0	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14387888	14388333	.	-	2	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14392345	14392825	.	-	0	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14392972	14393258	.	-	2	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14397768	14397811	.	-	1	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	Gnomon	CDS	14409383	14409384	.	-	0	ID=cds-C00000009698;Parent=Dbipectinat_M00000009791
-NW_025063897.1	AGAT	five_prime_UTR	14409385	14409472	.	-	.	ID=five_prime_utr-F00000008299;Parent=Dbipectinat_M00000009791
-NW_025063897.1	AGAT	three_prime_UTR	14383958	14384527	.	-	.	ID=three_prime_utr-T00000008113;Parent=Dbipectinat_M00000009791
 NW_025063897.1	Gnomon	gene	15586514	15588534	.	-	.	ID=gene-G00000007142;Name=LOC108132805;dbxref=GeneID:108132805;gbkey=Gene;gene=LOC108132805;gene_biotype=protein_coding;gene_id=108132805;gene_name=LOC108132805;transcript_biotype=protein_coding;transcript_id=XP_043066615.1;transcript_name=XP_043066615.1
 NW_025063897.1	Gnomon	mRNA	15586514	15588534	.	-	.	ID=Dbipectinat_M00000010064;Parent=gene-G00000007142;Name=XM_043210680.1;dbxref=GeneID:108132805 GenBank:XM_043210680.1;dmel_orthologs=rna-NM_136628.3|rna-NM_080089.3|rna-NM_136629.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132805;gene_biotype=protein_coding;gene_id=108132805;gene_name=LOC108132805;hog=N1.HOG0002258;model_evidence=Supporting evidence includes similarity to: 36 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=cytochrome P450 4p1-like;transcript_biotype=protein_coding;transcript_id=XM_043210680.1;transcript_name=XM_043210680.1
 NW_025063897.1	Gnomon	exon	15586514	15586732	.	-	.	ID=exon-E00000056501;Parent=Dbipectinat_M00000010064
@@ -1078,46 +681,6 @@ NW_025063897.1	Gnomon	CDS	15891294	15891828	.	+	1	ID=cds-C00000010039;Parent=Dbi
 NW_025063897.1	Gnomon	CDS	15891884	15892729	.	+	0	ID=cds-C00000010039;Parent=Dbipectinat_M00000010135
 NW_025063897.1	AGAT	five_prime_UTR	15890952	15891056	.	+	.	ID=five_prime_utr-F00000008601;Parent=Dbipectinat_M00000010135
 NW_025063897.1	AGAT	three_prime_UTR	15892730	15892823	.	+	.	ID=three_prime_utr-T00000008408;Parent=Dbipectinat_M00000010135
-NW_025063897.1	Gnomon	gene	17397779	17402149	.	-	.	ID=gene-G00000007406;Name=LOC108132059;dbxref=GeneID:108132059;gbkey=Gene;gene=LOC108132059;gene_biotype=protein_coding;gene_id=108132059;gene_name=LOC108132059;transcript_biotype=protein_coding;transcript_id=XP_017106762.1;transcript_name=XP_017106762.1
-NW_025063897.1	Gnomon	mRNA	17397779	17401163	.	-	.	ID=Dbipectinat_M00000010501;Parent=gene-G00000007406;Name=XM_017251271.2;dbxref=GeneID:108132059 GenBank:XM_017251271.2;dmel_orthologs=rna-NM_001103779.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132059;gene_biotype=protein_coding;gene_id=108132059;gene_name=LOC108132059;hog=N1.HOG0009675;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017251271.2;transcript_name=XM_017251271.2
-NW_025063897.1	Gnomon	exon	17397779	17398406	.	-	.	ID=exon-E00000059809;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	exon	17398467	17398621	.	-	.	ID=exon-E00000059810;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	exon	17398686	17400722	.	-	.	ID=exon-E00000059811;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	exon	17400805	17400907	.	-	.	ID=exon-E00000059812;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	exon	17400981	17401163	.	-	.	ID=exon-E00000059813;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	CDS	17398313	17398406	.	-	1	ID=cds-C00000010403;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	CDS	17398467	17398621	.	-	0	ID=cds-C00000010403;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	CDS	17398686	17400722	.	-	0	ID=cds-C00000010403;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	CDS	17400805	17400907	.	-	1	ID=cds-C00000010403;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	CDS	17400981	17401075	.	-	0	ID=cds-C00000010403;Parent=Dbipectinat_M00000010501
-NW_025063897.1	AGAT	five_prime_UTR	17401076	17401163	.	-	.	ID=five_prime_utr-F00000008935;Parent=Dbipectinat_M00000010501
-NW_025063897.1	AGAT	three_prime_UTR	17397779	17398312	.	-	.	ID=three_prime_utr-T00000008731;Parent=Dbipectinat_M00000010501
-NW_025063897.1	Gnomon	mRNA	17397779	17401164	.	-	.	ID=Dbipectinat_M00000010502;Parent=gene-G00000007406;Name=XM_017251272.2;dbxref=GeneID:108132059 GenBank:XM_017251272.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132059;gene_biotype=protein_coding;gene_id=108132059;gene_name=LOC108132059;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017251272.2;transcript_name=XM_017251272.2
-NW_025063897.1	Gnomon	exon	17397779	17398406	.	-	.	ID=exon-E00000059814;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	exon	17398467	17398618	.	-	.	ID=exon-E00000059815;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	exon	17398686	17400722	.	-	.	ID=exon-E00000059816;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	exon	17400805	17400907	.	-	.	ID=exon-E00000059817;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	exon	17400981	17401164	.	-	.	ID=exon-E00000059818;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	CDS	17398313	17398406	.	-	1	ID=cds-C00000010404;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	CDS	17398467	17398618	.	-	0	ID=cds-C00000010404;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	CDS	17398686	17400722	.	-	0	ID=cds-C00000010404;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	CDS	17400805	17400907	.	-	1	ID=cds-C00000010404;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	CDS	17400981	17401075	.	-	0	ID=cds-C00000010404;Parent=Dbipectinat_M00000010502
-NW_025063897.1	AGAT	five_prime_UTR	17401076	17401164	.	-	.	ID=five_prime_utr-F00000008936;Parent=Dbipectinat_M00000010502
-NW_025063897.1	AGAT	three_prime_UTR	17397779	17398312	.	-	.	ID=three_prime_utr-T00000008732;Parent=Dbipectinat_M00000010502
-NW_025063897.1	Gnomon	mRNA	17397779	17402149	.	-	.	ID=Dbipectinat_M00000010503;Parent=gene-G00000007406;Name=XM_017251273.2;dbxref=GeneID:108132059 GenBank:XM_017251273.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132059;gene_biotype=protein_coding;gene_id=108132059;gene_name=LOC108132059;model_evidence=Supporting evidence includes similarity to: 9 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017251273.2;transcript_name=XM_017251273.2
-NW_025063897.1	Gnomon	exon	17397779	17398406	.	-	.	ID=exon-E00000059819;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	exon	17398467	17398621	.	-	.	ID=exon-E00000059820;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	exon	17398686	17400722	.	-	.	ID=exon-E00000059821;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	exon	17400805	17400907	.	-	.	ID=exon-E00000059822;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	exon	17401962	17402149	.	-	.	ID=exon-E00000059823;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	CDS	17398313	17398406	.	-	1	ID=cds-C00000010405;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	CDS	17398467	17398621	.	-	0	ID=cds-C00000010405;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	CDS	17398686	17400722	.	-	0	ID=cds-C00000010405;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	CDS	17400805	17400907	.	-	1	ID=cds-C00000010405;Parent=Dbipectinat_M00000010503
-NW_025063897.1	Gnomon	CDS	17401962	17401978	.	-	0	ID=cds-C00000010405;Parent=Dbipectinat_M00000010503
-NW_025063897.1	AGAT	five_prime_UTR	17401979	17402149	.	-	.	ID=five_prime_utr-F00000008937;Parent=Dbipectinat_M00000010503
-NW_025063897.1	AGAT	three_prime_UTR	17397779	17398312	.	-	.	ID=three_prime_utr-T00000008733;Parent=Dbipectinat_M00000010503
 NW_025063897.1	Gnomon	gene	17854486	17856779	.	-	.	ID=gene-G00000007460;Name=LOC108132113;dbxref=GeneID:108132113;gbkey=Gene;gene=LOC108132113;gene_biotype=protein_coding;gene_id=108132113;gene_name=LOC108132113;transcript_biotype=protein_coding;transcript_id=XP_017106870.2;transcript_name=XP_017106870.2
 NW_025063897.1	Gnomon	mRNA	17854486	17856779	.	-	.	ID=Dbipectinat_M00000010580;Parent=gene-G00000007460;Name=XM_017251381.2;dbxref=GeneID:108132113 GenBank:XM_017251381.2;dmel_orthologs=rna-NM_137526.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132113;gene_biotype=protein_coding;gene_id=108132113;gene_name=LOC108132113;hog=N1.HOG0012146;model_evidence=Supporting evidence includes similarity to: 24 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 12b2%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017251381.2;transcript_name=XM_017251381.2
 NW_025063897.1	Gnomon	exon	17854486	17855168	.	-	.	ID=exon-E00000060235;Parent=Dbipectinat_M00000010580
@@ -1134,24 +697,6 @@ NW_025063897.1	Gnomon	CDS	17856425	17856548	.	-	0	ID=cds-C00000010482;Parent=Dbi
 NW_025063897.1	Gnomon	CDS	17856669	17856773	.	-	0	ID=cds-C00000010482;Parent=Dbipectinat_M00000010580
 NW_025063897.1	AGAT	five_prime_UTR	17856774	17856779	.	-	.	ID=five_prime_utr-F00000009006;Parent=Dbipectinat_M00000010580
 NW_025063897.1	AGAT	three_prime_UTR	17854486	17854568	.	-	.	ID=three_prime_utr-T00000008799;Parent=Dbipectinat_M00000010580
-NW_025063897.1	Gnomon	gene	17857261	17886511	.	-	.	ID=gene-G00000007461;Name=LOC108132100;dbxref=GeneID:108132100;gbkey=Gene;gene=LOC108132100;gene_biotype=protein_coding;gene_id=108132100;gene_name=LOC108132100;transcript_biotype=protein_coding;transcript_id=XP_017106844.2;transcript_name=XP_017106844.2
-NW_025063897.1	Gnomon	mRNA	17857261	17886511	.	-	.	ID=Dbipectinat_M00000010581;Parent=gene-G00000007461;Name=XM_017251355.2;dbxref=GeneID:108132100 GenBank:XM_017251355.2;dmel_orthologs=rna-NM_176229.3;gbkey=mRNA;gene=LOC108132100;gene_biotype=protein_coding;gene_id=108132100;gene_name=LOC108132100;hog=N1.HOG0014356;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments;product=uncharacterized LOC108132100;transcript_biotype=protein_coding;transcript_id=XM_017251355.2;transcript_name=XM_017251355.2
-NW_025063897.1	Gnomon	exon	17857261	17859845	.	-	.	ID=exon-E00000060241;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	exon	17860226	17860419	.	-	.	ID=exon-E00000060242;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	exon	17860743	17861182	.	-	.	ID=exon-E00000060243;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	exon	17864134	17864349	.	-	.	ID=exon-E00000060244;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	exon	17864447	17864870	.	-	.	ID=exon-E00000060245;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	exon	17868229	17869061	.	-	.	ID=exon-E00000060246;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	exon	17886480	17886511	.	-	.	ID=exon-E00000060247;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	CDS	17859622	17859845	.	-	2	ID=cds-C00000010483;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	CDS	17860226	17860419	.	-	1	ID=cds-C00000010483;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	CDS	17860743	17861182	.	-	0	ID=cds-C00000010483;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	CDS	17864134	17864349	.	-	0	ID=cds-C00000010483;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	CDS	17864447	17864870	.	-	1	ID=cds-C00000010483;Parent=Dbipectinat_M00000010581
-NW_025063897.1	Gnomon	CDS	17868229	17868581	.	-	0	ID=cds-C00000010483;Parent=Dbipectinat_M00000010581
-NW_025063897.1	AGAT	five_prime_UTR	17868582	17869061	.	-	.	ID=five_prime_utr-F00000009007;Parent=Dbipectinat_M00000010581
-NW_025063897.1	AGAT	five_prime_UTR	17886480	17886511	.	-	.	ID=five_prime_utr-F00000009007;Parent=Dbipectinat_M00000010581
-NW_025063897.1	AGAT	three_prime_UTR	17857261	17859621	.	-	.	ID=three_prime_utr-T00000008800;Parent=Dbipectinat_M00000010581
 NW_025063897.1	Gnomon	gene	17939678	17949180	.	-	.	ID=gene-G00000007473;Name=LOC108132074;dbxref=GeneID:108132074;gbkey=Gene;gene=LOC108132074;gene_biotype=protein_coding;gene_id=108132074;gene_name=LOC108132074;transcript_biotype=protein_coding;transcript_id=XP_043066798.1;transcript_name=XP_043066798.1
 NW_025063897.1	Gnomon	mRNA	17939678	17949180	.	-	.	ID=Dbipectinat_M00000010595;Parent=gene-G00000007473;Name=XM_017251295.2;dbxref=GeneID:108132074 GenBank:XM_017251295.2;dmel_orthologs=rna-NM_206081.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108132074;gene_biotype=protein_coding;gene_id=108132074;gene_name=LOC108132074;hog=N1.HOG0014912;model_evidence=Supporting evidence includes similarity to: 30 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 49a1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017251295.2;transcript_name=XM_017251295.2
 NW_025063897.1	Gnomon	exon	17939678	17940129	.	-	.	ID=exon-E00000060316;Parent=Dbipectinat_M00000010595
@@ -1243,22 +788,6 @@ NW_025063906.1	Gnomon	exon	408342	408499	.	+	.	ID=exon-E00000063666;Parent=Dbipe
 NW_025063906.1	Gnomon	CDS	406915	406956	.	+	0	ID=cds-C00000011239;Parent=Dbipectinat_M00000011343
 NW_025063906.1	Gnomon	CDS	407713	408286	.	+	0	ID=cds-C00000011239;Parent=Dbipectinat_M00000011343
 NW_025063906.1	Gnomon	CDS	408342	408499	.	+	2	ID=cds-C00000011239;Parent=Dbipectinat_M00000011343
-NW_025063906.1	Gnomon	gene	642171	646823	.	-	.	ID=gene-G00000008069;Name=LOC108120040;dbxref=GeneID:108120040;gbkey=Gene;gene=LOC108120040;gene_biotype=protein_coding;gene_id=108120040;gene_name=LOC108120040;transcript_biotype=protein_coding;transcript_id=XP_017089019.2;transcript_name=XP_017089019.2
-NW_025063906.1	Gnomon	mRNA	642171	646823	.	-	.	ID=Dbipectinat_M00000011380;Parent=gene-G00000008069;Name=XM_017233530.2;dbxref=GeneID:108120040 GenBank:XM_017233530.2;dmel_orthologs=rna-NM_001298169.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108120040;gene_biotype=protein_coding;gene_id=108120040;gene_name=LOC108120040;hog=N1.HOG0007844;model_evidence=Supporting evidence includes similarity to: 1 Protein%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=putative ATP-dependent RNA helicase DHX57;transcript_biotype=protein_coding;transcript_id=XM_017233530.2;transcript_name=XM_017233530.2
-NW_025063906.1	Gnomon	exon	642171	643019	.	-	.	ID=exon-E00000063835;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	exon	643079	643280	.	-	.	ID=exon-E00000063836;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	exon	643343	644304	.	-	.	ID=exon-E00000063837;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	exon	644353	645639	.	-	.	ID=exon-E00000063838;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	exon	645781	646565	.	-	.	ID=exon-E00000063839;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	exon	646634	646823	.	-	.	ID=exon-E00000063840;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	CDS	642454	643019	.	-	2	ID=cds-C00000011276;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	CDS	643079	643280	.	-	0	ID=cds-C00000011276;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	CDS	643343	644304	.	-	2	ID=cds-C00000011276;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	CDS	644353	645639	.	-	2	ID=cds-C00000011276;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	CDS	645781	646565	.	-	1	ID=cds-C00000011276;Parent=Dbipectinat_M00000011380
-NW_025063906.1	Gnomon	CDS	646634	646701	.	-	0	ID=cds-C00000011276;Parent=Dbipectinat_M00000011380
-NW_025063906.1	AGAT	five_prime_UTR	646702	646823	.	-	.	ID=five_prime_utr-F00000009485;Parent=Dbipectinat_M00000011380
-NW_025063906.1	AGAT	three_prime_UTR	642171	642453	.	-	.	ID=three_prime_utr-T00000009278;Parent=Dbipectinat_M00000011380
 NW_025063916.1	Gnomon	gene	958487	961700	.	-	.	ID=gene-G00000009145;Name=LOC108119956;dbxref=GeneID:108119956;gbkey=Gene;gene=LOC108119956;gene_biotype=protein_coding;gene_id=108119956;gene_name=LOC108119956;transcript_biotype=protein_coding;transcript_id=XP_017088895.2;transcript_name=XP_017088895.2
 NW_025063916.1	Gnomon	mRNA	958487	961700	.	-	.	ID=Dbipectinat_M00000012681;Parent=gene-G00000009145;Name=XM_017233406.2;dbxref=GeneID:108119956 GenBank:XM_017233406.2;dmel_orthologs=rna-NM_135850.3;gbkey=mRNA;gene=LOC108119956;gene_biotype=protein_coding;gene_id=108119956;gene_name=LOC108119956;hog=N1.HOG0003650;model_evidence=Supporting evidence includes similarity to: 34 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 28a5;transcript_biotype=protein_coding;transcript_id=XM_017233406.2;transcript_name=XM_017233406.2
 NW_025063916.1	Gnomon	exon	958487	958678	.	-	.	ID=exon-E00000067906;Parent=Dbipectinat_M00000012681
@@ -1309,16 +838,6 @@ NW_025063921.1	Gnomon	CDS	2075596	2075802	.	+	0	ID=cds-C00000013779;Parent=Dbipe
 NW_025063921.1	Gnomon	CDS	2075857	2076177	.	+	0	ID=cds-C00000013779;Parent=Dbipectinat_M00000013894
 NW_025063921.1	AGAT	five_prime_UTR	2074122	2074258	.	+	.	ID=five_prime_utr-F00000010789;Parent=Dbipectinat_M00000013894
 NW_025063921.1	AGAT	three_prime_UTR	2076178	2076289	.	+	.	ID=three_prime_utr-T00000010554;Parent=Dbipectinat_M00000013894
-NW_025063921.1	Gnomon	gene	3796437	3798125	.	+	.	ID=gene-G00000010312;Name=LOC108128065;dbxref=GeneID:108128065;gbkey=Gene;gene=LOC108128065;gene_biotype=protein_coding;gene_id=108128065;gene_name=LOC108128065;transcript_biotype=protein_coding;transcript_id=XP_017100922.1;transcript_name=XP_017100922.1
-NW_025063921.1	Gnomon	mRNA	3796437	3798125	.	+	.	ID=Dbipectinat_M00000014241;Parent=gene-G00000010312;Name=XM_017245433.2;dbxref=GeneID:108128065 GenBank:XM_017245433.2;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108128065;gene_biotype=protein_coding;gene_id=108128065;gene_name=LOC108128065;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 50 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=phosphoglycerate mutase 1;transcript_biotype=protein_coding;transcript_id=XM_017245433.2;transcript_name=XM_017245433.2
-NW_025063921.1	Gnomon	exon	3796437	3796659	.	+	.	ID=exon-E00000075527;Parent=Dbipectinat_M00000014241
-NW_025063921.1	Gnomon	exon	3797223	3797720	.	+	.	ID=exon-E00000075528;Parent=Dbipectinat_M00000014241
-NW_025063921.1	Gnomon	exon	3797781	3798125	.	+	.	ID=exon-E00000075529;Parent=Dbipectinat_M00000014241
-NW_025063921.1	Gnomon	CDS	3796557	3796659	.	+	0	ID=cds-C00000014119;Parent=Dbipectinat_M00000014241
-NW_025063921.1	Gnomon	CDS	3797223	3797720	.	+	2	ID=cds-C00000014119;Parent=Dbipectinat_M00000014241
-NW_025063921.1	Gnomon	CDS	3797781	3797947	.	+	2	ID=cds-C00000014119;Parent=Dbipectinat_M00000014241
-NW_025063921.1	AGAT	five_prime_UTR	3796437	3796556	.	+	.	ID=five_prime_utr-F00000011097;Parent=Dbipectinat_M00000014241
-NW_025063921.1	AGAT	three_prime_UTR	3797948	3798125	.	+	.	ID=three_prime_utr-T00000010868;Parent=Dbipectinat_M00000014241
 NW_025063921.1	Gnomon	gene	3994965	4005314	.	-	.	ID=gene-G00000010339;Name=LOC108128230;dbxref=GeneID:108128230;gbkey=Gene;gene=LOC108128230;gene_biotype=protein_coding;gene_id=108128230;gene_name=LOC108128230;transcript_biotype=protein_coding;transcript_id=XP_043067759.1;transcript_name=XP_043067759.1
 NW_025063921.1	Gnomon	mRNA	3994965	4003012	.	-	.	ID=Dbipectinat_M00000014278;Parent=gene-G00000010339;Name=XM_017245718.2;dbxref=GeneID:108128230 GenBank:XM_017245718.2;dmel_orthologs=rna-NM_079859.4;gbkey=mRNA;gene=LOC108128230;gene_biotype=protein_coding;gene_id=108128230;gene_name=LOC108128230;hog=N1.HOG0014894;model_evidence=Supporting evidence includes similarity to: 63 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=cytochrome P450 4c3%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017245718.2;transcript_name=XM_017245718.2
 NW_025063921.1	Gnomon	exon	3994965	3995468	.	-	.	ID=exon-E00000075677;Parent=Dbipectinat_M00000014278
@@ -1387,44 +906,6 @@ NW_025063921.1	Gnomon	CDS	7988657	7988859	.	-	1	ID=cds-C00000014844;Parent=Dbipe
 NW_025063921.1	Gnomon	CDS	7988917	7989605	.	-	0	ID=cds-C00000014844;Parent=Dbipectinat_M00000014968
 NW_025063921.1	AGAT	five_prime_UTR	7989606	7989611	.	-	.	ID=five_prime_utr-F00000011702;Parent=Dbipectinat_M00000014968
 NW_025063921.1	AGAT	three_prime_UTR	7987917	7987940	.	-	.	ID=three_prime_utr-T00000011473;Parent=Dbipectinat_M00000014968
-NW_025063921.1	Gnomon	gene	7989975	7997114	.	-	.	ID=gene-G00000010839;Name=LOC108128701;dbxref=GeneID:108128701;gbkey=Gene;gene=LOC108128701;gene_biotype=protein_coding;gene_id=108128701;gene_name=LOC108128701;transcript_biotype=protein_coding;transcript_id=XP_017101915.2;transcript_name=XP_017101915.2
-NW_025063921.1	Gnomon	mRNA	7989975	7997114	.	-	.	ID=Dbipectinat_M00000014969;Parent=gene-G00000010839;Name=XM_017246426.2;dbxref=GeneID:108128701 GenBank:XM_017246426.2;dmel_orthologs=rna-NM_142215.3;gbkey=mRNA;gene=LOC108128701;gene_biotype=protein_coding;gene_id=108128701;gene_name=LOC108128701;hog=N1.HOG0010604;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=activating signal cointegrator 1 complex subunit 3;transcript_biotype=protein_coding;transcript_id=XM_017246426.2;transcript_name=XM_017246426.2
-NW_025063921.1	Gnomon	exon	7989975	7990680	.	-	.	ID=exon-E00000079118;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	exon	7990740	7993628	.	-	.	ID=exon-E00000079119;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	exon	7993686	7994094	.	-	.	ID=exon-E00000079120;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	exon	7994148	7995123	.	-	.	ID=exon-E00000079121;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	exon	7995181	7996862	.	-	.	ID=exon-E00000079122;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	exon	7996930	7997114	.	-	.	ID=exon-E00000079123;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	CDS	7990216	7990680	.	-	0	ID=cds-C00000014845;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	CDS	7990740	7993628	.	-	0	ID=cds-C00000014845;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	CDS	7993686	7994094	.	-	1	ID=cds-C00000014845;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	CDS	7994148	7995123	.	-	2	ID=cds-C00000014845;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	CDS	7995181	7996862	.	-	1	ID=cds-C00000014845;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	CDS	7996930	7997060	.	-	0	ID=cds-C00000014845;Parent=Dbipectinat_M00000014969
-NW_025063921.1	AGAT	five_prime_UTR	7997061	7997114	.	-	.	ID=five_prime_utr-F00000011703;Parent=Dbipectinat_M00000014969
-NW_025063921.1	AGAT	three_prime_UTR	7989975	7990215	.	-	.	ID=three_prime_utr-T00000011474;Parent=Dbipectinat_M00000014969
-NW_025063921.1	Gnomon	gene	10290764	10292841	.	-	.	ID=gene-G00000011157;Name=LOC108121005;dbxref=GeneID:108121005;gbkey=Gene;gene=LOC108121005;gene_biotype=protein_coding;gene_id=108121005;gene_name=LOC108121005;transcript_biotype=protein_coding;transcript_id=XP_017090390.2;transcript_name=XP_017090390.2
-NW_025063921.1	Gnomon	mRNA	10290764	10292841	.	-	.	ID=Dbipectinat_M00000015395;Parent=gene-G00000011157;Name=XM_017234901.2;dbxref=GeneID:108121005 GenBank:XM_017234901.2;dmel_orthologs=rna-NM_001260119.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108121005;gene_biotype=protein_coding;gene_id=108121005;gene_name=LOC108121005;hog=N1.HOG0009819;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=exonuclease 3'-5' domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_017234901.2;transcript_name=XM_017234901.2
-NW_025063921.1	Gnomon	exon	10290764	10291249	.	-	.	ID=exon-E00000081324;Parent=Dbipectinat_M00000015395
-NW_025063921.1	Gnomon	exon	10291386	10292522	.	-	.	ID=exon-E00000081325;Parent=Dbipectinat_M00000015395
-NW_025063921.1	Gnomon	exon	10292577	10292841	.	-	.	ID=exon-E00000081326;Parent=Dbipectinat_M00000015395
-NW_025063921.1	Gnomon	CDS	10290841	10291249	.	-	1	ID=cds-C00000015264;Parent=Dbipectinat_M00000015395
-NW_025063921.1	Gnomon	CDS	10291386	10292522	.	-	1	ID=cds-C00000015264;Parent=Dbipectinat_M00000015395
-NW_025063921.1	Gnomon	CDS	10292577	10292794	.	-	0	ID=cds-C00000015264;Parent=Dbipectinat_M00000015395
-NW_025063921.1	AGAT	five_prime_UTR	10292795	10292841	.	-	.	ID=five_prime_utr-F00000012070;Parent=Dbipectinat_M00000015395
-NW_025063921.1	AGAT	three_prime_UTR	10290764	10290840	.	-	.	ID=three_prime_utr-T00000011830;Parent=Dbipectinat_M00000015395
-NW_025063921.1	Gnomon	gene	13743874	13758606	.	+	.	ID=gene-G00000011640;Name=LOC122321552;dbxref=GeneID:122321552;gbkey=Gene;gene=LOC122321552;gene_biotype=protein_coding;gene_id=122321552;gene_name=LOC122321552;transcript_biotype=protein_coding;transcript_id=XP_043067719.1;transcript_name=XP_043067719.1
-NW_025063921.1	Gnomon	mRNA	13743874	13758606	.	+	.	ID=Dbipectinat_M00000016026;Parent=gene-G00000011640;Name=XM_043211784.1;dbxref=GeneID:122321552 GenBank:XM_043211784.1;dmel_orthologs=rna-NM_001202284.1;gbkey=mRNA;gene=LOC122321552;gene_biotype=protein_coding;gene_id=122321552;gene_name=LOC122321552;hog=N1.HOG0008774;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 98%25 coverage of the annotated genomic feature by RNAseq alignments;product=monocarboxylate transporter 10-like;transcript_biotype=protein_coding;transcript_id=XM_043211784.1;transcript_name=XM_043211784.1
-NW_025063921.1	Gnomon	exon	13743874	13744233	.	+	.	ID=exon-E00000084325;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	exon	13756877	13757241	.	+	.	ID=exon-E00000084326;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	exon	13757298	13758081	.	+	.	ID=exon-E00000084327;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	exon	13758150	13758606	.	+	.	ID=exon-E00000084328;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	CDS	13743888	13744233	.	+	0	ID=cds-C00000015889;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	CDS	13756877	13757241	.	+	2	ID=cds-C00000015889;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	CDS	13757298	13758081	.	+	0	ID=cds-C00000015889;Parent=Dbipectinat_M00000016026
-NW_025063921.1	Gnomon	CDS	13758150	13758484	.	+	2	ID=cds-C00000015889;Parent=Dbipectinat_M00000016026
-NW_025063921.1	AGAT	five_prime_UTR	13743874	13743887	.	+	.	ID=five_prime_utr-F00000012606;Parent=Dbipectinat_M00000016026
-NW_025063921.1	AGAT	three_prime_UTR	13758485	13758606	.	+	.	ID=three_prime_utr-T00000012357;Parent=Dbipectinat_M00000016026
 NW_025063921.1	Gnomon	gene	13763296	13765251	.	+	.	ID=gene-G00000011641;Name=LOC122321527;dbxref=GeneID:122321527;gbkey=Gene;gene=LOC122321527;gene_biotype=protein_coding;gene_id=122321527;gene_name=LOC122321527;transcript_biotype=protein_coding;transcript_id=XP_043067566.1;transcript_name=XP_043067566.1
 NW_025063921.1	Gnomon	mRNA	13763296	13765251	.	+	.	ID=Dbipectinat_M00000016027;Parent=gene-G00000011641;Name=XM_043211631.1;dbxref=GeneID:122321527 GenBank:XM_043211631.1;dmel_orthologs=rna-NM_141967.4;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC122321527;gene_biotype=protein_coding;gene_id=122321527;gene_name=LOC122321527;hog=N1.HOG0002060;model_evidence=Supporting evidence includes similarity to: 9 Proteins%2C and 67%25 coverage of the annotated genomic feature by RNAseq alignments;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 2 bases in 1 codon;product=probable cytochrome P450 313a4;transcript_biotype=protein_coding;transcript_id=XM_043211631.1;transcript_name=XM_043211631.1
 NW_025063921.1	Gnomon	exon	13763296	13763531	.	+	.	ID=exon-E00000084329;Parent=Dbipectinat_M00000016027
@@ -1444,57 +925,6 @@ NW_025063921.1	Gnomon	CDS	13764443	13764618	.	+	0	ID=cds-C00000015890;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	13764620	13765029	.	+	1	ID=cds-C00000015890;Parent=Dbipectinat_M00000016027
 NW_025063921.1	Gnomon	CDS	13765091	13765251	.	+	2	ID=cds-C00000015890;Parent=Dbipectinat_M00000016027
 NW_025063921.1	AGAT	five_prime_UTR	13763296	13763377	.	+	.	ID=five_prime_utr-F00000012607;Parent=Dbipectinat_M00000016027
-NW_025063921.1	Gnomon	gene	13765530	13767713	.	+	.	ID=gene-G00000011642;Name=LOC122321528;dbxref=GeneID:122321528;gbkey=Gene;gene=LOC122321528;gene_biotype=protein_coding;gene_id=122321528;gene_name=LOC122321528;transcript_biotype=protein_coding;transcript_id=XP_043067568.1;transcript_name=XP_043067568.1
-NW_025063921.1	Gnomon	mRNA	13765530	13767713	.	+	.	ID=Dbipectinat_M00000016028;Parent=gene-G00000011642;Name=XM_043211633.1;dbxref=GeneID:122321528 GenBank:XM_043211633.1;dmel_orthologs=rna-NM_079606.4;gbkey=mRNA;gene=LOC122321528;gene_biotype=protein_coding;gene_id=122321528;gene_name=LOC122321528;hog=N1.HOG0009687;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 85%25 coverage of the annotated genomic feature by RNAseq alignments;product=nuclear pore complex protein Nup88-like;transcript_biotype=protein_coding;transcript_id=XM_043211633.1;transcript_name=XM_043211633.1
-NW_025063921.1	Gnomon	exon	13765530	13767240	.	+	.	ID=exon-E00000084337;Parent=Dbipectinat_M00000016028
-NW_025063921.1	Gnomon	exon	13767419	13767633	.	+	.	ID=exon-E00000084338;Parent=Dbipectinat_M00000016028
-NW_025063921.1	Gnomon	exon	13767708	13767713	.	+	.	ID=exon-E00000084339;Parent=Dbipectinat_M00000016028
-NW_025063921.1	Gnomon	CDS	13765575	13767240	.	+	0	ID=cds-C00000015891;Parent=Dbipectinat_M00000016028
-NW_025063921.1	Gnomon	CDS	13767419	13767633	.	+	2	ID=cds-C00000015891;Parent=Dbipectinat_M00000016028
-NW_025063921.1	Gnomon	CDS	13767708	13767713	.	+	0	ID=cds-C00000015891;Parent=Dbipectinat_M00000016028
-NW_025063921.1	AGAT	five_prime_UTR	13765530	13765574	.	+	.	ID=five_prime_utr-F00000012608;Parent=Dbipectinat_M00000016028
-NW_025063921.1	Gnomon	gene	13775169	13782379	.	+	.	ID=gene-G00000011644;Name=LOC108129579;dbxref=GeneID:108129579;gbkey=Gene;gene=LOC108129579;gene_biotype=protein_coding;gene_id=108129579;gene_name=LOC108129579;transcript_biotype=protein_coding;transcript_id=XP_017103180.1;transcript_name=XP_017103180.1
-NW_025063921.1	Gnomon	mRNA	13775169	13781834	.	+	.	ID=Dbipectinat_M00000016030;Parent=gene-G00000011644;Name=XM_017247689.2;dbxref=GeneID:108129579 GenBank:XM_017247689.2;dmel_orthologs=rna-NM_001202284.1;gbkey=mRNA;gene=LOC108129579;gene_biotype=protein_coding;gene_id=108129579;gene_name=LOC108129579;hog=N1.HOG0008774;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=monocarboxylate transporter 10%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017247689.2;transcript_name=XM_017247689.2
-NW_025063921.1	Gnomon	exon	13775169	13775358	.	+	.	ID=exon-E00000084341;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	exon	13776446	13776810	.	+	.	ID=exon-E00000084342;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	exon	13780073	13780437	.	+	.	ID=exon-E00000084343;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	exon	13780494	13781277	.	+	.	ID=exon-E00000084344;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	exon	13781346	13781834	.	+	.	ID=exon-E00000084345;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	CDS	13776465	13776810	.	+	0	ID=cds-C00000015893;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	CDS	13780073	13780437	.	+	2	ID=cds-C00000015893;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	CDS	13780494	13781277	.	+	0	ID=cds-C00000015893;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	CDS	13781346	13781680	.	+	2	ID=cds-C00000015893;Parent=Dbipectinat_M00000016030
-NW_025063921.1	AGAT	five_prime_UTR	13775169	13775358	.	+	.	ID=five_prime_utr-F00000012609;Parent=Dbipectinat_M00000016030
-NW_025063921.1	AGAT	five_prime_UTR	13776446	13776464	.	+	.	ID=five_prime_utr-F00000012609;Parent=Dbipectinat_M00000016030
-NW_025063921.1	AGAT	three_prime_UTR	13781681	13781834	.	+	.	ID=three_prime_utr-T00000012359;Parent=Dbipectinat_M00000016030
-NW_025063921.1	Gnomon	mRNA	13775169	13781834	.	+	.	ID=Dbipectinat_M00000016031;Parent=gene-G00000011644;Name=XM_017247690.2;dbxref=GeneID:108129579 GenBank:XM_017247690.2;gbkey=mRNA;gene=LOC108129579;gene_biotype=protein_coding;gene_id=108129579;gene_name=LOC108129579;model_evidence=Supporting evidence includes similarity to: 8 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=monocarboxylate transporter 10%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_017247690.2;transcript_name=XM_017247690.2
-NW_025063921.1	Gnomon	exon	13775169	13775362	.	+	.	ID=exon-E00000084346;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	exon	13776446	13776810	.	+	.	ID=exon-E00000084347;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	exon	13780073	13780437	.	+	.	ID=exon-E00000084348;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	exon	13780494	13781277	.	+	.	ID=exon-E00000084349;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	exon	13781346	13781834	.	+	.	ID=exon-E00000084350;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	CDS	13776465	13776810	.	+	0	ID=cds-C00000015894;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	CDS	13780073	13780437	.	+	2	ID=cds-C00000015894;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	CDS	13780494	13781277	.	+	0	ID=cds-C00000015894;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	CDS	13781346	13781680	.	+	2	ID=cds-C00000015894;Parent=Dbipectinat_M00000016031
-NW_025063921.1	AGAT	five_prime_UTR	13775169	13775362	.	+	.	ID=five_prime_utr-F00000012610;Parent=Dbipectinat_M00000016031
-NW_025063921.1	AGAT	five_prime_UTR	13776446	13776464	.	+	.	ID=five_prime_utr-F00000012610;Parent=Dbipectinat_M00000016031
-NW_025063921.1	AGAT	three_prime_UTR	13781681	13781834	.	+	.	ID=three_prime_utr-T00000012360;Parent=Dbipectinat_M00000016031
-NW_025063921.1	Gnomon	mRNA	13775169	13782379	.	+	.	ID=Dbipectinat_M00000016032;Parent=gene-G00000011644;Name=XM_017247691.2;dbxref=GeneID:108129579 GenBank:XM_017247691.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108129579;gene_biotype=protein_coding;gene_id=108129579;gene_name=LOC108129579;model_evidence=Supporting evidence includes similarity to: 7 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=monocarboxylate transporter 10%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_017247691.2;transcript_name=XM_017247691.2
-NW_025063921.1	Gnomon	exon	13775169	13775358	.	+	.	ID=exon-E00000084351;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	exon	13776446	13776810	.	+	.	ID=exon-E00000084352;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	exon	13780073	13780437	.	+	.	ID=exon-E00000084353;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	exon	13780494	13781277	.	+	.	ID=exon-E00000084354;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	exon	13781346	13781456	.	+	.	ID=exon-E00000084355;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	exon	13782018	13782379	.	+	.	ID=exon-E00000084356;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	CDS	13776465	13776810	.	+	0	ID=cds-C00000015895;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	CDS	13780073	13780437	.	+	2	ID=cds-C00000015895;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	CDS	13780494	13781277	.	+	0	ID=cds-C00000015895;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	CDS	13781346	13781456	.	+	2	ID=cds-C00000015895;Parent=Dbipectinat_M00000016032
-NW_025063921.1	Gnomon	CDS	13782018	13782034	.	+	2	ID=cds-C00000015895;Parent=Dbipectinat_M00000016032
-NW_025063921.1	AGAT	five_prime_UTR	13775169	13775358	.	+	.	ID=five_prime_utr-F00000012611;Parent=Dbipectinat_M00000016032
-NW_025063921.1	AGAT	five_prime_UTR	13776446	13776464	.	+	.	ID=five_prime_utr-F00000012611;Parent=Dbipectinat_M00000016032
-NW_025063921.1	AGAT	three_prime_UTR	13782035	13782379	.	+	.	ID=three_prime_utr-T00000012361;Parent=Dbipectinat_M00000016032
 NW_025063921.1	Gnomon	gene	13782793	13785034	.	+	.	ID=gene-G00000011645;Name=LOC108129344;dbxref=GeneID:108129344;gbkey=Gene;gene=LOC108129344;gene_biotype=protein_coding;gene_id=108129344;gene_name=LOC108129344;transcript_biotype=protein_coding;transcript_id=XP_017102802.2;transcript_name=XP_017102802.2
 NW_025063921.1	Gnomon	mRNA	13782793	13785034	.	+	.	ID=Dbipectinat_M00000016033;Parent=gene-G00000011645;Name=XM_017247313.2;dbxref=GeneID:108129344 GenBank:XM_017247313.2;dmel_orthologs=rna-NM_141967.4;gbkey=mRNA;gene=LOC108129344;gene_biotype=protein_coding;gene_id=108129344;gene_name=LOC108129344;hog=N1.HOG0002060;model_evidence=Supporting evidence includes similarity to: 16 Proteins%2C and 94%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 313a4;transcript_biotype=protein_coding;transcript_id=XM_017247313.2;transcript_name=XM_017247313.2
 NW_025063921.1	Gnomon	exon	13782793	13783130	.	+	.	ID=exon-E00000084357;Parent=Dbipectinat_M00000016033
@@ -1513,12 +943,6 @@ NW_025063921.1	Gnomon	CDS	13784046	13784643	.	+	0	ID=cds-C00000015896;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	13784703	13784863	.	+	2	ID=cds-C00000015896;Parent=Dbipectinat_M00000016033
 NW_025063921.1	AGAT	five_prime_UTR	13782793	13782976	.	+	.	ID=five_prime_utr-F00000012612;Parent=Dbipectinat_M00000016033
 NW_025063921.1	AGAT	three_prime_UTR	13784864	13785034	.	+	.	ID=three_prime_utr-T00000012362;Parent=Dbipectinat_M00000016033
-NW_025063921.1	Gnomon	gene	13785106	13787394	.	+	.	ID=gene-G00000011646;Name=LOC108130062;dbxref=GeneID:108130062;gbkey=Gene;gene=LOC108130062;gene_biotype=protein_coding;gene_id=108130062;gene_name=LOC108130062;transcript_biotype=protein_coding;transcript_id=XP_017103908.2;transcript_name=XP_017103908.2
-NW_025063921.1	Gnomon	mRNA	13785106	13787394	.	+	.	ID=Dbipectinat_M00000016034;Parent=gene-G00000011646;Name=XM_017248419.2;dbxref=GeneID:108130062 GenBank:XM_017248419.2;dmel_orthologs=rna-NM_079606.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108130062;gene_biotype=protein_coding;gene_id=108130062;gene_name=LOC108130062;hog=N1.HOG0009687;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=nuclear pore complex protein Nup88;transcript_biotype=protein_coding;transcript_id=XM_017248419.2;transcript_name=XM_017248419.2
-NW_025063921.1	Gnomon	exon	13785106	13787394	.	+	.	ID=exon-E00000084364;Parent=Dbipectinat_M00000016034
-NW_025063921.1	Gnomon	CDS	13785185	13787296	.	+	0	ID=cds-C00000015897;Parent=Dbipectinat_M00000016034
-NW_025063921.1	AGAT	five_prime_UTR	13785106	13785184	.	+	.	ID=five_prime_utr-F00000012613;Parent=Dbipectinat_M00000016034
-NW_025063921.1	AGAT	three_prime_UTR	13787297	13787394	.	+	.	ID=three_prime_utr-T00000012363;Parent=Dbipectinat_M00000016034
 NW_025063921.1	Gnomon	gene	14734277	14737050	.	-	.	ID=gene-G00000011787;Name=LOC108129565;dbxref=GeneID:108129565;gbkey=Gene;gene=LOC108129565;gene_biotype=protein_coding;gene_id=108129565;gene_name=LOC108129565;transcript_biotype=protein_coding;transcript_id=XP_017103159.2;transcript_name=XP_017103159.2
 NW_025063921.1	Gnomon	mRNA	14734277	14737050	.	-	.	ID=Dbipectinat_M00000016221;Parent=gene-G00000011787;Name=XM_017247670.2;dbxref=GeneID:108129565 GenBank:XM_017247670.2;dmel_orthologs=rna-NM_001363930.1|rna-NM_141932.3;gbkey=mRNA;gene=LOC108129565;gene_biotype=protein_coding;gene_id=108129565;gene_name=LOC108129565;hog=N1.HOG0005278;model_evidence=Supporting evidence includes similarity to: 78 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=probable cytochrome P450 9f2;transcript_biotype=protein_coding;transcript_id=XM_017247670.2;transcript_name=XM_017247670.2
 NW_025063921.1	Gnomon	exon	14734277	14734581	.	-	.	ID=exon-E00000085470;Parent=Dbipectinat_M00000016221
@@ -1531,69 +955,6 @@ NW_025063921.1	Gnomon	CDS	14735374	14735893	.	-	1	ID=cds-C00000016082;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	14736734	14736939	.	-	0	ID=cds-C00000016082;Parent=Dbipectinat_M00000016221
 NW_025063921.1	AGAT	five_prime_UTR	14736940	14737050	.	-	.	ID=five_prime_utr-F00000012772;Parent=Dbipectinat_M00000016221
 NW_025063921.1	AGAT	three_prime_UTR	14734277	14734414	.	-	.	ID=three_prime_utr-T00000012516;Parent=Dbipectinat_M00000016221
-NW_025063921.1	Gnomon	gene	14737117	14739829	.	-	.	ID=gene-G00000011788;Name=LOC108129564;dbxref=GeneID:108129564;gbkey=Gene;gene=LOC108129564;gene_biotype=protein_coding;gene_id=108129564;gene_name=LOC108129564;transcript_biotype=protein_coding;transcript_id=XP_017103158.2;transcript_name=XP_017103158.2
-NW_025063921.1	Gnomon	mRNA	14737117	14739829	.	-	.	ID=Dbipectinat_M00000016222;Parent=gene-G00000011788;Name=XM_017247669.2;dbxref=GeneID:108129564 GenBank:XM_017247669.2;dmel_orthologs=rna-NM_141930.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108129564;gene_biotype=protein_coding;gene_id=108129564;gene_name=LOC108129564;hog=N1.HOG0007917;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 95%25 coverage of the annotated genomic feature by RNAseq alignments;product=DNA ligase 3;transcript_biotype=protein_coding;transcript_id=XM_017247669.2;transcript_name=XM_017247669.2
-NW_025063921.1	Gnomon	exon	14737117	14737280	.	-	.	ID=exon-E00000085474;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	exon	14737351	14738583	.	-	.	ID=exon-E00000085475;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	exon	14738657	14739455	.	-	.	ID=exon-E00000085476;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	exon	14739513	14739829	.	-	.	ID=exon-E00000085477;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	CDS	14737169	14737280	.	-	1	ID=cds-C00000016083;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	CDS	14737351	14738583	.	-	1	ID=cds-C00000016083;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	CDS	14738657	14739455	.	-	2	ID=cds-C00000016083;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	CDS	14739513	14739798	.	-	0	ID=cds-C00000016083;Parent=Dbipectinat_M00000016222
-NW_025063921.1	AGAT	five_prime_UTR	14739799	14739829	.	-	.	ID=five_prime_utr-F00000012773;Parent=Dbipectinat_M00000016222
-NW_025063921.1	AGAT	three_prime_UTR	14737117	14737168	.	-	.	ID=three_prime_utr-T00000012517;Parent=Dbipectinat_M00000016222
-NW_025063921.1	Gnomon	gene	14867139	14870975	.	+	.	ID=gene-G00000011830;Name=LOC108129509;dbxref=GeneID:108129509;gbkey=Gene;gene=LOC108129509;gene_biotype=protein_coding;gene_id=108129509;gene_name=LOC108129509;transcript_biotype=protein_coding;transcript_id=XP_043068242.1;transcript_name=XP_043068242.1
-NW_025063921.1	Gnomon	mRNA	14867139	14870975	.	+	.	ID=Dbipectinat_M00000016274;Parent=gene-G00000011830;Name=XM_043212306.1;dbxref=GeneID:108129509 GenBank:XM_043212306.1;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108129509;gene_biotype=protein_coding;gene_id=108129509;gene_name=LOC108129509;hog=N1.HOG0007314;model_evidence=Supporting evidence includes similarity to: 5 Proteins%2C and 97%25 coverage of the annotated genomic feature by RNAseq alignments;product=protein UBASH3A homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_043212306.1;transcript_name=XM_043212306.1
-NW_025063921.1	Gnomon	exon	14867139	14867276	.	+	.	ID=exon-E00000085672;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14867355	14867595	.	+	.	ID=exon-E00000085673;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14867656	14867851	.	+	.	ID=exon-E00000085674;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14868045	14868146	.	+	.	ID=exon-E00000085675;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14868530	14868699	.	+	.	ID=exon-E00000085676;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14868763	14869075	.	+	.	ID=exon-E00000085677;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14869156	14870037	.	+	.	ID=exon-E00000085678;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	exon	14870093	14870975	.	+	.	ID=exon-E00000085679;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14867164	14867276	.	+	0	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14867355	14867595	.	+	1	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14867656	14867851	.	+	0	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14868045	14868146	.	+	2	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14868530	14868699	.	+	2	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14868763	14869075	.	+	0	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14869156	14870037	.	+	2	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	CDS	14870093	14870331	.	+	2	ID=cds-C00000016135;Parent=Dbipectinat_M00000016274
-NW_025063921.1	AGAT	five_prime_UTR	14867139	14867163	.	+	.	ID=five_prime_utr-F00000012822;Parent=Dbipectinat_M00000016274
-NW_025063921.1	AGAT	three_prime_UTR	14870332	14870975	.	+	.	ID=three_prime_utr-T00000012565;Parent=Dbipectinat_M00000016274
-NW_025063921.1	Gnomon	mRNA	14867140	14870975	.	+	.	ID=Dbipectinat_M00000016275;Parent=gene-G00000011830;Name=XM_043212307.1;dbxref=GeneID:108129509 GenBank:XM_043212307.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108129509;gene_biotype=protein_coding;gene_id=108129509;gene_name=LOC108129509;model_evidence=Supporting evidence includes similarity to: 5 Proteins%2C and 97%25 coverage of the annotated genomic feature by RNAseq alignments;product=protein UBASH3A homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_043212307.1;transcript_name=XM_043212307.1
-NW_025063921.1	Gnomon	exon	14867140	14867276	.	+	.	ID=exon-E00000085680;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	exon	14867355	14867595	.	+	.	ID=exon-E00000085681;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	exon	14867656	14867851	.	+	.	ID=exon-E00000085682;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	exon	14868530	14868699	.	+	.	ID=exon-E00000085683;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	exon	14868763	14869075	.	+	.	ID=exon-E00000085684;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	exon	14869156	14870037	.	+	.	ID=exon-E00000085685;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	exon	14870093	14870975	.	+	.	ID=exon-E00000085686;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14867164	14867276	.	+	0	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14867355	14867595	.	+	1	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14867656	14867851	.	+	0	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14868530	14868699	.	+	2	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14868763	14869075	.	+	0	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14869156	14870037	.	+	2	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	CDS	14870093	14870331	.	+	2	ID=cds-C00000016136;Parent=Dbipectinat_M00000016275
-NW_025063921.1	AGAT	five_prime_UTR	14867140	14867163	.	+	.	ID=five_prime_utr-F00000012823;Parent=Dbipectinat_M00000016275
-NW_025063921.1	AGAT	three_prime_UTR	14870332	14870975	.	+	.	ID=three_prime_utr-T00000012566;Parent=Dbipectinat_M00000016275
-NW_025063921.1	Gnomon	gene	14929733	14931790	.	-	.	ID=gene-G00000011842;Name=LOC108129620;dbxref=GeneID:108129620;gbkey=Gene;gene=LOC108129620;gene_biotype=protein_coding;gene_id=108129620;gene_name=LOC108129620;transcript_biotype=protein_coding;transcript_id=XP_017103247.2;transcript_name=XP_017103247.2
-NW_025063921.1	Gnomon	mRNA	14929733	14931790	.	-	.	ID=Dbipectinat_M00000016296;Parent=gene-G00000011842;Name=XM_017247758.2;dbxref=GeneID:108129620 GenBank:XM_017247758.2;dmel_orthologs=rna-NM_142939.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108129620;gene_biotype=protein_coding;gene_id=108129620;gene_name=LOC108129620;hog=N1.HOG0013320;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=uncharacterized LOC108129620;transcript_biotype=protein_coding;transcript_id=XM_017247758.2;transcript_name=XM_017247758.2
-NW_025063921.1	Gnomon	exon	14929733	14930394	.	-	.	ID=exon-E00000085822;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	exon	14930463	14930731	.	-	.	ID=exon-E00000085823;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	exon	14930812	14931180	.	-	.	ID=exon-E00000085824;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	exon	14931405	14931578	.	-	.	ID=exon-E00000085825;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	exon	14931655	14931790	.	-	.	ID=exon-E00000085826;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	CDS	14930125	14930394	.	-	0	ID=cds-C00000016157;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	CDS	14930463	14930731	.	-	2	ID=cds-C00000016157;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	CDS	14930812	14931180	.	-	2	ID=cds-C00000016157;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	CDS	14931405	14931578	.	-	2	ID=cds-C00000016157;Parent=Dbipectinat_M00000016296
-NW_025063921.1	Gnomon	CDS	14931655	14931688	.	-	0	ID=cds-C00000016157;Parent=Dbipectinat_M00000016296
-NW_025063921.1	AGAT	five_prime_UTR	14931689	14931790	.	-	.	ID=five_prime_utr-F00000012838;Parent=Dbipectinat_M00000016296
-NW_025063921.1	AGAT	three_prime_UTR	14929733	14930124	.	-	.	ID=three_prime_utr-T00000012581;Parent=Dbipectinat_M00000016296
 NW_025063921.1	Gnomon	gene	19128506	19130909	.	-	.	ID=gene-G00000012405;Name=LOC108130558;dbxref=GeneID:108130558;gbkey=Gene;gene=LOC108130558;gene_biotype=protein_coding;gene_id=108130558;gene_name=LOC108130558;transcript_biotype=protein_coding;transcript_id=XP_017104568.2;transcript_name=XP_017104568.2
 NW_025063921.1	Gnomon	mRNA	19128506	19130909	.	-	.	ID=Dbipectinat_M00000017064;Parent=gene-G00000012405;Name=XM_017249079.2;dbxref=GeneID:108130558 GenBank:XM_017249079.2;dmel_orthologs=rna-NM_169484.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108130558;gene_biotype=protein_coding;gene_id=108130558;gene_name=LOC108130558;hog=N1.HOG0005967;model_evidence=Supporting evidence includes similarity to: 45 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=probable cytochrome P450 304a1;transcript_biotype=protein_coding;transcript_id=XM_017249079.2;transcript_name=XM_017249079.2
 NW_025063921.1	Gnomon	exon	19128506	19128900	.	-	.	ID=exon-E00000089855;Parent=Dbipectinat_M00000017064
@@ -1606,18 +967,6 @@ NW_025063921.1	Gnomon	CDS	19130290	19130541	.	-	2	ID=cds-C00000016922;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	19130597	19130690	.	-	0	ID=cds-C00000016922;Parent=Dbipectinat_M00000017064
 NW_025063921.1	AGAT	five_prime_UTR	19130691	19130909	.	-	.	ID=five_prime_utr-F00000013489;Parent=Dbipectinat_M00000017064
 NW_025063921.1	AGAT	three_prime_UTR	19128506	19128570	.	-	.	ID=three_prime_utr-T00000013216;Parent=Dbipectinat_M00000017064
-NW_025063921.1	Gnomon	gene	19437606	19443080	.	-	.	ID=gene-G00000012426;Name=LOC108127888;dbxref=GeneID:108127888;gbkey=Gene;gene=LOC108127888;gene_biotype=protein_coding;gene_id=108127888;gene_name=LOC108127888;transcript_biotype=protein_coding;transcript_id=XP_017100690.2;transcript_name=XP_017100690.2
-NW_025063921.1	Gnomon	mRNA	19437606	19443080	.	-	.	ID=Dbipectinat_M00000017088;Parent=gene-G00000012426;Name=XM_017245201.2;dbxref=GeneID:108127888 GenBank:XM_017245201.2;dmel_orthologs=NA;gbkey=mRNA;gene=LOC108127888;gene_biotype=protein_coding;gene_id=108127888;gene_name=LOC108127888;hog=N1.HOG0013290;model_evidence=Supporting evidence includes similarity to: 2 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=uncharacterized LOC108127888;transcript_biotype=protein_coding;transcript_id=XM_017245201.2;transcript_name=XM_017245201.2
-NW_025063921.1	Gnomon	exon	19437606	19440971	.	-	.	ID=exon-E00000089970;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	exon	19441025	19441460	.	-	.	ID=exon-E00000089971;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	exon	19441521	19441763	.	-	.	ID=exon-E00000089972;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	exon	19441820	19443080	.	-	.	ID=exon-E00000089973;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	CDS	19438566	19440971	.	-	0	ID=cds-C00000016946;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	CDS	19441025	19441460	.	-	1	ID=cds-C00000016946;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	CDS	19441521	19441763	.	-	1	ID=cds-C00000016946;Parent=Dbipectinat_M00000017088
-NW_025063921.1	Gnomon	CDS	19441820	19442580	.	-	0	ID=cds-C00000016946;Parent=Dbipectinat_M00000017088
-NW_025063921.1	AGAT	five_prime_UTR	19442581	19443080	.	-	.	ID=five_prime_utr-F00000013510;Parent=Dbipectinat_M00000017088
-NW_025063921.1	AGAT	three_prime_UTR	19437606	19438565	.	-	.	ID=three_prime_utr-T00000013237;Parent=Dbipectinat_M00000017088
 NW_025063921.1	Gnomon	gene	20633315	20635048	.	-	.	ID=gene-G00000012530;Name=LOC108127226;dbxref=GeneID:108127226;gbkey=Gene;gene=LOC108127226;gene_biotype=protein_coding;gene_id=108127226;gene_name=LOC108127226;transcript_biotype=protein_coding;transcript_id=XP_017099649.2;transcript_name=XP_017099649.2
 NW_025063921.1	Gnomon	mRNA	20633315	20635048	.	-	.	ID=Dbipectinat_M00000017257;Parent=gene-G00000012530;Name=XM_017244160.2;dbxref=GeneID:108127226 GenBank:XM_017244160.2;dmel_orthologs=rna-NM_141746.4;gbkey=mRNA;gene=LOC108127226;gene_biotype=protein_coding;gene_id=108127226;gene_name=LOC108127226;hog=N1.HOG0008547;model_evidence=Supporting evidence includes similarity to: 28 Proteins%2C and 95%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 12e1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017244160.2;transcript_name=XM_017244160.2
 NW_025063921.1	Gnomon	exon	20633315	20633902	.	-	.	ID=exon-E00000090846;Parent=Dbipectinat_M00000017257
@@ -1630,26 +979,6 @@ NW_025063921.1	Gnomon	CDS	20633954	20634404	.	-	1	ID=cds-C00000017115;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	20634459	20634575	.	-	1	ID=cds-C00000017115;Parent=Dbipectinat_M00000017257
 NW_025063921.1	Gnomon	CDS	20634629	20634872	.	-	2	ID=cds-C00000017115;Parent=Dbipectinat_M00000017257
 NW_025063921.1	Gnomon	CDS	20634952	20635048	.	-	0	ID=cds-C00000017115;Parent=Dbipectinat_M00000017257
-NW_025063921.1	Gnomon	gene	21144649	21178668	.	+	.	ID=gene-G00000012601;Name=LOC108121610;dbxref=GeneID:108121610;gbkey=Gene;gene=LOC108121610;gene_biotype=protein_coding;gene_id=108121610;gene_name=LOC108121610;transcript_biotype=protein_coding;transcript_id=XP_017091331.2;transcript_name=XP_017091331.2
-NW_025063921.1	Gnomon	mRNA	21144649	21178668	.	+	.	ID=Dbipectinat_M00000017382;Parent=gene-G00000012601;Name=XM_017235842.2;dbxref=GeneID:108121610 GenBank:XM_017235842.2;dmel_orthologs=rna-NM_142524.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108121610;gene_biotype=protein_coding;gene_id=108121610;gene_name=LOC108121610;hog=N1.HOG0008330;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=serine-rich adhesin for platelets;transcript_biotype=protein_coding;transcript_id=XM_017235842.2;transcript_name=XM_017235842.2
-NW_025063921.1	Gnomon	exon	21144649	21145351	.	+	.	ID=exon-E00000091646;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21160316	21160378	.	+	.	ID=exon-E00000091647;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21170600	21173804	.	+	.	ID=exon-E00000091648;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21175818	21176486	.	+	.	ID=exon-E00000091649;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21176548	21176693	.	+	.	ID=exon-E00000091650;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21176757	21176894	.	+	.	ID=exon-E00000091651;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21176952	21177727	.	+	.	ID=exon-E00000091652;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	exon	21177788	21178668	.	+	.	ID=exon-E00000091653;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	CDS	21170654	21173804	.	+	0	ID=cds-C00000017240;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	CDS	21175818	21176486	.	+	2	ID=cds-C00000017240;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	CDS	21176548	21176693	.	+	2	ID=cds-C00000017240;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	CDS	21176757	21176894	.	+	0	ID=cds-C00000017240;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	CDS	21176952	21177727	.	+	0	ID=cds-C00000017240;Parent=Dbipectinat_M00000017382
-NW_025063921.1	Gnomon	CDS	21177788	21178199	.	+	1	ID=cds-C00000017240;Parent=Dbipectinat_M00000017382
-NW_025063921.1	AGAT	five_prime_UTR	21144649	21145351	.	+	.	ID=five_prime_utr-F00000013776;Parent=Dbipectinat_M00000017382
-NW_025063921.1	AGAT	five_prime_UTR	21160316	21160378	.	+	.	ID=five_prime_utr-F00000013776;Parent=Dbipectinat_M00000017382
-NW_025063921.1	AGAT	five_prime_UTR	21170600	21170653	.	+	.	ID=five_prime_utr-F00000013776;Parent=Dbipectinat_M00000017382
-NW_025063921.1	AGAT	three_prime_UTR	21178200	21178668	.	+	.	ID=three_prime_utr-T00000013498;Parent=Dbipectinat_M00000017382
 NW_025063921.1	Gnomon	gene	21180082	21181894	.	+	.	ID=gene-G00000012602;Name=LOC108121532;dbxref=GeneID:108121532;gbkey=Gene;gene=LOC108121532;gene_biotype=protein_coding;gene_id=108121532;gene_name=LOC108121532;transcript_biotype=protein_coding;transcript_id=XP_017091165.2;transcript_name=XP_017091165.2
 NW_025063921.1	Gnomon	mRNA	21180082	21181894	.	+	.	ID=Dbipectinat_M00000017383;Parent=gene-G00000012602;Name=XM_017235676.2;dbxref=GeneID:108121532 GenBank:XM_017235676.2;dmel_orthologs=rna-NM_142526.4|rna-NM_142525.4;gbkey=mRNA;gene=LOC108121532;gene_biotype=protein_coding;gene_id=108121532;gene_name=LOC108121532;hog=N1.HOG0002075;model_evidence=Supporting evidence includes similarity to: 26 Proteins%2C and 84%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 12a5%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_017235676.2;transcript_name=XM_017235676.2
 NW_025063921.1	Gnomon	exon	21180082	21180180	.	+	.	ID=exon-E00000091654;Parent=Dbipectinat_M00000017383
@@ -1684,42 +1013,6 @@ NW_025063921.1	Gnomon	CDS	21185215	21185668	.	+	1	ID=cds-C00000017243;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	21185721	21186323	.	+	0	ID=cds-C00000017243;Parent=Dbipectinat_M00000017385
 NW_025063921.1	AGAT	five_prime_UTR	21184364	21184400	.	+	.	ID=five_prime_utr-F00000013779;Parent=Dbipectinat_M00000017385
 NW_025063921.1	AGAT	three_prime_UTR	21186324	21186373	.	+	.	ID=three_prime_utr-T00000013499;Parent=Dbipectinat_M00000017385
-NW_025063921.1	Gnomon	gene	21379991	21383342	.	-	.	ID=gene-G00000012632;Name=LOC108121621;dbxref=GeneID:108121621;gbkey=Gene;gene=LOC108121621;gene_biotype=protein_coding;gene_id=108121621;gene_name=LOC108121621;transcript_biotype=protein_coding;transcript_id=XP_043067997.1;transcript_name=XP_043067997.1
-NW_025063921.1	Gnomon	mRNA	21379991	21383342	.	-	.	ID=Dbipectinat_M00000017446;Parent=gene-G00000012632;Name=XM_043212062.1;dbxref=GeneID:108121621 GenBank:XM_043212062.1;dmel_orthologs=rna-NM_141262.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108121621;gene_biotype=protein_coding;gene_id=108121621;gene_name=LOC108121621;hog=N1.HOG0012729;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments;product=MMS19 nucleotide excision repair protein;transcript_biotype=protein_coding;transcript_id=XM_043212062.1;transcript_name=XM_043212062.1
-NW_025063921.1	Gnomon	exon	21379991	21380229	.	-	.	ID=exon-E00000092099;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	exon	21380289	21380711	.	-	.	ID=exon-E00000092100;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	exon	21380770	21382215	.	-	.	ID=exon-E00000092101;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	exon	21382281	21382630	.	-	.	ID=exon-E00000092102;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	exon	21382694	21383077	.	-	.	ID=exon-E00000092103;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	exon	21383140	21383342	.	-	.	ID=exon-E00000092104;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	CDS	21380038	21380229	.	-	0	ID=cds-C00000017304;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	CDS	21380289	21380711	.	-	0	ID=cds-C00000017304;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	CDS	21380770	21382215	.	-	0	ID=cds-C00000017304;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	CDS	21382281	21382630	.	-	2	ID=cds-C00000017304;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	CDS	21382694	21383077	.	-	2	ID=cds-C00000017304;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	CDS	21383140	21383224	.	-	0	ID=cds-C00000017304;Parent=Dbipectinat_M00000017446
-NW_025063921.1	AGAT	five_prime_UTR	21383225	21383342	.	-	.	ID=five_prime_utr-F00000013838;Parent=Dbipectinat_M00000017446
-NW_025063921.1	AGAT	three_prime_UTR	21379991	21380037	.	-	.	ID=three_prime_utr-T00000013558;Parent=Dbipectinat_M00000017446
-NW_025063921.1	Gnomon	gene	23595592	23599543	.	+	.	ID=gene-G00000012852;Name=LOC108133682;dbxref=GeneID:108133682;gbkey=Gene;gene=LOC108133682;gene_biotype=protein_coding;gene_id=108133682;gene_name=LOC108133682;transcript_biotype=protein_coding;transcript_id=XP_017109186.2;transcript_name=XP_017109186.2
-NW_025063921.1	Gnomon	mRNA	23595592	23599543	.	+	.	ID=Dbipectinat_M00000017775;Parent=gene-G00000012852;Name=XM_017253697.2;dbxref=GeneID:108133682 GenBank:XM_017253697.2;dmel_orthologs=rna-NM_001104285.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108133682;gene_biotype=protein_coding;gene_id=108133682;gene_name=LOC108133682;hog=N1.HOG0009596;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 95%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=GRIP and coiled-coil domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_017253697.2;transcript_name=XM_017253697.2
-NW_025063921.1	Gnomon	exon	23595592	23595813	.	+	.	ID=exon-E00000095039;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	exon	23595876	23595975	.	+	.	ID=exon-E00000095040;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	exon	23596035	23599075	.	+	.	ID=exon-E00000095041;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	exon	23599134	23599251	.	+	.	ID=exon-E00000095042;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	exon	23599303	23599543	.	+	.	ID=exon-E00000095043;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	CDS	23595784	23595813	.	+	0	ID=cds-C00000017627;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	CDS	23595876	23595975	.	+	0	ID=cds-C00000017627;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	CDS	23596035	23599075	.	+	2	ID=cds-C00000017627;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	CDS	23599134	23599251	.	+	0	ID=cds-C00000017627;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	CDS	23599303	23599379	.	+	2	ID=cds-C00000017627;Parent=Dbipectinat_M00000017775
-NW_025063921.1	AGAT	five_prime_UTR	23595592	23595783	.	+	.	ID=five_prime_utr-F00000014108;Parent=Dbipectinat_M00000017775
-NW_025063921.1	AGAT	three_prime_UTR	23599380	23599543	.	+	.	ID=three_prime_utr-T00000013828;Parent=Dbipectinat_M00000017775
-NW_025063921.1	Gnomon	gene	23820569	23821700	.	-	.	ID=gene-G00000012878;Name=LOC108126491;dbxref=GeneID:108126491;gbkey=Gene;gene=LOC108126491;gene_biotype=protein_coding;gene_id=108126491;gene_name=LOC108126491;transcript_biotype=protein_coding;transcript_id=XP_017098585.2;transcript_name=XP_017098585.2
-NW_025063921.1	Gnomon	mRNA	23820569	23821700	.	-	.	ID=Dbipectinat_M00000017803;Parent=gene-G00000012878;Name=XM_017243096.2;dbxref=GeneID:108126491 GenBank:XM_017243096.2;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108126491;gene_biotype=protein_coding;gene_id=108126491;gene_name=LOC108126491;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 43 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_017243096.2;transcript_name=XM_017243096.2
-NW_025063921.1	Gnomon	exon	23820569	23821700	.	-	.	ID=exon-E00000095156;Parent=Dbipectinat_M00000017803
-NW_025063921.1	Gnomon	CDS	23820696	23821562	.	-	0	ID=cds-C00000017655;Parent=Dbipectinat_M00000017803
-NW_025063921.1	AGAT	five_prime_UTR	23821563	23821700	.	-	.	ID=five_prime_utr-F00000014129;Parent=Dbipectinat_M00000017803
-NW_025063921.1	AGAT	three_prime_UTR	23820569	23820695	.	-	.	ID=three_prime_utr-T00000013847;Parent=Dbipectinat_M00000017803
 NW_025063921.1	Gnomon	gene	23821749	23823673	.	-	.	ID=gene-G00000012879;Name=LOC108126465;dbxref=GeneID:108126465;gbkey=Gene;gene=LOC108126465;gene_biotype=protein_coding;gene_id=108126465;gene_name=LOC108126465;transcript_biotype=protein_coding;transcript_id=XP_017098563.2;transcript_name=XP_017098563.2
 NW_025063921.1	Gnomon	mRNA	23821749	23823673	.	-	.	ID=Dbipectinat_M00000017804;Parent=gene-G00000012879;Name=XM_017243074.2;dbxref=GeneID:108126465 GenBank:XM_017243074.2;dmel_orthologs=rna-NM_141913.3|rna-NM_141912.3|rna-NM_142111.2|rna-NM_141911.3;gbkey=mRNA;gene=LOC108126465;gene_biotype=protein_coding;gene_id=108126465;gene_name=LOC108126465;hog=N1.HOG0002059;model_evidence=Supporting evidence includes similarity to: 25 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 1 sample with support for all annotated introns;product=probable cytochrome P450 313a2;transcript_biotype=protein_coding;transcript_id=XM_017243074.2;transcript_name=XM_017243074.2
 NW_025063921.1	Gnomon	exon	23821749	23821978	.	-	.	ID=exon-E00000095157;Parent=Dbipectinat_M00000017804
@@ -1873,22 +1166,6 @@ NW_025063921.1	Gnomon	CDS	26299321	26299569	.	+	2	ID=cds-C00000018147;Parent=Dbi
 NW_025063921.1	Gnomon	CDS	26299631	26299794	.	+	2	ID=cds-C00000018147;Parent=Dbipectinat_M00000018298
 NW_025063921.1	AGAT	five_prime_UTR	26297988	26298089	.	+	.	ID=five_prime_utr-F00000014555;Parent=Dbipectinat_M00000018298
 NW_025063921.1	AGAT	three_prime_UTR	26299795	26299874	.	+	.	ID=three_prime_utr-T00000014257;Parent=Dbipectinat_M00000018298
-NW_025063921.1	Gnomon	gene	26302228	26304520	.	+	.	ID=gene-G00000013236;Name=LOC108122204;dbxref=GeneID:108122204;gbkey=Gene;gene=LOC108122204;gene_biotype=protein_coding;gene_id=108122204;gene_name=LOC108122204;transcript_biotype=protein_coding;transcript_id=XP_017092249.2;transcript_name=XP_017092249.2
-NW_025063921.1	Gnomon	mRNA	26302228	26304520	.	+	.	ID=Dbipectinat_M00000018299;Parent=gene-G00000013236;Name=XM_017236760.2;dbxref=GeneID:108122204 GenBank:XM_017236760.2;dmel_orthologs=rna-NM_142071.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108122204;gene_biotype=protein_coding;gene_id=108122204;gene_name=LOC108122204;hog=N1.HOG0008107;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=dnaJ homolog subfamily B member 12;transcript_biotype=protein_coding;transcript_id=XM_017236760.2;transcript_name=XM_017236760.2
-NW_025063921.1	Gnomon	exon	26302228	26302686	.	+	.	ID=exon-E00000097791;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	exon	26302747	26302921	.	+	.	ID=exon-E00000097792;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	exon	26302981	26303389	.	+	.	ID=exon-E00000097793;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	exon	26303489	26303601	.	+	.	ID=exon-E00000097794;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	exon	26303668	26303831	.	+	.	ID=exon-E00000097795;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	exon	26303891	26304520	.	+	.	ID=exon-E00000097796;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	CDS	26302554	26302686	.	+	0	ID=cds-C00000018148;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	CDS	26302747	26302921	.	+	2	ID=cds-C00000018148;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	CDS	26302981	26303389	.	+	1	ID=cds-C00000018148;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	CDS	26303489	26303601	.	+	0	ID=cds-C00000018148;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	CDS	26303668	26303831	.	+	1	ID=cds-C00000018148;Parent=Dbipectinat_M00000018299
-NW_025063921.1	Gnomon	CDS	26303891	26304003	.	+	2	ID=cds-C00000018148;Parent=Dbipectinat_M00000018299
-NW_025063921.1	AGAT	five_prime_UTR	26302228	26302553	.	+	.	ID=five_prime_utr-F00000014556;Parent=Dbipectinat_M00000018299
-NW_025063921.1	AGAT	three_prime_UTR	26304004	26304520	.	+	.	ID=three_prime_utr-T00000014258;Parent=Dbipectinat_M00000018299
 NW_025063921.1	Gnomon	gene	28206439	28208334	.	+	.	ID=gene-G00000013487;Name=LOC108134428;dbxref=GeneID:108134428;gbkey=Gene;gene=LOC108134428;gene_biotype=protein_coding;gene_id=108134428;gene_name=LOC108134428;transcript_biotype=protein_coding;transcript_id=XP_017110212.2;transcript_name=XP_017110212.2
 NW_025063921.1	Gnomon	mRNA	28206439	28208334	.	+	.	ID=Dbipectinat_M00000018617;Parent=gene-G00000013487;Name=XM_017254723.2;dbxref=GeneID:108134428 GenBank:XM_017254723.2;dmel_orthologs=rna-NM_141550.3;gbkey=mRNA;gene=LOC108134428;gene_biotype=protein_coding;gene_id=108134428;gene_name=LOC108134428;hog=N1.HOG0011779;model_evidence=Supporting evidence includes similarity to: 28 Proteins%2C and 85%25 coverage of the annotated genomic feature by RNAseq alignments;product=probable cytochrome P450 313b1;transcript_biotype=protein_coding;transcript_id=XM_017254723.2;transcript_name=XM_017254723.2
 NW_025063921.1	Gnomon	exon	28206439	28206592	.	+	.	ID=exon-E00000099492;Parent=Dbipectinat_M00000018617
@@ -1928,38 +1205,6 @@ NW_025063923.1	Gnomon	CDS	290617	290788	.	+	0	ID=cds-C00000019499;Parent=Dbipect
 NW_025063923.1	Gnomon	CDS	290847	291262	.	+	2	ID=cds-C00000019499;Parent=Dbipectinat_M00000019665
 NW_025063923.1	AGAT	five_prime_UTR	289240	289385	.	+	.	ID=five_prime_utr-F00000015735;Parent=Dbipectinat_M00000019665
 NW_025063923.1	AGAT	three_prime_UTR	291263	291312	.	+	.	ID=three_prime_utr-T00000015416;Parent=Dbipectinat_M00000019665
-NW_025063931.1	Gnomon	gene	1029241	1041669	.	-	.	ID=gene-G00000015124;Name=LOC108123821;dbxref=GeneID:108123821;gbkey=Gene;gene=LOC108123821;gene_biotype=protein_coding;gene_id=108123821;gene_name=LOC108123821;transcript_biotype=protein_coding;transcript_id=XP_017094649.2;transcript_name=XP_017094649.2
-NW_025063931.1	Gnomon	mRNA	1029241	1041669	.	-	.	ID=Dbipectinat_M00000020695;Parent=gene-G00000015124;Name=XM_017239160.2;dbxref=GeneID:108123821 GenBank:XM_017239160.2;dmel_orthologs=rna-NM_167193.2;gbkey=mRNA;gene=LOC108123821;gene_biotype=protein_coding;gene_id=108123821;gene_name=LOC108123821;hog=N1.HOG0009146;model_evidence=Supporting evidence includes similarity to: 6 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments;product=cubilin homolog;transcript_biotype=protein_coding;transcript_id=XM_017239160.2;transcript_name=XM_017239160.2
-NW_025063931.1	Gnomon	exon	1029241	1029546	.	-	.	ID=exon-E00000109872;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1029606	1030284	.	-	.	ID=exon-E00000109873;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1030358	1032145	.	-	.	ID=exon-E00000109874;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1032207	1032707	.	-	.	ID=exon-E00000109875;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1032770	1035111	.	-	.	ID=exon-E00000109876;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1035185	1036231	.	-	.	ID=exon-E00000109877;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1036294	1036456	.	-	.	ID=exon-E00000109878;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1036506	1038233	.	-	.	ID=exon-E00000109879;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1038452	1039150	.	-	.	ID=exon-E00000109880;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1039215	1039967	.	-	.	ID=exon-E00000109881;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1040022	1040792	.	-	.	ID=exon-E00000109882;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1040866	1041049	.	-	.	ID=exon-E00000109883;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1041115	1041414	.	-	.	ID=exon-E00000109884;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	exon	1041484	1041669	.	-	.	ID=exon-E00000109885;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1029287	1029546	.	-	2	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1029606	1030284	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1030358	1032145	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1032207	1032707	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1032770	1035111	.	-	2	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1035185	1036231	.	-	2	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1036294	1036456	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1036506	1038233	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1038452	1039150	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1039215	1039967	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1040022	1040792	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1040866	1041049	.	-	1	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1041115	1041414	.	-	1	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	Gnomon	CDS	1041484	1041584	.	-	0	ID=cds-C00000020522;Parent=Dbipectinat_M00000020695
-NW_025063931.1	AGAT	five_prime_UTR	1041585	1041669	.	-	.	ID=five_prime_utr-F00000016435;Parent=Dbipectinat_M00000020695
-NW_025063931.1	AGAT	three_prime_UTR	1029241	1029286	.	-	.	ID=three_prime_utr-T00000016103;Parent=Dbipectinat_M00000020695
 NW_025063931.1	Gnomon	gene	3191768	3198557	.	+	.	ID=gene-G00000015318;Name=LOC108128483;dbxref=GeneID:108128483;gbkey=Gene;gene=LOC108128483;gene_biotype=protein_coding;gene_id=108128483;gene_name=LOC108128483;transcript_biotype=protein_coding;transcript_id=XP_017101587.2;transcript_name=XP_017101587.2
 NW_025063931.1	Gnomon	mRNA	3191768	3198557	.	+	.	ID=Dbipectinat_M00000020942;Parent=gene-G00000015318;Name=XM_017246097.2;dbxref=GeneID:108128483 GenBank:XM_017246097.2;dmel_orthologs=rna-NM_132493.3;gbkey=mRNA;gene=LOC108128483;gene_biotype=protein_coding;gene_id=108128483;gene_name=LOC108128483;hog=N1.HOG0012222;model_evidence=Supporting evidence includes similarity to: 122 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 2 samples with support for all annotated introns;product=cytochrome P450 4g15%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_017246097.2;transcript_name=XM_017246097.2
 NW_025063931.1	Gnomon	exon	3191768	3191860	.	+	.	ID=exon-E00000110924;Parent=Dbipectinat_M00000020942
@@ -2019,33 +1264,6 @@ NW_025063931.1	Gnomon	CDS	4166915	4167036	.	-	2	ID=cds-C00000020869;Parent=Dbipe
 NW_025063931.1	Gnomon	CDS	4167867	4168257	.	-	0	ID=cds-C00000020869;Parent=Dbipectinat_M00000021047
 NW_025063931.1	AGAT	five_prime_UTR	4168258	4168524	.	-	.	ID=five_prime_utr-F00000016701;Parent=Dbipectinat_M00000021047
 NW_025063931.1	AGAT	three_prime_UTR	4164684	4165314	.	-	.	ID=three_prime_utr-T00000016369;Parent=Dbipectinat_M00000021047
-NW_025063931.1	Gnomon	gene	5635644	5645372	.	+	.	ID=gene-G00000015540;Name=LOC108132455;dbxref=GeneID:108132455;gbkey=Gene;gene=LOC108132455;gene_biotype=protein_coding;gene_id=108132455;gene_name=LOC108132455;transcript_biotype=protein_coding;transcript_id=XP_043068842.1;transcript_name=XP_043068842.1
-NW_025063931.1	Gnomon	mRNA	5635644	5645196	.	+	.	ID=Dbipectinat_M00000021248;Parent=gene-G00000015540;Name=XM_043212908.1;dbxref=GeneID:108132455 GenBank:XM_043212908.1;gbkey=mRNA;gene=LOC108132455;gene_biotype=protein_coding;gene_id=108132455;gene_name=LOC108132455;model_evidence=Supporting evidence includes similarity to: 19 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 3 samples with support for all annotated introns;product=putative vitellogenin receptor%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_043212908.1;transcript_name=XM_043212908.1
-NW_025063931.1	Gnomon	exon	5635644	5636156	.	+	.	ID=exon-E00000112606;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	exon	5636214	5636618	.	+	.	ID=exon-E00000112607;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	exon	5639244	5641787	.	+	.	ID=exon-E00000112608;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	exon	5642501	5644915	.	+	.	ID=exon-E00000112609;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	exon	5645111	5645196	.	+	.	ID=exon-E00000112610;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	CDS	5635781	5636156	.	+	0	ID=cds-C00000021067;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	CDS	5636214	5636618	.	+	2	ID=cds-C00000021067;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	CDS	5639244	5641787	.	+	2	ID=cds-C00000021067;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	CDS	5642501	5644911	.	+	2	ID=cds-C00000021067;Parent=Dbipectinat_M00000021248
-NW_025063931.1	AGAT	five_prime_UTR	5635644	5635780	.	+	.	ID=five_prime_utr-F00000016859;Parent=Dbipectinat_M00000021248
-NW_025063931.1	AGAT	three_prime_UTR	5644912	5644915	.	+	.	ID=three_prime_utr-T00000016527;Parent=Dbipectinat_M00000021248
-NW_025063931.1	AGAT	three_prime_UTR	5645111	5645196	.	+	.	ID=three_prime_utr-T00000016527;Parent=Dbipectinat_M00000021248
-NW_025063931.1	Gnomon	mRNA	5635644	5645372	.	+	.	ID=Dbipectinat_M00000021249;Parent=gene-G00000015540;Name=XM_043212907.1;dbxref=GeneID:108132455 GenBank:XM_043212907.1;dmel_orthologs=rna-NM_206710.2;gbkey=mRNA;gene=LOC108132455;gene_biotype=protein_coding;gene_id=108132455;gene_name=LOC108132455;hog=N1.HOG0007327;model_evidence=Supporting evidence includes similarity to: 19 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=putative vitellogenin receptor%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_043212907.1;transcript_name=XM_043212907.1
-NW_025063931.1	Gnomon	exon	5635644	5636156	.	+	.	ID=exon-E00000112611;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	exon	5636214	5636618	.	+	.	ID=exon-E00000112612;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	exon	5639244	5641787	.	+	.	ID=exon-E00000112613;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	exon	5642501	5644902	.	+	.	ID=exon-E00000112614;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	exon	5645111	5645372	.	+	.	ID=exon-E00000112615;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	CDS	5635781	5636156	.	+	0	ID=cds-C00000021068;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	CDS	5636214	5636618	.	+	2	ID=cds-C00000021068;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	CDS	5639244	5641787	.	+	2	ID=cds-C00000021068;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	CDS	5642501	5644902	.	+	2	ID=cds-C00000021068;Parent=Dbipectinat_M00000021249
-NW_025063931.1	Gnomon	CDS	5645111	5645248	.	+	0	ID=cds-C00000021068;Parent=Dbipectinat_M00000021249
-NW_025063931.1	AGAT	five_prime_UTR	5635644	5635780	.	+	.	ID=five_prime_utr-F00000016860;Parent=Dbipectinat_M00000021249
-NW_025063931.1	AGAT	three_prime_UTR	5645249	5645372	.	+	.	ID=three_prime_utr-T00000016528;Parent=Dbipectinat_M00000021249
 NW_025063931.1	Gnomon	gene	6693882	6698244	.	+	.	ID=gene-G00000015663;Name=LOC108129860;dbxref=GeneID:108129860;gbkey=Gene;gene=LOC108129860;gene_biotype=protein_coding;gene_id=108129860;gene_name=LOC108129860;transcript_biotype=protein_coding;transcript_id=XP_017103623.1;transcript_name=XP_017103623.1
 NW_025063931.1	Gnomon	mRNA	6693882	6698244	.	+	.	ID=Dbipectinat_M00000021398;Parent=gene-G00000015663;Name=XM_017248134.2;dbxref=GeneID:108129860 GenBank:XM_017248134.2;dmel_orthologs=rna-NM_134559.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC108129860;gene_biotype=protein_coding;gene_id=108129860;gene_name=LOC108129860;hog=N1.HOG0014870;model_evidence=Supporting evidence includes similarity to: 106 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=probable cytochrome P450 6v1;transcript_biotype=protein_coding;transcript_id=XM_017248134.2;transcript_name=XM_017248134.2
 NW_025063931.1	Gnomon	exon	6693882	6694717	.	+	.	ID=exon-E00000113224;Parent=Dbipectinat_M00000021398
@@ -2105,12 +1323,6 @@ NW_025063983.1	Gnomon	CDS	3457891	3458154	.	+	2	ID=cds-C00000023864;Parent=Dbipe
 NW_025063983.1	Gnomon	CDS	3458218	3458378	.	+	2	ID=cds-C00000023864;Parent=Dbipectinat_M00000024076
 NW_025063983.1	AGAT	five_prime_UTR	3455513	3455587	.	+	.	ID=five_prime_utr-F00000018328;Parent=Dbipectinat_M00000024076
 NW_025063983.1	AGAT	three_prime_UTR	3458379	3458379	.	+	.	ID=three_prime_utr-T00000017961;Parent=Dbipectinat_M00000024076
-NW_025063983.1	Gnomon	gene	4867555	4869066	.	+	.	ID=gene-G00000017853;Name=LOC108127238;dbxref=GeneID:108127238;gbkey=Gene;gene=LOC108127238;gene_biotype=protein_coding;gene_id=108127238;gene_name=LOC108127238;transcript_biotype=protein_coding;transcript_id=XP_017099666.2;transcript_name=XP_017099666.2
-NW_025063983.1	Gnomon	mRNA	4867555	4869066	.	+	.	ID=Dbipectinat_M00000024259;Parent=gene-G00000017853;Name=XM_017244177.2;dbxref=GeneID:108127238 GenBank:XM_017244177.2;dmel_orthologs=rna-NM_001273156.2;gbkey=mRNA;gene=LOC108127238;gene_biotype=protein_coding;gene_id=108127238;gene_name=LOC108127238;hog=N1.HOG0009196;model_evidence=Supporting evidence includes similarity to: 4 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments;product=4'-phosphopantetheine phosphatase;transcript_biotype=protein_coding;transcript_id=XM_017244177.2;transcript_name=XM_017244177.2
-NW_025063983.1	Gnomon	exon	4867555	4869066	.	+	.	ID=exon-E00000126200;Parent=Dbipectinat_M00000024259
-NW_025063983.1	Gnomon	CDS	4867596	4868780	.	+	0	ID=cds-C00000024045;Parent=Dbipectinat_M00000024259
-NW_025063983.1	AGAT	five_prime_UTR	4867555	4867595	.	+	.	ID=five_prime_utr-F00000018491;Parent=Dbipectinat_M00000024259
-NW_025063983.1	AGAT	three_prime_UTR	4868781	4869066	.	+	.	ID=three_prime_utr-T00000018117;Parent=Dbipectinat_M00000024259
 NW_025063983.1	Gnomon	gene	4987669	4989764	.	+	.	ID=gene-G00000017858;Name=LOC108127219;dbxref=GeneID:108127219;gbkey=Gene;gene=LOC108127219;gene_biotype=protein_coding;gene_id=108127219;gene_name=LOC108127219;transcript_biotype=protein_coding;transcript_id=XP_043069719.1;transcript_name=XP_043069719.1
 NW_025063983.1	Gnomon	mRNA	4987669	4989764	.	+	.	ID=Dbipectinat_M00000024281;Parent=gene-G00000017858;Name=XM_043213784.1;dbxref=GeneID:108127219 GenBank:XM_043213784.1;dmel_orthologs=rna-NM_135067.3|rna-NM_135068.4;gbkey=mRNA;gene=LOC108127219;gene_biotype=protein_coding;gene_id=108127219;gene_name=LOC108127219;hog=N1.HOG0008383;model_evidence=Supporting evidence includes similarity to: 13 Proteins%2C and 99%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 4 samples with support for all annotated introns;product=probable cytochrome P450 28d1;transcript_biotype=protein_coding;transcript_id=XM_043213784.1;transcript_name=XM_043213784.1
 NW_025063983.1	Gnomon	exon	4987669	4987900	.	+	.	ID=exon-E00000126693;Parent=Dbipectinat_M00000024281

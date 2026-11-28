@@ -35,16 +35,6 @@ NC_069139.1	Gnomon	CDS	6206127	6206242	.	-	2	ID=cds-C00000001270;Parent=Dgunungc
 NC_069139.1	Gnomon	CDS	6209743	6209977	.	-	0	ID=cds-C00000001270;Parent=Dgunungcola_M00000001285
 NC_069139.1	AGAT	five_prime_UTR	6209978	6210134	.	-	.	ID=five_prime_utr-F00000001196;Parent=Dgunungcola_M00000001285
 NC_069139.1	AGAT	three_prime_UTR	6202032	6202206	.	-	.	ID=three_prime_utr-T00000001195;Parent=Dgunungcola_M00000001285
-NC_069139.1	Gnomon	gene	8173393	8175402	.	-	.	ID=gene-G00000000994;Name=LOC128259436;dbxref=GeneID:128259436;description=phosphoglycerate mutase 2;gbkey=Gene;gene=LOC128259436;gene_biotype=protein_coding;gene_id=128259436;gene_name=LOC128259436;transcript_biotype=protein_coding;transcript_id=XP_052847766.1;transcript_name=XP_052847766.1
-NC_069139.1	Gnomon	mRNA	8173393	8175402	.	-	.	ID=Dgunungcola_M00000001707;Parent=gene-G00000000994;Name=XM_052991806.1;dbxref=GeneID:128259436 Genbank:XM_052991806.1;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128259436;gene_biotype=protein_coding;gene_id=128259436;gene_name=LOC128259436;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 57 Proteins;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_052991806.1;transcript_name=XM_052991806.1
-NC_069139.1	Gnomon	exon	8173393	8173728	.	-	.	ID=exon-E00000010602;Parent=Dgunungcola_M00000001707
-NC_069139.1	Gnomon	exon	8174131	8174628	.	-	.	ID=exon-E00000010603;Parent=Dgunungcola_M00000001707
-NC_069139.1	Gnomon	exon	8175180	8175402	.	-	.	ID=exon-E00000010604;Parent=Dgunungcola_M00000001707
-NC_069139.1	Gnomon	CDS	8173562	8173728	.	-	2	ID=cds-C00000001684;Parent=Dgunungcola_M00000001707
-NC_069139.1	Gnomon	CDS	8174131	8174628	.	-	2	ID=cds-C00000001684;Parent=Dgunungcola_M00000001707
-NC_069139.1	Gnomon	CDS	8175180	8175282	.	-	0	ID=cds-C00000001684;Parent=Dgunungcola_M00000001707
-NC_069139.1	AGAT	five_prime_UTR	8175283	8175402	.	-	.	ID=five_prime_utr-F00000001583;Parent=Dgunungcola_M00000001707
-NC_069139.1	AGAT	three_prime_UTR	8173393	8173561	.	-	.	ID=three_prime_utr-T00000001584;Parent=Dgunungcola_M00000001707
 NC_069139.1	Gnomon	gene	9739326	9741356	.	-	.	ID=gene-G00000001186;Name=LOC128252039;dbxref=GeneID:128252039;description=probable cytochrome P450 6d4;gbkey=Gene;gene=LOC128252039;gene_biotype=protein_coding;gene_id=128252039;gene_name=LOC128252039;transcript_biotype=protein_coding;transcript_id=XP_052835384.1;transcript_name=XP_052835384.1
 NC_069139.1	Gnomon	mRNA	9739326	9741356	.	-	.	ID=Dgunungcola_M00000002097;Parent=gene-G00000001186;Name=XM_052979424.1;dbxref=GeneID:128252039 Genbank:XM_052979424.1;dmel_orthologs=rna-NM_142825.4;gbkey=mRNA;gene=LOC128252039;gene_biotype=protein_coding;gene_id=128252039;gene_name=LOC128252039;hog=N1.HOG0002015;model_evidence=Supporting evidence includes similarity to: 66 Proteins;product=probable cytochrome P450 6d4;transcript_biotype=protein_coding;transcript_id=XM_052979424.1;transcript_name=XM_052979424.1
 NC_069139.1	Gnomon	exon	9739326	9740289	.	-	.	ID=exon-E00000013526;Parent=Dgunungcola_M00000002097
@@ -55,27 +45,6 @@ NC_069139.1	Gnomon	CDS	9740353	9740549	.	-	1	ID=cds-C00000002069;Parent=Dgunungc
 NC_069139.1	Gnomon	CDS	9740604	9741292	.	-	0	ID=cds-C00000002069;Parent=Dgunungcola_M00000002097
 NC_069139.1	AGAT	five_prime_UTR	9741293	9741356	.	-	.	ID=five_prime_utr-F00000001961;Parent=Dgunungcola_M00000002097
 NC_069139.1	AGAT	three_prime_UTR	9739326	9739633	.	-	.	ID=three_prime_utr-T00000001962;Parent=Dgunungcola_M00000002097
-NC_069139.1	Gnomon	gene	11009896	11013277	.	-	.	ID=gene-G00000001337;Name=LOC128253401;dbxref=GeneID:128253401;description=exonuclease 3'-5' domain-containing protein 2;gbkey=Gene;gene=LOC128253401;gene_biotype=protein_coding;gene_id=128253401;gene_name=LOC128253401;transcript_biotype=protein_coding;transcript_id=XP_052837732.1;transcript_name=XP_052837732.1
-NC_069139.1	Gnomon	mRNA	11009896	11012368	.	-	.	ID=Dgunungcola_M00000002330;Parent=gene-G00000001337;Name=XM_052981765.1;dbxref=GeneID:128253401 Genbank:XM_052981765.1;dmel_orthologs=rna-NM_001260119.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128253401;gene_biotype=protein_coding;gene_id=128253401;gene_name=LOC128253401;hog=N1.HOG0009819;model_evidence=Supporting evidence includes similarity to: 9 Proteins;product=exonuclease 3'-5' domain-containing protein 2%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052981765.1;transcript_name=XM_052981765.1
-NC_069139.1	Gnomon	exon	11009896	11010381	.	-	.	ID=exon-E00000014854;Parent=Dgunungcola_M00000002330
-NC_069139.1	Gnomon	exon	11010695	11011822	.	-	.	ID=exon-E00000014855;Parent=Dgunungcola_M00000002330
-NC_069139.1	Gnomon	exon	11011882	11012368	.	-	.	ID=exon-E00000014856;Parent=Dgunungcola_M00000002330
-NC_069139.1	Gnomon	CDS	11009973	11010381	.	-	1	ID=cds-C00000002294;Parent=Dgunungcola_M00000002330
-NC_069139.1	Gnomon	CDS	11010695	11011822	.	-	1	ID=cds-C00000002294;Parent=Dgunungcola_M00000002330
-NC_069139.1	Gnomon	CDS	11011882	11012084	.	-	0	ID=cds-C00000002294;Parent=Dgunungcola_M00000002330
-NC_069139.1	AGAT	five_prime_UTR	11012085	11012368	.	-	.	ID=five_prime_utr-F00000002174;Parent=Dgunungcola_M00000002330
-NC_069139.1	AGAT	three_prime_UTR	11009896	11009972	.	-	.	ID=three_prime_utr-T00000002180;Parent=Dgunungcola_M00000002330
-NC_069139.1	Gnomon	mRNA	11009896	11013277	.	-	.	ID=Dgunungcola_M00000002331;Parent=gene-G00000001337;Name=XM_052981772.1;dbxref=GeneID:128253401 Genbank:XM_052981772.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128253401;gene_biotype=protein_coding;gene_id=128253401;gene_name=LOC128253401;model_evidence=Supporting evidence includes similarity to: 9 Proteins;product=exonuclease 3'-5' domain-containing protein 2%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052981772.1;transcript_name=XM_052981772.1
-NC_069139.1	Gnomon	exon	11009896	11010381	.	-	.	ID=exon-E00000014857;Parent=Dgunungcola_M00000002331
-NC_069139.1	Gnomon	exon	11010695	11011822	.	-	.	ID=exon-E00000014858;Parent=Dgunungcola_M00000002331
-NC_069139.1	Gnomon	exon	11011882	11012299	.	-	.	ID=exon-E00000014859;Parent=Dgunungcola_M00000002331
-NC_069139.1	Gnomon	exon	11013157	11013277	.	-	.	ID=exon-E00000014860;Parent=Dgunungcola_M00000002331
-NC_069139.1	Gnomon	CDS	11009973	11010381	.	-	1	ID=cds-C00000002295;Parent=Dgunungcola_M00000002331
-NC_069139.1	Gnomon	CDS	11010695	11011822	.	-	1	ID=cds-C00000002295;Parent=Dgunungcola_M00000002331
-NC_069139.1	Gnomon	CDS	11011882	11012084	.	-	0	ID=cds-C00000002295;Parent=Dgunungcola_M00000002331
-NC_069139.1	AGAT	five_prime_UTR	11012085	11012299	.	-	.	ID=five_prime_utr-F00000002175;Parent=Dgunungcola_M00000002331
-NC_069139.1	AGAT	five_prime_UTR	11013157	11013277	.	-	.	ID=five_prime_utr-F00000002175;Parent=Dgunungcola_M00000002331
-NC_069139.1	AGAT	three_prime_UTR	11009896	11009972	.	-	.	ID=three_prime_utr-T00000002181;Parent=Dgunungcola_M00000002331
 NC_069139.1	Gnomon	gene	11475708	11478827	.	+	.	ID=gene-G00000001391;Name=LOC128263449;dbxref=GeneID:128263449;description=cytochrome P450 315a1%2C mitochondrial;gbkey=Gene;gene=LOC128263449;gene_biotype=protein_coding;gene_id=128263449;gene_name=LOC128263449;transcript_biotype=protein_coding;transcript_id=XP_052854465.1;transcript_name=XP_052854465.1
 NC_069139.1	Gnomon	mRNA	11475708	11478827	.	+	.	ID=Dgunungcola_M00000002454;Parent=gene-G00000001391;Name=XM_052998505.1;dbxref=GeneID:128263449 Genbank:XM_052998505.1;dmel_orthologs=rna-NM_141866.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128263449;gene_biotype=protein_coding;gene_id=128263449;gene_name=LOC128263449;hog=N1.HOG0014015;model_evidence=Supporting evidence includes similarity to: 39 Proteins;product=cytochrome P450 315a1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_052998505.1;transcript_name=XM_052998505.1
 NC_069139.1	Gnomon	exon	11475708	11476116	.	+	.	ID=exon-E00000015642;Parent=Dgunungcola_M00000002454
@@ -92,22 +61,6 @@ NC_069139.1	Gnomon	CDS	11478132	11478338	.	+	0	ID=cds-C00000002417;Parent=Dgunun
 NC_069139.1	Gnomon	CDS	11478398	11478718	.	+	0	ID=cds-C00000002417;Parent=Dgunungcola_M00000002454
 NC_069139.1	AGAT	five_prime_UTR	11475708	11475877	.	+	.	ID=five_prime_utr-F00000002297;Parent=Dgunungcola_M00000002454
 NC_069139.1	AGAT	three_prime_UTR	11478719	11478827	.	+	.	ID=three_prime_utr-T00000002298;Parent=Dgunungcola_M00000002454
-NC_069139.1	Gnomon	gene	12362132	12369138	.	-	.	ID=gene-G00000001485;Name=LOC128266250;dbxref=GeneID:128266250;description=activating signal cointegrator 1 complex subunit 3;gbkey=Gene;gene=LOC128266250;gene_biotype=protein_coding;gene_id=128266250;gene_name=LOC128266250;transcript_biotype=protein_coding;transcript_id=XP_052858598.1;transcript_name=XP_052858598.1
-NC_069139.1	Gnomon	mRNA	12362132	12369138	.	-	.	ID=Dgunungcola_M00000002654;Parent=gene-G00000001485;Name=XM_053002638.1;dbxref=GeneID:128266250 Genbank:XM_053002638.1;dmel_orthologs=rna-NM_142215.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128266250;gene_biotype=protein_coding;gene_id=128266250;gene_name=LOC128266250;hog=N1.HOG0010604;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=activating signal cointegrator 1 complex subunit 3;transcript_biotype=protein_coding;transcript_id=XM_053002638.1;transcript_name=XM_053002638.1
-NC_069139.1	Gnomon	exon	12362132	12362659	.	-	.	ID=exon-E00000016971;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	exon	12362721	12365609	.	-	.	ID=exon-E00000016972;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	exon	12365670	12366078	.	-	.	ID=exon-E00000016973;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	exon	12366147	12367122	.	-	.	ID=exon-E00000016974;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	exon	12367176	12368860	.	-	.	ID=exon-E00000016975;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	exon	12368912	12369138	.	-	.	ID=exon-E00000016976;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	CDS	12362195	12362659	.	-	0	ID=cds-C00000002613;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	CDS	12362721	12365609	.	-	0	ID=cds-C00000002613;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	CDS	12365670	12366078	.	-	1	ID=cds-C00000002613;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	CDS	12366147	12367122	.	-	2	ID=cds-C00000002613;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	CDS	12367176	12368860	.	-	1	ID=cds-C00000002613;Parent=Dgunungcola_M00000002654
-NC_069139.1	Gnomon	CDS	12368912	12369054	.	-	0	ID=cds-C00000002613;Parent=Dgunungcola_M00000002654
-NC_069139.1	AGAT	five_prime_UTR	12369055	12369138	.	-	.	ID=five_prime_utr-F00000002489;Parent=Dgunungcola_M00000002654
-NC_069139.1	AGAT	three_prime_UTR	12362132	12362194	.	-	.	ID=three_prime_utr-T00000002490;Parent=Dgunungcola_M00000002654
 NC_069139.1	Gnomon	gene	13486062	13488174	.	+	.	ID=gene-G00000001635;Name=LOC128266399;dbxref=GeneID:128266399;description=probable cytochrome P450 12e1%2C mitochondrial;gbkey=Gene;gene=LOC128266399;gene_biotype=protein_coding;gene_id=128266399;gene_name=LOC128266399;transcript_biotype=protein_coding;transcript_id=XP_052858852.1;transcript_name=XP_052858852.1
 NC_069139.1	Gnomon	mRNA	13486062	13488174	.	+	.	ID=Dgunungcola_M00000002988;Parent=gene-G00000001635;Name=XM_053002891.1;dbxref=GeneID:128266399 Genbank:XM_053002891.1;dmel_orthologs=rna-NM_141746.4;gbkey=mRNA;gene=LOC128266399;gene_biotype=protein_coding;gene_id=128266399;gene_name=LOC128266399;hog=N1.HOG0008547;model_evidence=Supporting evidence includes similarity to: 26 Proteins;product=probable cytochrome P450 12e1%2C mitochondrial%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_053002891.1;transcript_name=XM_053002891.1
 NC_069139.1	Gnomon	exon	13486062	13486155	.	+	.	ID=exon-E00000019744;Parent=Dgunungcola_M00000002988
@@ -137,57 +90,6 @@ NC_069139.1	AGAT	five_prime_UTR	13486433	13486535	.	+	.	ID=five_prime_utr-F00000
 NC_069139.1	AGAT	five_prime_UTR	13486594	13486632	.	+	.	ID=five_prime_utr-F00000002809;Parent=Dgunungcola_M00000002989
 NC_069139.1	AGAT	five_prime_UTR	13486725	13486746	.	+	.	ID=five_prime_utr-F00000002809;Parent=Dgunungcola_M00000002989
 NC_069139.1	AGAT	three_prime_UTR	13488056	13488174	.	+	.	ID=three_prime_utr-T00000002806;Parent=Dgunungcola_M00000002989
-NC_069139.1	Gnomon	gene	13817616	13820106	.	+	.	ID=gene-G00000001654;Name=LOC128252952;dbxref=GeneID:128252952;description=aurachin B dehydrogenase;gbkey=Gene;gene=LOC128252952;gene_biotype=protein_coding;gene_id=128252952;gene_name=LOC128252952;transcript_biotype=protein_coding;transcript_id=XP_052837147.1;transcript_name=XP_052837147.1
-NC_069139.1	Gnomon	mRNA	13817616	13820106	.	+	.	ID=Dgunungcola_M00000003025;Parent=gene-G00000001654;Name=XM_052981187.1;dbxref=GeneID:128252952 Genbank:XM_052981187.1;dmel_orthologs=rna-NM_142939.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128252952;gene_biotype=protein_coding;gene_id=128252952;gene_name=LOC128252952;hog=N1.HOG0013320;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=aurachin B dehydrogenase;transcript_biotype=protein_coding;transcript_id=XM_052981187.1;transcript_name=XM_052981187.1
-NC_069139.1	Gnomon	exon	13817616	13817774	.	+	.	ID=exon-E00000019975;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	exon	13817871	13818044	.	+	.	ID=exon-E00000019976;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	exon	13818462	13818830	.	+	.	ID=exon-E00000019977;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	exon	13818902	13819170	.	+	.	ID=exon-E00000019978;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	exon	13819459	13820106	.	+	.	ID=exon-E00000019979;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	CDS	13817741	13817774	.	+	0	ID=cds-C00000002976;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	CDS	13817871	13818044	.	+	2	ID=cds-C00000002976;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	CDS	13818462	13818830	.	+	2	ID=cds-C00000002976;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	CDS	13818902	13819170	.	+	2	ID=cds-C00000002976;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	CDS	13819459	13819728	.	+	0	ID=cds-C00000002976;Parent=Dgunungcola_M00000003025
-NC_069139.1	AGAT	five_prime_UTR	13817616	13817740	.	+	.	ID=five_prime_utr-F00000002843;Parent=Dgunungcola_M00000003025
-NC_069139.1	AGAT	three_prime_UTR	13819729	13820106	.	+	.	ID=three_prime_utr-T00000002840;Parent=Dgunungcola_M00000003025
-NC_069139.1	Gnomon	gene	13876986	13881379	.	-	.	ID=gene-G00000001662;Name=LOC128251765;dbxref=GeneID:128251765;description=protein UBASH3A homolog;gbkey=Gene;gene=LOC128251765;gene_biotype=protein_coding;gene_id=128251765;gene_name=LOC128251765;transcript_biotype=protein_coding;transcript_id=XP_052834880.1;transcript_name=XP_052834880.1
-NC_069139.1	Gnomon	mRNA	13876986	13881379	.	-	.	ID=Dgunungcola_M00000003045;Parent=gene-G00000001662;Name=XM_052978920.1;dbxref=GeneID:128251765 Genbank:XM_052978920.1;dmel_orthologs=NA;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128251765;gene_biotype=protein_coding;gene_id=128251765;gene_name=LOC128251765;hog=N1.HOG0007314;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=protein UBASH3A homolog%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052978920.1;transcript_name=XM_052978920.1
-NC_069139.1	Gnomon	exon	13876986	13877851	.	-	.	ID=exon-E00000020165;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13877916	13878797	.	-	.	ID=exon-E00000020166;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13879007	13879319	.	-	.	ID=exon-E00000020167;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13879378	13879547	.	-	.	ID=exon-E00000020168;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13880183	13880284	.	-	.	ID=exon-E00000020169;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13880485	13880680	.	-	.	ID=exon-E00000020170;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13880734	13880974	.	-	.	ID=exon-E00000020171;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	exon	13881122	13881379	.	-	.	ID=exon-E00000020172;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13877613	13877851	.	-	2	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13877916	13878797	.	-	2	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13879007	13879319	.	-	0	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13879378	13879547	.	-	2	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13880183	13880284	.	-	2	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13880485	13880680	.	-	0	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13880734	13880974	.	-	1	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	CDS	13881122	13881234	.	-	0	ID=cds-C00000002996;Parent=Dgunungcola_M00000003045
-NC_069139.1	AGAT	five_prime_UTR	13881235	13881379	.	-	.	ID=five_prime_utr-F00000002863;Parent=Dgunungcola_M00000003045
-NC_069139.1	AGAT	three_prime_UTR	13876986	13877612	.	-	.	ID=three_prime_utr-T00000002860;Parent=Dgunungcola_M00000003045
-NC_069139.1	Gnomon	mRNA	13876986	13881379	.	-	.	ID=Dgunungcola_M00000003046;Parent=gene-G00000001662;Name=XM_052978921.1;dbxref=GeneID:128251765 Genbank:XM_052978921.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128251765;gene_biotype=protein_coding;gene_id=128251765;gene_name=LOC128251765;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=protein UBASH3A homolog%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052978921.1;transcript_name=XM_052978921.1
-NC_069139.1	Gnomon	exon	13876986	13877851	.	-	.	ID=exon-E00000020173;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	exon	13877916	13878797	.	-	.	ID=exon-E00000020174;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	exon	13879007	13879319	.	-	.	ID=exon-E00000020175;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	exon	13879378	13879547	.	-	.	ID=exon-E00000020176;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	exon	13880485	13880680	.	-	.	ID=exon-E00000020177;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	exon	13880734	13880974	.	-	.	ID=exon-E00000020178;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	exon	13881122	13881379	.	-	.	ID=exon-E00000020179;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13877613	13877851	.	-	2	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13877916	13878797	.	-	2	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13879007	13879319	.	-	0	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13879378	13879547	.	-	2	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13880485	13880680	.	-	0	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13880734	13880974	.	-	1	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	Gnomon	CDS	13881122	13881234	.	-	0	ID=cds-C00000002997;Parent=Dgunungcola_M00000003046
-NC_069139.1	AGAT	five_prime_UTR	13881235	13881379	.	-	.	ID=five_prime_utr-F00000002864;Parent=Dgunungcola_M00000003046
-NC_069139.1	AGAT	three_prime_UTR	13876986	13877612	.	-	.	ID=three_prime_utr-T00000002861;Parent=Dgunungcola_M00000003046
 NC_069139.1	Gnomon	gene	15214432	15217419	.	-	.	ID=gene-G00000001834;Name=LOC128252705;dbxref=GeneID:128252705;description=probable cytochrome P450 304a1;gbkey=Gene;gene=LOC128252705;gene_biotype=protein_coding;gene_id=128252705;gene_name=LOC128252705;transcript_biotype=protein_coding;transcript_id=XP_052836610.1;transcript_name=XP_052836610.1
 NC_069139.1	Gnomon	mRNA	15214432	15217419	.	-	.	ID=Dgunungcola_M00000003384;Parent=gene-G00000001834;Name=XM_052980650.1;dbxref=GeneID:128252705 Genbank:XM_052980650.1;dmel_orthologs=rna-NM_169484.2;gbkey=mRNA;gene=LOC128252705;gene_biotype=protein_coding;gene_id=128252705;gene_name=LOC128252705;hog=N1.HOG0005967;model_evidence=Supporting evidence includes similarity to: 72 Proteins;product=probable cytochrome P450 304a1;transcript_biotype=protein_coding;transcript_id=XM_052980650.1;transcript_name=XM_052980650.1
 NC_069139.1	Gnomon	exon	15214432	15214853	.	-	.	ID=exon-E00000022558;Parent=Dgunungcola_M00000003384
@@ -230,72 +132,6 @@ NC_069139.1	Gnomon	CDS	19473523	19473771	.	+	2	ID=cds-C00000004047;Parent=Dgunun
 NC_069139.1	Gnomon	CDS	19473975	19474138	.	+	2	ID=cds-C00000004047;Parent=Dgunungcola_M00000004159
 NC_069139.1	AGAT	five_prime_UTR	19471916	19472013	.	+	.	ID=five_prime_utr-F00000003858;Parent=Dgunungcola_M00000004159
 NC_069139.1	AGAT	three_prime_UTR	19474139	19474212	.	+	.	ID=three_prime_utr-T00000003849;Parent=Dgunungcola_M00000004159
-NC_069139.1	Gnomon	gene	19475160	19477986	.	+	.	ID=gene-G00000002271;Name=LOC128266271;dbxref=GeneID:128266271;description=dnaJ homolog subfamily B member 12;gbkey=Gene;gene=LOC128266271;gene_biotype=protein_coding;gene_id=128266271;gene_name=LOC128266271;transcript_biotype=protein_coding;transcript_id=XP_052858636.1;transcript_name=XP_052858636.1
-NC_069139.1	Gnomon	mRNA	19475160	19477986	.	+	.	ID=Dgunungcola_M00000004160;Parent=gene-G00000002271;Name=XM_053002675.1;dbxref=GeneID:128266271 Genbank:XM_053002675.1;dmel_orthologs=rna-NM_142071.3;gbkey=mRNA;gene=LOC128266271;gene_biotype=protein_coding;gene_id=128266271;gene_name=LOC128266271;hog=N1.HOG0008107;model_evidence=Supporting evidence includes similarity to: 9 Proteins;product=dnaJ homolog subfamily B member 12%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_053002675.1;transcript_name=XM_053002675.1
-NC_069139.1	Gnomon	exon	19475160	19475652	.	+	.	ID=exon-E00000027495;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	exon	19476187	19476361	.	+	.	ID=exon-E00000027496;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	exon	19476495	19476894	.	+	.	ID=exon-E00000027497;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	exon	19476977	19477089	.	+	.	ID=exon-E00000027498;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	exon	19477155	19477318	.	+	.	ID=exon-E00000027499;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	exon	19477377	19477473	.	+	.	ID=exon-E00000027500;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	exon	19477682	19477986	.	+	.	ID=exon-E00000027501;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19475520	19475652	.	+	0	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19476187	19476361	.	+	2	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19476495	19476894	.	+	1	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19476977	19477089	.	+	0	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19477155	19477318	.	+	1	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19477377	19477473	.	+	2	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	CDS	19477682	19477724	.	+	1	ID=cds-C00000004048;Parent=Dgunungcola_M00000004160
-NC_069139.1	AGAT	five_prime_UTR	19475160	19475519	.	+	.	ID=five_prime_utr-F00000003859;Parent=Dgunungcola_M00000004160
-NC_069139.1	AGAT	three_prime_UTR	19477725	19477986	.	+	.	ID=three_prime_utr-T00000003850;Parent=Dgunungcola_M00000004160
-NC_069139.1	Gnomon	mRNA	19475161	19477614	.	+	.	ID=Dgunungcola_M00000004161;Parent=gene-G00000002271;Name=XM_053002676.1;dbxref=GeneID:128266271 Genbank:XM_053002676.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128266271;gene_biotype=protein_coding;gene_id=128266271;gene_name=LOC128266271;model_evidence=Supporting evidence includes similarity to: 12 Proteins;product=dnaJ homolog subfamily B member 12%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_053002676.1;transcript_name=XM_053002676.1
-NC_069139.1	Gnomon	exon	19475161	19475652	.	+	.	ID=exon-E00000027502;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	exon	19476187	19476361	.	+	.	ID=exon-E00000027503;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	exon	19476495	19476894	.	+	.	ID=exon-E00000027504;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	exon	19476977	19477089	.	+	.	ID=exon-E00000027505;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	exon	19477155	19477318	.	+	.	ID=exon-E00000027506;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	exon	19477377	19477614	.	+	.	ID=exon-E00000027507;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	CDS	19475520	19475652	.	+	0	ID=cds-C00000004049;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	CDS	19476187	19476361	.	+	2	ID=cds-C00000004049;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	CDS	19476495	19476894	.	+	1	ID=cds-C00000004049;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	CDS	19476977	19477089	.	+	0	ID=cds-C00000004049;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	CDS	19477155	19477318	.	+	1	ID=cds-C00000004049;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	CDS	19477377	19477489	.	+	2	ID=cds-C00000004049;Parent=Dgunungcola_M00000004161
-NC_069139.1	AGAT	five_prime_UTR	19475161	19475519	.	+	.	ID=five_prime_utr-F00000003860;Parent=Dgunungcola_M00000004161
-NC_069139.1	AGAT	three_prime_UTR	19477490	19477614	.	+	.	ID=three_prime_utr-T00000003851;Parent=Dgunungcola_M00000004161
-NC_069139.1	Gnomon	gene	21656916	21661237	.	+	.	ID=gene-G00000002589;Name=LOC128253066;dbxref=GeneID:128253066;description=GRIP and coiled-coil domain-containing protein 2;gbkey=Gene;gene=LOC128253066;gene_biotype=protein_coding;gene_id=128253066;gene_name=LOC128253066;transcript_biotype=protein_coding;transcript_id=XP_052837305.1;transcript_name=XP_052837305.1
-NC_069139.1	Gnomon	mRNA	21656916	21661237	.	+	.	ID=Dgunungcola_M00000004705;Parent=gene-G00000002589;Name=XM_052981256.1;dbxref=GeneID:128253066 Genbank:XM_052981256.1;dmel_orthologs=rna-NM_001104285.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128253066;gene_biotype=protein_coding;gene_id=128253066;gene_name=LOC128253066;hog=N1.HOG0009596;model_evidence=Supporting evidence includes similarity to: 11 Proteins;product=GRIP and coiled-coil domain-containing protein 2%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052981256.1;transcript_name=XM_052981256.1
-NC_069139.1	Gnomon	exon	21656916	21657124	.	+	.	ID=exon-E00000030579;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	exon	21657187	21657286	.	+	.	ID=exon-E00000030580;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	exon	21657367	21660416	.	+	.	ID=exon-E00000030581;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	exon	21660476	21660593	.	+	.	ID=exon-E00000030582;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	exon	21660658	21661237	.	+	.	ID=exon-E00000030583;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	CDS	21657095	21657124	.	+	0	ID=cds-C00000004581;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	CDS	21657187	21657286	.	+	0	ID=cds-C00000004581;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	CDS	21657367	21660416	.	+	2	ID=cds-C00000004581;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	CDS	21660476	21660593	.	+	0	ID=cds-C00000004581;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	CDS	21660658	21660740	.	+	2	ID=cds-C00000004581;Parent=Dgunungcola_M00000004705
-NC_069139.1	AGAT	five_prime_UTR	21656916	21657094	.	+	.	ID=five_prime_utr-F00000004369;Parent=Dgunungcola_M00000004705
-NC_069139.1	AGAT	three_prime_UTR	21660741	21661237	.	+	.	ID=three_prime_utr-T00000004357;Parent=Dgunungcola_M00000004705
-NC_069139.1	Gnomon	mRNA	21656916	21661237	.	+	.	ID=Dgunungcola_M00000004706;Parent=gene-G00000002589;Name=XM_052981345.1;dbxref=GeneID:128253066 Genbank:XM_052981345.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128253066;gene_biotype=protein_coding;gene_id=128253066;gene_name=LOC128253066;model_evidence=Supporting evidence includes similarity to: 10 Proteins;product=GRIP and coiled-coil domain-containing protein 2%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052981345.1;transcript_name=XM_052981345.1
-NC_069139.1	Gnomon	exon	21656916	21657124	.	+	.	ID=exon-E00000030584;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	exon	21657190	21657286	.	+	.	ID=exon-E00000030585;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	exon	21657367	21660416	.	+	.	ID=exon-E00000030586;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	exon	21660476	21660593	.	+	.	ID=exon-E00000030587;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	exon	21660658	21661237	.	+	.	ID=exon-E00000030588;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	CDS	21657095	21657124	.	+	0	ID=cds-C00000004582;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	CDS	21657190	21657286	.	+	0	ID=cds-C00000004582;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	CDS	21657367	21660416	.	+	2	ID=cds-C00000004582;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	CDS	21660476	21660593	.	+	0	ID=cds-C00000004582;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	CDS	21660658	21660740	.	+	2	ID=cds-C00000004582;Parent=Dgunungcola_M00000004706
-NC_069139.1	AGAT	five_prime_UTR	21656916	21657094	.	+	.	ID=five_prime_utr-F00000004370;Parent=Dgunungcola_M00000004706
-NC_069139.1	AGAT	three_prime_UTR	21660741	21661237	.	+	.	ID=three_prime_utr-T00000004358;Parent=Dgunungcola_M00000004706
-NC_069139.1	Gnomon	gene	21906341	21907468	.	-	.	ID=gene-G00000002619;Name=LOC128252164;dbxref=GeneID:128252164;description=phosphoglycerate mutase 2;gbkey=Gene;gene=LOC128252164;gene_biotype=protein_coding;gene_id=128252164;gene_name=LOC128252164;transcript_biotype=protein_coding;transcript_id=XP_052835628.1;transcript_name=XP_052835628.1
-NC_069139.1	Gnomon	mRNA	21906341	21907468	.	-	.	ID=Dgunungcola_M00000004748;Parent=gene-G00000002619;Name=XM_052979668.1;dbxref=GeneID:128252164 Genbank:XM_052979668.1;dmel_orthologs=rna-NM_143784.3|rna-NM_079822.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128252164;gene_biotype=protein_coding;gene_id=128252164;gene_name=LOC128252164;hog=N1.HOG0004141;model_evidence=Supporting evidence includes similarity to: 49 Proteins;product=phosphoglycerate mutase 2;transcript_biotype=protein_coding;transcript_id=XM_052979668.1;transcript_name=XM_052979668.1
-NC_069139.1	Gnomon	exon	21906341	21907468	.	-	.	ID=exon-E00000030763;Parent=Dgunungcola_M00000004748
-NC_069139.1	Gnomon	CDS	21906475	21907359	.	-	0	ID=cds-C00000004623;Parent=Dgunungcola_M00000004748
-NC_069139.1	AGAT	five_prime_UTR	21907360	21907468	.	-	.	ID=five_prime_utr-F00000004409;Parent=Dgunungcola_M00000004748
-NC_069139.1	AGAT	three_prime_UTR	21906341	21906474	.	-	.	ID=three_prime_utr-T00000004396;Parent=Dgunungcola_M00000004748
 NC_069139.1	Gnomon	gene	21908176	21927737	.	-	.	ID=gene-G00000002620;Name=LOC128252380;dbxref=GeneID:128252380;description=probable cytochrome P450 313a3;gbkey=Gene;gene=LOC128252380;gene_biotype=protein_coding;gene_id=128252380;gene_name=LOC128252380;transcript_biotype=protein_coding;transcript_id=XP_052836005.1;transcript_name=XP_052836005.1
 NC_069139.1	Gnomon	mRNA	21908176	21927737	.	-	.	ID=Dgunungcola_M00000004749;Parent=gene-G00000002620;Name=XM_052980045.1;dbxref=GeneID:128252380 Genbank:XM_052980045.1;dmel_orthologs=rna-NM_141913.3|rna-NM_141912.3|rna-NM_142111.2|rna-NM_141911.3;gbkey=mRNA;gene=LOC128252380;gene_biotype=protein_coding;gene_id=128252380;gene_name=LOC128252380;hog=N1.HOG0002059;model_evidence=Supporting evidence includes similarity to: 63 Proteins;product=probable cytochrome P450 313a3;transcript_biotype=protein_coding;transcript_id=XM_052980045.1;transcript_name=XM_052980045.1
 NC_069139.1	Gnomon	exon	21908176	21908349	.	-	.	ID=exon-E00000030764;Parent=Dgunungcola_M00000004749
@@ -346,26 +182,6 @@ NC_069139.1	Gnomon	CDS	22090669	22091179	.	-	1	ID=cds-C00000004661;Parent=Dgunun
 NC_069139.1	Gnomon	CDS	22092632	22092837	.	-	0	ID=cds-C00000004661;Parent=Dgunungcola_M00000004787
 NC_069139.1	AGAT	five_prime_UTR	22092838	22092902	.	-	.	ID=five_prime_utr-F00000004446;Parent=Dgunungcola_M00000004787
 NC_069139.1	AGAT	three_prime_UTR	22089649	22089716	.	-	.	ID=three_prime_utr-T00000004433;Parent=Dgunungcola_M00000004787
-NC_069139.1	Gnomon	gene	22093689	22096842	.	-	.	ID=gene-G00000002650;Name=LOC128252146;dbxref=GeneID:128252146;description=DNA ligase 3;gbkey=Gene;gene=LOC128252146;gene_biotype=protein_coding;gene_id=128252146;gene_name=LOC128252146;transcript_biotype=protein_coding;transcript_id=XP_052835603.1;transcript_name=XP_052835603.1
-NC_069139.1	Gnomon	mRNA	22093689	22096842	.	-	.	ID=Dgunungcola_M00000004788;Parent=gene-G00000002650;Name=XM_052979643.1;dbxref=GeneID:128252146 Genbank:XM_052979643.1;dmel_orthologs=rna-NM_141930.3;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128252146;gene_biotype=protein_coding;gene_id=128252146;gene_name=LOC128252146;hog=N1.HOG0007917;model_evidence=Supporting evidence includes similarity to: 10 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: deleted 1 base in 1 codon;product=DNA ligase 3;transcript_biotype=protein_coding;transcript_id=XM_052979643.1;transcript_name=XM_052979643.1
-NC_069139.1	Gnomon	exon	22093689	22093885	.	-	.	ID=exon-E00000030898;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	exon	22093951	22094345	.	-	.	ID=exon-E00000030899;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	exon	22094347	22095082	.	-	.	ID=exon-E00000030900;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	exon	22095131	22095923	.	-	.	ID=exon-E00000030901;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	exon	22096397	22096842	.	-	.	ID=exon-E00000030902;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	CDS	22093774	22093885	.	-	1	ID=cds-C00000004662;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	CDS	22093951	22094345	.	-	0	ID=cds-C00000004662;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	CDS	22094347	22095082	.	-	1	ID=cds-C00000004662;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	CDS	22095131	22095923	.	-	2	ID=cds-C00000004662;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	CDS	22096397	22096748	.	-	0	ID=cds-C00000004662;Parent=Dgunungcola_M00000004788
-NC_069139.1	AGAT	five_prime_UTR	22096749	22096842	.	-	.	ID=five_prime_utr-F00000004447;Parent=Dgunungcola_M00000004788
-NC_069139.1	AGAT	three_prime_UTR	22093689	22093773	.	-	.	ID=three_prime_utr-T00000004434;Parent=Dgunungcola_M00000004788
-NC_069139.1	Gnomon	gene	22362708	22365009	.	-	.	ID=gene-G00000002693;Name=LOC128263345;dbxref=GeneID:128263345;description=nuclear pore complex protein Nup88;gbkey=Gene;gene=LOC128263345;gene_biotype=protein_coding;gene_id=128263345;gene_name=LOC128263345;transcript_biotype=protein_coding;transcript_id=XP_052854333.1;transcript_name=XP_052854333.1
-NC_069139.1	Gnomon	mRNA	22362708	22365009	.	-	.	ID=Dgunungcola_M00000004853;Parent=gene-G00000002693;Name=XM_052998373.1;dbxref=GeneID:128263345 Genbank:XM_052998373.1;dmel_orthologs=rna-NM_079606.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128263345;gene_biotype=protein_coding;gene_id=128263345;gene_name=LOC128263345;hog=N1.HOG0009687;model_evidence=Supporting evidence includes similarity to: 8 Proteins;product=nuclear pore complex protein Nup88;transcript_biotype=protein_coding;transcript_id=XM_052998373.1;transcript_name=XM_052998373.1
-NC_069139.1	Gnomon	exon	22362708	22365009	.	-	.	ID=exon-E00000031228;Parent=Dgunungcola_M00000004853
-NC_069139.1	Gnomon	CDS	22362814	22364931	.	-	0	ID=cds-C00000004727;Parent=Dgunungcola_M00000004853
-NC_069139.1	AGAT	five_prime_UTR	22364932	22365009	.	-	.	ID=five_prime_utr-F00000004507;Parent=Dgunungcola_M00000004853
-NC_069139.1	AGAT	three_prime_UTR	22362708	22362813	.	-	.	ID=three_prime_utr-T00000004492;Parent=Dgunungcola_M00000004853
 NC_069139.1	Gnomon	gene	22365537	22368370	.	-	.	ID=gene-G00000002694;Name=LOC128256134;dbxref=GeneID:128256134;description=probable cytochrome P450 313a4;gbkey=Gene;gene=LOC128256134;gene_biotype=protein_coding;gene_id=128256134;gene_name=LOC128256134;transcript_biotype=protein_coding;transcript_id=XP_052842218.1;transcript_name=XP_052842218.1
 NC_069139.1	Gnomon	mRNA	22365537	22367294	.	-	.	ID=Dgunungcola_M00000004854;Parent=gene-G00000002694;Name=XM_052986267.1;dbxref=GeneID:128256134 Genbank:XM_052986267.1;gbkey=mRNA;gene=LOC128256134;gene_biotype=protein_coding;gene_id=128256134;gene_name=LOC128256134;model_evidence=Supporting evidence includes similarity to: 19 Proteins;product=probable cytochrome P450 313a4%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052986267.1;transcript_name=XM_052986267.1
 NC_069139.1	Gnomon	exon	22365537	22365741	.	-	.	ID=exon-E00000031229;Parent=Dgunungcola_M00000004854
@@ -436,55 +252,6 @@ NC_069139.1	Gnomon	CDS	22367704	22367901	.	-	2	ID=cds-C00000004732;Parent=Dgunun
 NC_069139.1	Gnomon	CDS	22367966	22368119	.	-	0	ID=cds-C00000004732;Parent=Dgunungcola_M00000004858
 NC_069139.1	AGAT	five_prime_UTR	22368120	22368370	.	-	.	ID=five_prime_utr-F00000004512;Parent=Dgunungcola_M00000004858
 NC_069139.1	AGAT	three_prime_UTR	22365540	22365580	.	-	.	ID=three_prime_utr-T00000004497;Parent=Dgunungcola_M00000004858
-NC_069139.1	Gnomon	gene	22368932	22378532	.	-	.	ID=gene-G00000002695;Name=LOC128257072;dbxref=GeneID:128257072;description=monocarboxylate transporter 10;gbkey=Gene;gene=LOC128257072;gene_biotype=protein_coding;gene_id=128257072;gene_name=LOC128257072;transcript_biotype=protein_coding;transcript_id=XP_052843836.1;transcript_name=XP_052843836.1
-NC_069139.1	Gnomon	mRNA	22368932	22378532	.	-	.	ID=Dgunungcola_M00000004859;Parent=gene-G00000002695;Name=XM_052987885.1;dbxref=GeneID:128257072 Genbank:XM_052987885.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128257072;gene_biotype=protein_coding;gene_id=128257072;gene_name=LOC128257072;model_evidence=Supporting evidence includes similarity to: 14 Proteins;product=monocarboxylate transporter 10%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052987885.1;transcript_name=XM_052987885.1
-NC_069139.1	Gnomon	exon	22368932	22369286	.	-	.	ID=exon-E00000031256;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	exon	22369906	22370013	.	-	.	ID=exon-E00000031257;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	exon	22370879	22371662	.	-	.	ID=exon-E00000031258;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	exon	22371741	22372105	.	-	.	ID=exon-E00000031259;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	exon	22376321	22376733	.	-	.	ID=exon-E00000031260;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	exon	22377976	22378532	.	-	.	ID=exon-E00000031261;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	CDS	22369252	22369286	.	-	2	ID=cds-C00000004733;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	CDS	22369906	22370013	.	-	2	ID=cds-C00000004733;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	CDS	22370879	22371662	.	-	0	ID=cds-C00000004733;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	CDS	22371741	22372105	.	-	2	ID=cds-C00000004733;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	CDS	22376321	22376681	.	-	0	ID=cds-C00000004733;Parent=Dgunungcola_M00000004859
-NC_069139.1	AGAT	five_prime_UTR	22376682	22376733	.	-	.	ID=five_prime_utr-F00000004513;Parent=Dgunungcola_M00000004859
-NC_069139.1	AGAT	five_prime_UTR	22377976	22378532	.	-	.	ID=five_prime_utr-F00000004513;Parent=Dgunungcola_M00000004859
-NC_069139.1	AGAT	three_prime_UTR	22368932	22369251	.	-	.	ID=three_prime_utr-T00000004498;Parent=Dgunungcola_M00000004859
-NC_069139.1	Gnomon	mRNA	22369301	22378532	.	-	.	ID=Dgunungcola_M00000004860;Parent=gene-G00000002695;Name=XM_052987876.1;dbxref=GeneID:128257072 Genbank:XM_052987876.1;dmel_orthologs=rna-NM_001202284.1;gbkey=mRNA;gene=LOC128257072;gene_biotype=protein_coding;gene_id=128257072;gene_name=LOC128257072;hog=N1.HOG0008774;model_evidence=Supporting evidence includes similarity to: 13 Proteins;product=monocarboxylate transporter 10%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052987876.1;transcript_name=XM_052987876.1
-NC_069139.1	Gnomon	exon	22369301	22370013	.	-	.	ID=exon-E00000031262;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	exon	22370879	22371662	.	-	.	ID=exon-E00000031263;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	exon	22371741	22372105	.	-	.	ID=exon-E00000031264;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	exon	22376321	22376733	.	-	.	ID=exon-E00000031265;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	exon	22377976	22378532	.	-	.	ID=exon-E00000031266;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	CDS	22369667	22370013	.	-	2	ID=cds-C00000004734;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	CDS	22370879	22371662	.	-	0	ID=cds-C00000004734;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	CDS	22371741	22372105	.	-	2	ID=cds-C00000004734;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	CDS	22376321	22376681	.	-	0	ID=cds-C00000004734;Parent=Dgunungcola_M00000004860
-NC_069139.1	AGAT	five_prime_UTR	22376682	22376733	.	-	.	ID=five_prime_utr-F00000004514;Parent=Dgunungcola_M00000004860
-NC_069139.1	AGAT	five_prime_UTR	22377976	22378532	.	-	.	ID=five_prime_utr-F00000004514;Parent=Dgunungcola_M00000004860
-NC_069139.1	AGAT	three_prime_UTR	22369301	22369666	.	-	.	ID=three_prime_utr-T00000004499;Parent=Dgunungcola_M00000004860
-NC_069139.1	Gnomon	gene	22876853	22915663	.	+	.	ID=gene-G00000002750;Name=LOC128252945;dbxref=GeneID:128252945;description=platelet binding protein GspB;gbkey=Gene;gene=LOC128252945;gene_biotype=protein_coding;gene_id=128252945;gene_name=LOC128252945;transcript_biotype=protein_coding;transcript_id=XP_052837136.1;transcript_name=XP_052837136.1
-NC_069139.1	Gnomon	mRNA	22876853	22915663	.	+	.	ID=Dgunungcola_M00000004948;Parent=gene-G00000002750;Name=XM_052981176.1;dbxref=GeneID:128252945 Genbank:XM_052981176.1;dmel_orthologs=rna-NM_142524.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128252945;gene_biotype=protein_coding;gene_id=128252945;gene_name=LOC128252945;hog=N1.HOG0008330;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=platelet binding protein GspB;transcript_biotype=protein_coding;transcript_id=XM_052981176.1;transcript_name=XM_052981176.1
-NC_069139.1	Gnomon	exon	22876853	22877616	.	+	.	ID=exon-E00000031794;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22894766	22894827	.	+	.	ID=exon-E00000031795;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22906001	22909372	.	+	.	ID=exon-E00000031796;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22912267	22912926	.	+	.	ID=exon-E00000031797;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22913615	22913760	.	+	.	ID=exon-E00000031798;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22913825	22913962	.	+	.	ID=exon-E00000031799;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22914022	22914794	.	+	.	ID=exon-E00000031800;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	exon	22914860	22915663	.	+	.	ID=exon-E00000031801;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	CDS	22906057	22909372	.	+	0	ID=cds-C00000004817;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	CDS	22912267	22912926	.	+	2	ID=cds-C00000004817;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	CDS	22913615	22913760	.	+	2	ID=cds-C00000004817;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	CDS	22913825	22913962	.	+	0	ID=cds-C00000004817;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	CDS	22914022	22914794	.	+	0	ID=cds-C00000004817;Parent=Dgunungcola_M00000004948
-NC_069139.1	Gnomon	CDS	22914860	22915271	.	+	1	ID=cds-C00000004817;Parent=Dgunungcola_M00000004948
-NC_069139.1	AGAT	five_prime_UTR	22876853	22877616	.	+	.	ID=five_prime_utr-F00000004591;Parent=Dgunungcola_M00000004948
-NC_069139.1	AGAT	five_prime_UTR	22894766	22894827	.	+	.	ID=five_prime_utr-F00000004591;Parent=Dgunungcola_M00000004948
-NC_069139.1	AGAT	five_prime_UTR	22906001	22906056	.	+	.	ID=five_prime_utr-F00000004591;Parent=Dgunungcola_M00000004948
-NC_069139.1	AGAT	three_prime_UTR	22915272	22915663	.	+	.	ID=three_prime_utr-T00000004579;Parent=Dgunungcola_M00000004948
 NC_069139.1	Gnomon	gene	22919125	22921172	.	+	.	ID=gene-G00000002756;Name=LOC128256164;dbxref=GeneID:128256164;description=probable cytochrome P450 12a4%2C mitochondrial;gbkey=Gene;gene=LOC128256164;gene_biotype=protein_coding;gene_id=128256164;gene_name=LOC128256164;transcript_biotype=protein_coding;transcript_id=XP_052842262.1;transcript_name=XP_052842262.1
 NC_069139.1	Gnomon	mRNA	22919125	22921172	.	+	.	ID=Dgunungcola_M00000004955;Parent=gene-G00000002756;Name=XM_052986302.1;dbxref=GeneID:128256164 Genbank:XM_052986302.1;dmel_orthologs=rna-NM_142526.4|rna-NM_142525.4;gbkey=mRNA;gene=LOC128256164;gene_biotype=protein_coding;gene_id=128256164;gene_name=LOC128256164;hog=N1.HOG0002075;model_evidence=Supporting evidence includes similarity to: 58 Proteins;product=probable cytochrome P450 12a4%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_052986302.1;transcript_name=XM_052986302.1
 NC_069139.1	Gnomon	exon	22919125	22919258	.	+	.	ID=exon-E00000031813;Parent=Dgunungcola_M00000004955
@@ -497,32 +264,6 @@ NC_069139.1	Gnomon	CDS	22919962	22920409	.	+	1	ID=cds-C00000004824;Parent=Dgunun
 NC_069139.1	Gnomon	CDS	22920468	22921067	.	+	0	ID=cds-C00000004824;Parent=Dgunungcola_M00000004955
 NC_069139.1	AGAT	five_prime_UTR	22919125	22919186	.	+	.	ID=five_prime_utr-F00000004593;Parent=Dgunungcola_M00000004955
 NC_069139.1	AGAT	three_prime_UTR	22921068	22921172	.	+	.	ID=three_prime_utr-T00000004581;Parent=Dgunungcola_M00000004955
-NC_069139.1	Gnomon	gene	27643371	27647322	.	-	.	ID=gene-G00000003292;Name=LOC128260422;dbxref=GeneID:128260422;description=MMS19 nucleotide excision repair protein;gbkey=Gene;gene=LOC128260422;gene_biotype=protein_coding;gene_id=128260422;gene_name=LOC128260422;transcript_biotype=protein_coding;transcript_id=XP_052849379.1;transcript_name=XP_052849379.1
-NC_069139.1	Gnomon	mRNA	27643371	27647322	.	-	.	ID=Dgunungcola_M00000005871;Parent=gene-G00000003292;Name=XM_052993419.1;dbxref=GeneID:128260422 Genbank:XM_052993419.1;dmel_orthologs=rna-NM_141262.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128260422;gene_biotype=protein_coding;gene_id=128260422;gene_name=LOC128260422;hog=N1.HOG0012729;model_evidence=Supporting evidence includes similarity to: 8 Proteins;product=MMS19 nucleotide excision repair protein;transcript_biotype=protein_coding;transcript_id=XM_052993419.1;transcript_name=XM_052993419.1
-NC_069139.1	Gnomon	exon	27643371	27643639	.	-	.	ID=exon-E00000037475;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	exon	27643802	27644224	.	-	.	ID=exon-E00000037476;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	exon	27644289	27645734	.	-	.	ID=exon-E00000037477;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	exon	27645792	27646141	.	-	.	ID=exon-E00000037478;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	exon	27646673	27647056	.	-	.	ID=exon-E00000037479;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	exon	27647121	27647322	.	-	.	ID=exon-E00000037480;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	CDS	27643448	27643639	.	-	0	ID=cds-C00000005722;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	CDS	27643802	27644224	.	-	0	ID=cds-C00000005722;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	CDS	27644289	27645734	.	-	0	ID=cds-C00000005722;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	CDS	27645792	27646141	.	-	2	ID=cds-C00000005722;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	CDS	27646673	27647056	.	-	2	ID=cds-C00000005722;Parent=Dgunungcola_M00000005871
-NC_069139.1	Gnomon	CDS	27647121	27647205	.	-	0	ID=cds-C00000005722;Parent=Dgunungcola_M00000005871
-NC_069139.1	AGAT	five_prime_UTR	27647206	27647322	.	-	.	ID=five_prime_utr-F00000005453;Parent=Dgunungcola_M00000005871
-NC_069139.1	AGAT	three_prime_UTR	27643371	27643447	.	-	.	ID=three_prime_utr-T00000005438;Parent=Dgunungcola_M00000005871
-NW_026453167.1	Gnomon	gene	194974	196755	.	-	.	ID=gene-G00000004256;Name=LOC128253872;dbxref=GeneID:128253872;description=uncharacterized LOC128253872;gbkey=Gene;gene=LOC128253872;gene_biotype=protein_coding;gene_id=128253872;gene_name=LOC128253872;transcript_biotype=protein_coding;transcript_id=XP_052838537.1;transcript_name=XP_052838537.1
-NW_026453167.1	Gnomon	mRNA	194974	196755	.	-	.	ID=Dgunungcola_M00000007477;Parent=gene-G00000004256;Name=XM_052982577.1;dbxref=GeneID:128253872 Genbank:XM_052982577.1;dmel_orthologs=rna-NM_080264.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128253872;gene_biotype=protein_coding;gene_id=128253872;gene_name=LOC128253872;hog=N1.HOG0012542;model_evidence=Supporting evidence includes similarity to: 3 Proteins;product=uncharacterized LOC128253872;transcript_biotype=protein_coding;transcript_id=XM_052982577.1;transcript_name=XM_052982577.1
-NW_026453167.1	Gnomon	exon	194974	196047	.	-	.	ID=exon-E00000046811;Parent=Dgunungcola_M00000007477
-NW_026453167.1	Gnomon	exon	196116	196241	.	-	.	ID=exon-E00000046812;Parent=Dgunungcola_M00000007477
-NW_026453167.1	Gnomon	exon	196409	196755	.	-	.	ID=exon-E00000046813;Parent=Dgunungcola_M00000007477
-NW_026453167.1	Gnomon	CDS	195209	196047	.	-	2	ID=cds-C00000007298;Parent=Dgunungcola_M00000007477
-NW_026453167.1	Gnomon	CDS	196116	196241	.	-	2	ID=cds-C00000007298;Parent=Dgunungcola_M00000007477
-NW_026453167.1	Gnomon	CDS	196409	196502	.	-	0	ID=cds-C00000007298;Parent=Dgunungcola_M00000007477
-NW_026453167.1	AGAT	five_prime_UTR	196503	196755	.	-	.	ID=five_prime_utr-F00000006792;Parent=Dgunungcola_M00000007477
-NW_026453167.1	AGAT	three_prime_UTR	194974	195208	.	-	.	ID=three_prime_utr-T00000006787;Parent=Dgunungcola_M00000007477
 NW_026453167.1	Gnomon	gene	2477530	2479484	.	-	.	ID=gene-G00000004566;Name=LOC128254117;dbxref=GeneID:128254117;description=probable cytochrome P450 12d1 proximal%2C mitochondrial;gbkey=Gene;gene=LOC128254117;gene_biotype=protein_coding;gene_id=128254117;gene_name=LOC128254117;transcript_biotype=protein_coding;transcript_id=XP_052838905.1;transcript_name=XP_052838905.1
 NW_026453167.1	Gnomon	mRNA	2477530	2479484	.	-	.	ID=Dgunungcola_M00000008038;Parent=gene-G00000004566;Name=XM_052982945.1;dbxref=GeneID:128254117 Genbank:XM_052982945.1;dmel_orthologs=rna-NM_001299375.1|rna-NM_206090.2;gbkey=mRNA;gene=LOC128254117;gene_biotype=protein_coding;gene_id=128254117;gene_name=LOC128254117;hog=N1.HOG0005669;model_evidence=Supporting evidence includes similarity to: 67 Proteins;product=probable cytochrome P450 12d1 proximal%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_052982945.1;transcript_name=XM_052982945.1
 NW_026453167.1	Gnomon	exon	2477530	2478738	.	-	.	ID=exon-E00000051067;Parent=Dgunungcola_M00000008038
@@ -601,34 +342,6 @@ NW_026453167.1	Gnomon	CDS	3674820	3674855	.	+	0	ID=cds-C00000008086;Parent=Dgunu
 NW_026453167.1	Gnomon	CDS	3674857	3675981	.	+	0	ID=cds-C00000008086;Parent=Dgunungcola_M00000008289
 NW_026453167.1	AGAT	five_prime_UTR	3673881	3674413	.	+	.	ID=five_prime_utr-F00000007549;Parent=Dgunungcola_M00000008289
 NW_026453167.1	AGAT	three_prime_UTR	3675982	3676134	.	+	.	ID=three_prime_utr-T00000007539;Parent=Dgunungcola_M00000008289
-NW_026453167.1	Gnomon	gene	3676519	3695088	.	-	.	ID=gene-G00000004748;Name=LOC128254403;dbxref=GeneID:128254403;description=KN motif and ankyrin repeat domain-containing protein 2;gbkey=Gene;gene=LOC128254403;gene_biotype=protein_coding;gene_id=128254403;gene_name=LOC128254403;transcript_biotype=protein_coding;transcript_id=XP_052839446.1;transcript_name=XP_052839446.1
-NW_026453167.1	Gnomon	mRNA	3676519	3695088	.	-	.	ID=Dgunungcola_M00000008290;Parent=gene-G00000004748;Name=XM_052983486.1;dbxref=GeneID:128254403 Genbank:XM_052983486.1;dmel_orthologs=rna-NM_001103848.2;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254403;gene_biotype=protein_coding;gene_id=128254403;gene_name=LOC128254403;hog=N1.HOG0011065;model_evidence=Supporting evidence includes similarity to: 7 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: deleted 1 base in 1 codon;product=KN motif and ankyrin repeat domain-containing protein 2;transcript_biotype=protein_coding;transcript_id=XM_052983486.1;transcript_name=XM_052983486.1
-NW_026453167.1	Gnomon	exon	3676519	3677164	.	-	.	ID=exon-E00000052286;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3677166	3677231	.	-	.	ID=exon-E00000052287;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3677855	3678055	.	-	.	ID=exon-E00000052288;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3678163	3678375	.	-	.	ID=exon-E00000052289;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3678450	3678696	.	-	.	ID=exon-E00000052290;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3679213	3679641	.	-	.	ID=exon-E00000052291;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3680352	3681730	.	-	.	ID=exon-E00000052292;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3682123	3682562	.	-	.	ID=exon-E00000052293;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3687452	3687968	.	-	.	ID=exon-E00000052294;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3688639	3688907	.	-	.	ID=exon-E00000052295;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3692383	3692426	.	-	.	ID=exon-E00000052296;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	exon	3694601	3695088	.	-	.	ID=exon-E00000052297;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3677063	3677164	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3677166	3677231	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3677855	3678055	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3678163	3678375	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3678450	3678696	.	-	1	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3679213	3679641	.	-	1	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3680352	3681730	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3682123	3682562	.	-	2	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3687452	3687968	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3688639	3688907	.	-	2	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3692383	3692426	.	-	1	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	Gnomon	CDS	3694601	3694737	.	-	0	ID=cds-C00000008087;Parent=Dgunungcola_M00000008290
-NW_026453167.1	AGAT	five_prime_UTR	3694738	3695088	.	-	.	ID=five_prime_utr-F00000007550;Parent=Dgunungcola_M00000008290
-NW_026453167.1	AGAT	three_prime_UTR	3676519	3677062	.	-	.	ID=three_prime_utr-T00000007540;Parent=Dgunungcola_M00000008290
 NW_026453167.1	Gnomon	gene	4528111	4530408	.	-	.	ID=gene-G00000004841;Name=LOC128254175;dbxref=GeneID:128254175;description=cytochrome P450 9c1;gbkey=Gene;gene=LOC128254175;gene_biotype=protein_coding;gene_id=128254175;gene_name=LOC128254175;transcript_biotype=protein_coding;transcript_id=XP_052839001.1;transcript_name=XP_052839001.1
 NW_026453167.1	Gnomon	mRNA	4528111	4530408	.	-	.	ID=Dgunungcola_M00000008446;Parent=gene-G00000004841;Name=XM_052983041.1;dbxref=GeneID:128254175 Genbank:XM_052983041.1;dmel_orthologs=rna-NM_136976.2|rna-NM_079126.3;gbkey=mRNA;gene=LOC128254175;gene_biotype=protein_coding;gene_id=128254175;gene_name=LOC128254175;hog=N1.HOG0002951;model_evidence=Supporting evidence includes similarity to: 128 Proteins;product=cytochrome P450 9c1;transcript_biotype=protein_coding;transcript_id=XM_052983041.1;transcript_name=XM_052983041.1
 NW_026453167.1	Gnomon	exon	4528111	4529461	.	-	.	ID=exon-E00000053161;Parent=Dgunungcola_M00000008446
@@ -639,195 +352,6 @@ NW_026453167.1	Gnomon	CDS	4529518	4530052	.	-	1	ID=cds-C00000008240;Parent=Dgunu
 NW_026453167.1	Gnomon	CDS	4530120	4530298	.	-	0	ID=cds-C00000008240;Parent=Dgunungcola_M00000008446
 NW_026453167.1	AGAT	five_prime_UTR	4530299	4530408	.	-	.	ID=five_prime_utr-F00000007685;Parent=Dgunungcola_M00000008446
 NW_026453167.1	AGAT	three_prime_UTR	4528111	4528600	.	-	.	ID=three_prime_utr-T00000007677;Parent=Dgunungcola_M00000008446
-NW_026453168.1	Gnomon	gene	264865	300772	.	+	.	ID=gene-G00000005074;Name=LOC128254901;dbxref=GeneID:128254901;description=neogenin;gbkey=Gene;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;transcript_biotype=protein_coding;transcript_id=XP_052840222.1;transcript_name=XP_052840222.1
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008823;Parent=gene-G00000005074;Name=XM_052984257.1;dbxref=GeneID:128254901 Genbank:XM_052984257.1;dmel_orthologs=rna-NM_078992.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;hog=N1.HOG0007960;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=neogenin%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052984257.1;transcript_name=XM_052984257.1
-NW_026453168.1	Gnomon	exon	264865	265656	.	+	.	ID=exon-E00000055558;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055559;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	294818	295493	.	+	.	ID=exon-E00000055560;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055561;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055562;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055563;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055564;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055565;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055566;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	exon	299464	300772	.	+	.	ID=exon-E00000055567;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	265389	265656	.	+	0	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	294818	295493	.	+	2	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	CDS	299464	299696	.	+	2	ID=cds-C00000008612;Parent=Dgunungcola_M00000008823
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008040;Parent=Dgunungcola_M00000008823
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008019;Parent=Dgunungcola_M00000008823
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008824;Parent=gene-G00000005074;Name=XM_052984258.1;dbxref=GeneID:128254901 Genbank:XM_052984258.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 10 Proteins;product=neogenin%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052984258.1;transcript_name=XM_052984258.1
-NW_026453168.1	Gnomon	exon	264865	265656	.	+	.	ID=exon-E00000055568;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055569;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	294818	295493	.	+	.	ID=exon-E00000055570;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055571;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055572;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055573;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055574;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055575;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055576;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	exon	299467	300772	.	+	.	ID=exon-E00000055577;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	265389	265656	.	+	0	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	294818	295493	.	+	2	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	CDS	299467	299696	.	+	2	ID=cds-C00000008613;Parent=Dgunungcola_M00000008824
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008041;Parent=Dgunungcola_M00000008824
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008020;Parent=Dgunungcola_M00000008824
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008825;Parent=gene-G00000005074;Name=XM_052984259.1;dbxref=GeneID:128254901 Genbank:XM_052984259.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=neogenin%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_052984259.1;transcript_name=XM_052984259.1
-NW_026453168.1	Gnomon	exon	264865	265656	.	+	.	ID=exon-E00000055578;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055579;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	294845	295493	.	+	.	ID=exon-E00000055580;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055581;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055582;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055583;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055584;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055585;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055586;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	exon	299464	300772	.	+	.	ID=exon-E00000055587;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	265389	265656	.	+	0	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	294845	295493	.	+	2	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	CDS	299464	299696	.	+	2	ID=cds-C00000008614;Parent=Dgunungcola_M00000008825
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008042;Parent=Dgunungcola_M00000008825
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008021;Parent=Dgunungcola_M00000008825
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008826;Parent=gene-G00000005074;Name=XM_052984260.1;dbxref=GeneID:128254901 Genbank:XM_052984260.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=neogenin%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_052984260.1;transcript_name=XM_052984260.1
-NW_026453168.1	Gnomon	exon	264865	265656	.	+	.	ID=exon-E00000055588;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055589;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	294845	295493	.	+	.	ID=exon-E00000055590;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055591;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055592;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055593;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055594;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055595;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055596;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	exon	299467	300772	.	+	.	ID=exon-E00000055597;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	265389	265656	.	+	0	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	294845	295493	.	+	2	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	CDS	299467	299696	.	+	2	ID=cds-C00000008615;Parent=Dgunungcola_M00000008826
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008043;Parent=Dgunungcola_M00000008826
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008022;Parent=Dgunungcola_M00000008826
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008827;Parent=gene-G00000005074;Name=XM_052984261.1;dbxref=GeneID:128254901 Genbank:XM_052984261.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=neogenin%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XM_052984261.1;transcript_name=XM_052984261.1
-NW_026453168.1	Gnomon	exon	264865	265460	.	+	.	ID=exon-E00000055598;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	265491	265656	.	+	.	ID=exon-E00000055599;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055600;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	294818	295493	.	+	.	ID=exon-E00000055601;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055602;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055603;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055604;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055605;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055606;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055607;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	exon	299464	300772	.	+	.	ID=exon-E00000055608;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	265389	265460	.	+	0	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	265491	265656	.	+	0	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	294818	295493	.	+	2	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	CDS	299464	299696	.	+	2	ID=cds-C00000008616;Parent=Dgunungcola_M00000008827
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008044;Parent=Dgunungcola_M00000008827
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008023;Parent=Dgunungcola_M00000008827
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008828;Parent=gene-G00000005074;Name=XM_052984262.1;dbxref=GeneID:128254901 Genbank:XM_052984262.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=neogenin%2C transcript variant X6;transcript_biotype=protein_coding;transcript_id=XM_052984262.1;transcript_name=XM_052984262.1
-NW_026453168.1	Gnomon	exon	264865	265460	.	+	.	ID=exon-E00000055609;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	265530	265656	.	+	.	ID=exon-E00000055610;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055611;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	294818	295493	.	+	.	ID=exon-E00000055612;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055613;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055614;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055615;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055616;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055618;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	exon	299464	300772	.	+	.	ID=exon-E00000055619;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	265389	265460	.	+	0	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	265530	265656	.	+	0	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	294818	295493	.	+	2	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	CDS	299464	299696	.	+	2	ID=cds-C00000008617;Parent=Dgunungcola_M00000008828
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008045;Parent=Dgunungcola_M00000008828
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008024;Parent=Dgunungcola_M00000008828
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008829;Parent=gene-G00000005074;Name=XM_052984263.1;dbxref=GeneID:128254901 Genbank:XM_052984263.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 6 Proteins;product=neogenin%2C transcript variant X7;transcript_biotype=protein_coding;transcript_id=XM_052984263.1;transcript_name=XM_052984263.1
-NW_026453168.1	Gnomon	exon	264865	265656	.	+	.	ID=exon-E00000055620;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055621;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	295286	295493	.	+	.	ID=exon-E00000055622;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055623;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055624;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055625;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055626;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055627;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055628;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	exon	299464	300772	.	+	.	ID=exon-E00000055629;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	265389	265656	.	+	0	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	295286	295493	.	+	2	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	CDS	299464	299696	.	+	2	ID=cds-C00000008618;Parent=Dgunungcola_M00000008829
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008046;Parent=Dgunungcola_M00000008829
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008025;Parent=Dgunungcola_M00000008829
-NW_026453168.1	Gnomon	mRNA	264865	300772	.	+	.	ID=Dgunungcola_M00000008830;Parent=gene-G00000005074;Name=XM_052984265.1;dbxref=GeneID:128254901 Genbank:XM_052984265.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254901;gene_biotype=protein_coding;gene_id=128254901;gene_name=LOC128254901;model_evidence=Supporting evidence includes similarity to: 8 Proteins;product=neogenin%2C transcript variant X8;transcript_biotype=protein_coding;transcript_id=XM_052984265.1;transcript_name=XM_052984265.1
-NW_026453168.1	Gnomon	exon	264865	265656	.	+	.	ID=exon-E00000055630;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	293049	294251	.	+	.	ID=exon-E00000055631;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	295286	295493	.	+	.	ID=exon-E00000055632;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	296018	296300	.	+	.	ID=exon-E00000055633;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	296363	296572	.	+	.	ID=exon-E00000055634;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	296636	297966	.	+	.	ID=exon-E00000055635;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	298031	298278	.	+	.	ID=exon-E00000055636;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	298344	298524	.	+	.	ID=exon-E00000055637;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	299212	299345	.	+	.	ID=exon-E00000055638;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	exon	299467	300772	.	+	.	ID=exon-E00000055639;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	265389	265656	.	+	0	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	293049	294251	.	+	2	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	295286	295493	.	+	2	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	296018	296300	.	+	1	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	296363	296572	.	+	0	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	296636	297966	.	+	0	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	298031	298278	.	+	1	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	298344	298524	.	+	2	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	299212	299345	.	+	1	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	Gnomon	CDS	299467	299696	.	+	2	ID=cds-C00000008619;Parent=Dgunungcola_M00000008830
-NW_026453168.1	AGAT	five_prime_UTR	264865	265388	.	+	.	ID=five_prime_utr-F00000008047;Parent=Dgunungcola_M00000008830
-NW_026453168.1	AGAT	three_prime_UTR	299697	300772	.	+	.	ID=three_prime_utr-T00000008026;Parent=Dgunungcola_M00000008830
 NW_026453168.1	Gnomon	gene	302096	305002	.	+	.	ID=gene-G00000005077;Name=LOC128254906;dbxref=GeneID:128254906;description=probable cytochrome P450 301a1%2C mitochondrial;gbkey=Gene;gene=LOC128254906;gene_biotype=protein_coding;gene_id=128254906;gene_name=LOC128254906;transcript_biotype=protein_coding;transcript_id=XP_052840230.1;transcript_name=XP_052840230.1
 NW_026453168.1	Gnomon	mRNA	302096	305002	.	+	.	ID=Dgunungcola_M00000008834;Parent=gene-G00000005077;Name=XM_052984270.1;dbxref=GeneID:128254906 Genbank:XM_052984270.1;dmel_orthologs=rna-NM_136952.3;gbkey=mRNA;gene=LOC128254906;gene_biotype=protein_coding;gene_id=128254906;gene_name=LOC128254906;hog=N1.HOG0013382;model_evidence=Supporting evidence includes similarity to: 59 Proteins;product=probable cytochrome P450 301a1%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_052984270.1;transcript_name=XM_052984270.1
 NW_026453168.1	Gnomon	exon	302096	302564	.	+	.	ID=exon-E00000055645;Parent=Dgunungcola_M00000008834
@@ -942,32 +466,6 @@ NW_026453168.1	Gnomon	CDS	2875587	2875682	.	-	0	ID=cds-C00000009197;Parent=Dgunu
 NW_026453168.1	Gnomon	CDS	2876354	2877082	.	-	0	ID=cds-C00000009197;Parent=Dgunungcola_M00000009424
 NW_026453168.1	AGAT	five_prime_UTR	2877083	2877115	.	-	.	ID=five_prime_utr-F00000008599;Parent=Dgunungcola_M00000009424
 NW_026453168.1	AGAT	three_prime_UTR	2874635	2874844	.	-	.	ID=three_prime_utr-T00000008568;Parent=Dgunungcola_M00000009424
-NW_026453168.1	Gnomon	gene	4358692	4365121	.	+	.	ID=gene-G00000005662;Name=LOC128254921;dbxref=GeneID:128254921;description=proteasome-associated protein ECM29 homolog;gbkey=Gene;gene=LOC128254921;gene_biotype=protein_coding;gene_id=128254921;gene_name=LOC128254921;transcript_biotype=protein_coding;transcript_id=XP_052840253.1;transcript_name=XP_052840253.1
-NW_026453168.1	Gnomon	mRNA	4358692	4365121	.	+	.	ID=Dgunungcola_M00000009747;Parent=gene-G00000005662;Name=XM_052984293.1;dbxref=GeneID:128254921 Genbank:XM_052984293.1;dmel_orthologs=rna-NM_136902.3;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254921;gene_biotype=protein_coding;gene_id=128254921;gene_name=LOC128254921;hog=N1.HOG0011852;model_evidence=Supporting evidence includes similarity to: 4 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: deleted 2 bases in 2 codons;product=proteasome-associated protein ECM29 homolog;transcript_biotype=protein_coding;transcript_id=XM_052984293.1;transcript_name=XM_052984293.1
-NW_026453168.1	Gnomon	exon	4358692	4358780	.	+	.	ID=exon-E00000061159;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4358910	4359040	.	+	.	ID=exon-E00000061160;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4359143	4360023	.	+	.	ID=exon-E00000061161;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4360085	4360570	.	+	.	ID=exon-E00000061162;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4360631	4360967	.	+	.	ID=exon-E00000061163;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4360969	4361098	.	+	.	ID=exon-E00000061164;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4361153	4361515	.	+	.	ID=exon-E00000061165;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4361584	4362219	.	+	.	ID=exon-E00000061166;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4362279	4363510	.	+	.	ID=exon-E00000061167;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4363570	4363728	.	+	.	ID=exon-E00000061168;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	exon	4363730	4365121	.	+	.	ID=exon-E00000061169;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4358753	4358780	.	+	0	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4358910	4359040	.	+	2	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4359143	4360023	.	+	0	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4360085	4360570	.	+	1	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4360631	4360967	.	+	1	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4360969	4361098	.	+	0	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4361153	4361515	.	+	2	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4361584	4362219	.	+	2	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4362279	4363510	.	+	2	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4363570	4363728	.	+	0	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	Gnomon	CDS	4363730	4365010	.	+	0	ID=cds-C00000009517;Parent=Dgunungcola_M00000009747
-NW_026453168.1	AGAT	five_prime_UTR	4358692	4358752	.	+	.	ID=five_prime_utr-F00000008888;Parent=Dgunungcola_M00000009747
-NW_026453168.1	AGAT	three_prime_UTR	4365011	4365121	.	+	.	ID=three_prime_utr-T00000008863;Parent=Dgunungcola_M00000009747
 NW_026453168.1	Gnomon	gene	4365307	4373338	.	-	.	ID=gene-G00000005663;Name=LOC128254981;dbxref=GeneID:128254981;description=uncharacterized LOC128254981;gbkey=Gene;gene=LOC128254981;gene_biotype=protein_coding;gene_id=128254981;gene_name=LOC128254981;transcript_biotype=protein_coding;transcript_id=XP_052840337.1;transcript_name=XP_052840337.1
 NW_026453168.1	Gnomon	mRNA	4365307	4373338	.	-	.	ID=Dgunungcola_M00000009748;Parent=gene-G00000005663;Name=XM_052984377.1;dbxref=GeneID:128254981 Genbank:XM_052984377.1;dmel_orthologs=rna-NM_136899.4;gbkey=mRNA;gene=LOC128254981;gene_biotype=protein_coding;gene_id=128254981;gene_name=LOC128254981;hog=N1.HOG0004804;model_evidence=Supporting evidence includes similarity to: 436 Proteins;product=uncharacterized LOC128254981;transcript_biotype=protein_coding;transcript_id=XM_052984377.1;transcript_name=XM_052984377.1
 NW_026453168.1	Gnomon	exon	4365307	4365588	.	-	.	ID=exon-E00000061170;Parent=Dgunungcola_M00000009748
@@ -995,151 +493,6 @@ NW_026453168.1	Gnomon	CDS	4367772	4368731	.	+	0	ID=cds-C00000009519;Parent=Dgunu
 NW_026453168.1	Gnomon	CDS	4369086	4369373	.	+	0	ID=cds-C00000009519;Parent=Dgunungcola_M00000009749
 NW_026453168.1	AGAT	five_prime_UTR	4367233	4367383	.	+	.	ID=five_prime_utr-F00000008890;Parent=Dgunungcola_M00000009749
 NW_026453168.1	AGAT	three_prime_UTR	4369374	4369387	.	+	.	ID=three_prime_utr-T00000008864;Parent=Dgunungcola_M00000009749
-NW_026453168.1	Gnomon	gene	4373490	4375884	.	-	.	ID=gene-G00000005665;Name=LOC128254925;dbxref=GeneID:128254925;description=probable methyltransferase-like protein 25;gbkey=Gene;gene=LOC128254925;gene_biotype=protein_coding;gene_id=128254925;gene_name=LOC128254925;transcript_biotype=protein_coding;transcript_id=XP_052840256.1;transcript_name=XP_052840256.1
-NW_026453168.1	Gnomon	mRNA	4373490	4375884	.	-	.	ID=Dgunungcola_M00000009750;Parent=gene-G00000005665;Name=XM_052984296.1;dbxref=GeneID:128254925 Genbank:XM_052984296.1;dmel_orthologs=Dmelanogast_M00000015120;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254925;gene_biotype=protein_coding;gene_id=128254925;gene_name=LOC128254925;hog=N1.HOG0011853;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=probable methyltransferase-like protein 25;transcript_biotype=protein_coding;transcript_id=XM_052984296.1;transcript_name=XM_052984296.1
-NW_026453168.1	Gnomon	exon	4373490	4374678	.	-	.	ID=exon-E00000061180;Parent=Dgunungcola_M00000009750
-NW_026453168.1	Gnomon	exon	4375251	4375442	.	-	.	ID=exon-E00000061181;Parent=Dgunungcola_M00000009750
-NW_026453168.1	Gnomon	exon	4375504	4375884	.	-	.	ID=exon-E00000061182;Parent=Dgunungcola_M00000009750
-NW_026453168.1	Gnomon	CDS	4373770	4374678	.	-	0	ID=cds-C00000009520;Parent=Dgunungcola_M00000009750
-NW_026453168.1	Gnomon	CDS	4375251	4375442	.	-	0	ID=cds-C00000009520;Parent=Dgunungcola_M00000009750
-NW_026453168.1	Gnomon	CDS	4375504	4375884	.	-	0	ID=cds-C00000009520;Parent=Dgunungcola_M00000009750
-NW_026453168.1	AGAT	three_prime_UTR	4373490	4373769	.	-	.	ID=three_prime_utr-T00000008865;Parent=Dgunungcola_M00000009750
-NW_026453168.1	Gnomon	gene	4379204	4389420	.	+	.	ID=gene-G00000005670;Name=LOC128254920;dbxref=GeneID:128254920;description=uncharacterized LOC128254920;gbkey=Gene;gene=LOC128254920;gene_biotype=protein_coding;gene_id=128254920;gene_name=LOC128254920;transcript_biotype=protein_coding;transcript_id=XP_052840250.1;transcript_name=XP_052840250.1
-NW_026453168.1	Gnomon	mRNA	4379204	4389420	.	+	.	ID=Dgunungcola_M00000009755;Parent=gene-G00000005670;Name=XM_052984287.1;dbxref=GeneID:128254920 Genbank:XM_052984287.1;dmel_orthologs=rna-NM_137155.5;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254920;gene_biotype=protein_coding;gene_id=128254920;gene_name=LOC128254920;hog=N1.HOG0012822;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=uncharacterized LOC128254920%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052984287.1;transcript_name=XM_052984287.1
-NW_026453168.1	Gnomon	exon	4379204	4379356	.	+	.	ID=exon-E00000061188;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4380099	4380353	.	+	.	ID=exon-E00000061189;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4381390	4381515	.	+	.	ID=exon-E00000061190;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4381584	4381799	.	+	.	ID=exon-E00000061191;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4381861	4382190	.	+	.	ID=exon-E00000061192;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4382253	4382949	.	+	.	ID=exon-E00000061193;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4384350	4384923	.	+	.	ID=exon-E00000061194;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4384982	4385087	.	+	.	ID=exon-E00000061195;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4385144	4385246	.	+	.	ID=exon-E00000061196;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4385331	4387658	.	+	.	ID=exon-E00000061197;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4387719	4388192	.	+	.	ID=exon-E00000061198;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	exon	4388265	4389420	.	+	.	ID=exon-E00000061199;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4380171	4380353	.	+	0	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4381390	4381515	.	+	0	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4381584	4381799	.	+	0	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4381861	4382190	.	+	0	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4382253	4382949	.	+	0	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4384350	4384923	.	+	2	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4384982	4385087	.	+	1	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4385144	4385246	.	+	0	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4385331	4387658	.	+	2	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4387719	4388192	.	+	2	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	CDS	4388265	4389028	.	+	2	ID=cds-C00000009525;Parent=Dgunungcola_M00000009755
-NW_026453168.1	AGAT	five_prime_UTR	4379204	4379356	.	+	.	ID=five_prime_utr-F00000008895;Parent=Dgunungcola_M00000009755
-NW_026453168.1	AGAT	five_prime_UTR	4380099	4380170	.	+	.	ID=five_prime_utr-F00000008895;Parent=Dgunungcola_M00000009755
-NW_026453168.1	AGAT	three_prime_UTR	4389029	4389420	.	+	.	ID=three_prime_utr-T00000008869;Parent=Dgunungcola_M00000009755
-NW_026453168.1	Gnomon	mRNA	4379204	4389420	.	+	.	ID=Dgunungcola_M00000009756;Parent=gene-G00000005670;Name=XM_052984289.1;dbxref=GeneID:128254920 Genbank:XM_052984289.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254920;gene_biotype=protein_coding;gene_id=128254920;gene_name=LOC128254920;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=uncharacterized LOC128254920%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052984289.1;transcript_name=XM_052984289.1
-NW_026453168.1	Gnomon	exon	4379204	4379356	.	+	.	ID=exon-E00000061200;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4380099	4380353	.	+	.	ID=exon-E00000061201;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4381390	4381515	.	+	.	ID=exon-E00000061202;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4381584	4381799	.	+	.	ID=exon-E00000061203;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4381861	4382190	.	+	.	ID=exon-E00000061204;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4382253	4382949	.	+	.	ID=exon-E00000061205;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4384620	4384923	.	+	.	ID=exon-E00000061206;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4384982	4385087	.	+	.	ID=exon-E00000061207;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4385144	4385246	.	+	.	ID=exon-E00000061208;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4385331	4387658	.	+	.	ID=exon-E00000061209;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4387719	4388192	.	+	.	ID=exon-E00000061210;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	exon	4388265	4389420	.	+	.	ID=exon-E00000061211;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4380171	4380353	.	+	0	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4381390	4381515	.	+	0	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4381584	4381799	.	+	0	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4381861	4382190	.	+	0	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4382253	4382949	.	+	0	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4384620	4384923	.	+	2	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4384982	4385087	.	+	1	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4385144	4385246	.	+	0	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4385331	4387658	.	+	2	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4387719	4388192	.	+	2	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	CDS	4388265	4389028	.	+	2	ID=cds-C00000009526;Parent=Dgunungcola_M00000009756
-NW_026453168.1	AGAT	five_prime_UTR	4379204	4379356	.	+	.	ID=five_prime_utr-F00000008896;Parent=Dgunungcola_M00000009756
-NW_026453168.1	AGAT	five_prime_UTR	4380099	4380170	.	+	.	ID=five_prime_utr-F00000008896;Parent=Dgunungcola_M00000009756
-NW_026453168.1	AGAT	three_prime_UTR	4389029	4389420	.	+	.	ID=three_prime_utr-T00000008870;Parent=Dgunungcola_M00000009756
-NW_026453168.1	Gnomon	mRNA	4379204	4389420	.	+	.	ID=Dgunungcola_M00000009757;Parent=gene-G00000005670;Name=XM_052984290.1;dbxref=GeneID:128254920 Genbank:XM_052984290.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254920;gene_biotype=protein_coding;gene_id=128254920;gene_name=LOC128254920;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=uncharacterized LOC128254920%2C transcript variant X3;transcript_biotype=protein_coding;transcript_id=XM_052984290.1;transcript_name=XM_052984290.1
-NW_026453168.1	Gnomon	exon	4379204	4379356	.	+	.	ID=exon-E00000061212;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4380099	4380353	.	+	.	ID=exon-E00000061213;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4381390	4381515	.	+	.	ID=exon-E00000061214;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4381584	4381799	.	+	.	ID=exon-E00000061215;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4381861	4382190	.	+	.	ID=exon-E00000061216;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4382256	4382949	.	+	.	ID=exon-E00000061217;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4384620	4384923	.	+	.	ID=exon-E00000061218;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4384982	4385087	.	+	.	ID=exon-E00000061219;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4385144	4385246	.	+	.	ID=exon-E00000061220;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4385331	4387658	.	+	.	ID=exon-E00000061221;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4387719	4388192	.	+	.	ID=exon-E00000061222;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	exon	4388265	4389420	.	+	.	ID=exon-E00000061223;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4380171	4380353	.	+	0	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4381390	4381515	.	+	0	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4381584	4381799	.	+	0	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4381861	4382190	.	+	0	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4382256	4382949	.	+	0	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4384620	4384923	.	+	2	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4384982	4385087	.	+	1	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4385144	4385246	.	+	0	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4385331	4387658	.	+	2	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4387719	4388192	.	+	2	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	CDS	4388265	4389028	.	+	2	ID=cds-C00000009527;Parent=Dgunungcola_M00000009757
-NW_026453168.1	AGAT	five_prime_UTR	4379204	4379356	.	+	.	ID=five_prime_utr-F00000008897;Parent=Dgunungcola_M00000009757
-NW_026453168.1	AGAT	five_prime_UTR	4380099	4380170	.	+	.	ID=five_prime_utr-F00000008897;Parent=Dgunungcola_M00000009757
-NW_026453168.1	AGAT	three_prime_UTR	4389029	4389420	.	+	.	ID=three_prime_utr-T00000008871;Parent=Dgunungcola_M00000009757
-NW_026453168.1	Gnomon	mRNA	4379204	4389420	.	+	.	ID=Dgunungcola_M00000009758;Parent=gene-G00000005670;Name=XM_052984291.1;dbxref=GeneID:128254920 Genbank:XM_052984291.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254920;gene_biotype=protein_coding;gene_id=128254920;gene_name=LOC128254920;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=uncharacterized LOC128254920%2C transcript variant X4;transcript_biotype=protein_coding;transcript_id=XM_052984291.1;transcript_name=XM_052984291.1
-NW_026453168.1	Gnomon	exon	4379204	4379356	.	+	.	ID=exon-E00000061224;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4380099	4380353	.	+	.	ID=exon-E00000061225;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4381390	4381515	.	+	.	ID=exon-E00000061226;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4381584	4381799	.	+	.	ID=exon-E00000061227;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4381861	4382190	.	+	.	ID=exon-E00000061228;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4382253	4382949	.	+	.	ID=exon-E00000061229;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4384635	4384923	.	+	.	ID=exon-E00000061230;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4384982	4385087	.	+	.	ID=exon-E00000061231;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4385144	4385246	.	+	.	ID=exon-E00000061232;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4385331	4387658	.	+	.	ID=exon-E00000061233;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4387719	4388192	.	+	.	ID=exon-E00000061234;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	exon	4388265	4389420	.	+	.	ID=exon-E00000061235;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4380171	4380353	.	+	0	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4381390	4381515	.	+	0	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4381584	4381799	.	+	0	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4381861	4382190	.	+	0	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4382253	4382949	.	+	0	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4384635	4384923	.	+	2	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4384982	4385087	.	+	1	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4385144	4385246	.	+	0	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4385331	4387658	.	+	2	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4387719	4388192	.	+	2	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	CDS	4388265	4389028	.	+	2	ID=cds-C00000009528;Parent=Dgunungcola_M00000009758
-NW_026453168.1	AGAT	five_prime_UTR	4379204	4379356	.	+	.	ID=five_prime_utr-F00000008898;Parent=Dgunungcola_M00000009758
-NW_026453168.1	AGAT	five_prime_UTR	4380099	4380170	.	+	.	ID=five_prime_utr-F00000008898;Parent=Dgunungcola_M00000009758
-NW_026453168.1	AGAT	three_prime_UTR	4389029	4389420	.	+	.	ID=three_prime_utr-T00000008872;Parent=Dgunungcola_M00000009758
-NW_026453168.1	Gnomon	mRNA	4379204	4389420	.	+	.	ID=Dgunungcola_M00000009759;Parent=gene-G00000005670;Name=XM_052984292.1;dbxref=GeneID:128254920 Genbank:XM_052984292.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128254920;gene_biotype=protein_coding;gene_id=128254920;gene_name=LOC128254920;model_evidence=Supporting evidence includes similarity to: 1 Protein;product=uncharacterized LOC128254920%2C transcript variant X5;transcript_biotype=protein_coding;transcript_id=XM_052984292.1;transcript_name=XM_052984292.1
-NW_026453168.1	Gnomon	exon	4379204	4379356	.	+	.	ID=exon-E00000061236;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4380099	4380353	.	+	.	ID=exon-E00000061237;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4381390	4381515	.	+	.	ID=exon-E00000061238;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4381584	4381799	.	+	.	ID=exon-E00000061239;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4381861	4382190	.	+	.	ID=exon-E00000061240;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4382253	4382949	.	+	.	ID=exon-E00000061241;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4384668	4384923	.	+	.	ID=exon-E00000061242;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4384982	4385087	.	+	.	ID=exon-E00000061243;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4385144	4385246	.	+	.	ID=exon-E00000061244;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4385331	4387658	.	+	.	ID=exon-E00000061245;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4387719	4388192	.	+	.	ID=exon-E00000061246;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	exon	4388265	4389420	.	+	.	ID=exon-E00000061247;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4380171	4380353	.	+	0	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4381390	4381515	.	+	0	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4381584	4381799	.	+	0	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4381861	4382190	.	+	0	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4382253	4382949	.	+	0	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4384668	4384923	.	+	2	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4384982	4385087	.	+	1	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4385144	4385246	.	+	0	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4385331	4387658	.	+	2	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4387719	4388192	.	+	2	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	Gnomon	CDS	4388265	4389028	.	+	2	ID=cds-C00000009529;Parent=Dgunungcola_M00000009759
-NW_026453168.1	AGAT	five_prime_UTR	4379204	4379356	.	+	.	ID=five_prime_utr-F00000008899;Parent=Dgunungcola_M00000009759
-NW_026453168.1	AGAT	five_prime_UTR	4380099	4380170	.	+	.	ID=five_prime_utr-F00000008899;Parent=Dgunungcola_M00000009759
-NW_026453168.1	AGAT	three_prime_UTR	4389029	4389420	.	+	.	ID=three_prime_utr-T00000008873;Parent=Dgunungcola_M00000009759
 NW_026453169.1	Gnomon	gene	138101	139850	.	-	.	ID=gene-G00000005758;Name=LOC128255381;dbxref=GeneID:128255381;description=probable cytochrome P450 6w1;gbkey=Gene;gene=LOC128255381;gene_biotype=protein_coding;gene_id=128255381;gene_name=LOC128255381;transcript_biotype=protein_coding;transcript_id=XP_052840914.1;transcript_name=XP_052840914.1
 NW_026453169.1	Gnomon	mRNA	138101	139850	.	-	.	ID=Dgunungcola_M00000009890;Parent=gene-G00000005758;Name=XM_052984954.1;dbxref=GeneID:128255381 Genbank:XM_052984954.1;dmel_orthologs=rna-NM_136362.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128255381;gene_biotype=protein_coding;gene_id=128255381;gene_name=LOC128255381;hog=N1.HOG0003998;model_evidence=Supporting evidence includes similarity to: 147 Proteins;product=probable cytochrome P450 6w1;transcript_biotype=protein_coding;transcript_id=XM_052984954.1;transcript_name=XM_052984954.1
 NW_026453169.1	Gnomon	exon	138101	139252	.	-	.	ID=exon-E00000061883;Parent=Dgunungcola_M00000009890
@@ -1192,28 +545,6 @@ NW_026453170.1	Gnomon	CDS	1602105	1603206	.	+	0	ID=cds-C00000010553;Parent=Dgunu
 NW_026453170.1	Gnomon	CDS	1603273	1603691	.	+	2	ID=cds-C00000010553;Parent=Dgunungcola_M00000010804
 NW_026453170.1	AGAT	five_prime_UTR	1602000	1602104	.	+	.	ID=five_prime_utr-F00000009869;Parent=Dgunungcola_M00000010804
 NW_026453170.1	AGAT	three_prime_UTR	1603692	1603850	.	+	.	ID=three_prime_utr-T00000009840;Parent=Dgunungcola_M00000010804
-NW_026453170.1	Gnomon	gene	2018993	2062236	.	+	.	ID=gene-G00000006318;Name=LOC128255723;dbxref=GeneID:128255723;description=uncharacterized LOC128255723;gbkey=Gene;gene=LOC128255723;gene_biotype=protein_coding;gene_id=128255723;gene_name=LOC128255723;transcript_biotype=protein_coding;transcript_id=XP_052841383.1;transcript_name=XP_052841383.1
-NW_026453170.1	Gnomon	mRNA	2018993	2062236	.	+	.	ID=Dgunungcola_M00000010891;Parent=gene-G00000006318;Name=XM_052985423.1;dbxref=GeneID:128255723 Genbank:XM_052985423.1;dmel_orthologs=rna-NM_176229.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128255723;gene_biotype=protein_coding;gene_id=128255723;gene_name=LOC128255723;hog=N1.HOG0014356;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=uncharacterized LOC128255723;transcript_biotype=protein_coding;transcript_id=XM_052985423.1;transcript_name=XM_052985423.1
-NW_026453170.1	Gnomon	exon	2018993	2019406	.	+	.	ID=exon-E00000069586;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2019610	2019876	.	+	.	ID=exon-E00000069587;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2036328	2036357	.	+	.	ID=exon-E00000069588;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2050910	2051880	.	+	.	ID=exon-E00000069589;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2054388	2054796	.	+	.	ID=exon-E00000069590;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2055580	2055795	.	+	.	ID=exon-E00000069591;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2058006	2058427	.	+	.	ID=exon-E00000069592;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2058778	2058971	.	+	.	ID=exon-E00000069593;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	exon	2059624	2062236	.	+	.	ID=exon-E00000069594;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	CDS	2051525	2051880	.	+	0	ID=cds-C00000010639;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	CDS	2054388	2054796	.	+	1	ID=cds-C00000010639;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	CDS	2055580	2055795	.	+	0	ID=cds-C00000010639;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	CDS	2058006	2058427	.	+	0	ID=cds-C00000010639;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	CDS	2058778	2058971	.	+	1	ID=cds-C00000010639;Parent=Dgunungcola_M00000010891
-NW_026453170.1	Gnomon	CDS	2059624	2059847	.	+	2	ID=cds-C00000010639;Parent=Dgunungcola_M00000010891
-NW_026453170.1	AGAT	five_prime_UTR	2018993	2019406	.	+	.	ID=five_prime_utr-F00000009950;Parent=Dgunungcola_M00000010891
-NW_026453170.1	AGAT	five_prime_UTR	2019610	2019876	.	+	.	ID=five_prime_utr-F00000009950;Parent=Dgunungcola_M00000010891
-NW_026453170.1	AGAT	five_prime_UTR	2036328	2036357	.	+	.	ID=five_prime_utr-F00000009950;Parent=Dgunungcola_M00000010891
-NW_026453170.1	AGAT	five_prime_UTR	2050910	2051524	.	+	.	ID=five_prime_utr-F00000009950;Parent=Dgunungcola_M00000010891
-NW_026453170.1	AGAT	three_prime_UTR	2059848	2062236	.	+	.	ID=three_prime_utr-T00000009923;Parent=Dgunungcola_M00000010891
 NW_026453170.1	Gnomon	gene	2062612	2064760	.	+	.	ID=gene-G00000006324;Name=LOC128255727;dbxref=GeneID:128255727;description=probable cytochrome P450 12b2%2C mitochondrial;gbkey=Gene;gene=LOC128255727;gene_biotype=protein_coding;gene_id=128255727;gene_name=LOC128255727;transcript_biotype=protein_coding;transcript_id=XP_052841402.1;transcript_name=XP_052841402.1
 NW_026453170.1	Gnomon	mRNA	2062612	2064760	.	+	.	ID=Dgunungcola_M00000010897;Parent=gene-G00000006324;Name=XM_052985442.1;dbxref=GeneID:128255727 Genbank:XM_052985442.1;dmel_orthologs=rna-NM_137526.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128255727;gene_biotype=protein_coding;gene_id=128255727;gene_name=LOC128255727;hog=N1.HOG0012146;model_evidence=Supporting evidence includes similarity to: 34 Proteins;product=probable cytochrome P450 12b2%2C mitochondrial;transcript_biotype=protein_coding;transcript_id=XM_052985442.1;transcript_name=XM_052985442.1
 NW_026453170.1	Gnomon	exon	2062612	2062858	.	+	.	ID=exon-E00000069624;Parent=Dgunungcola_M00000010897
@@ -1448,33 +779,6 @@ NW_026453171.1	Gnomon	CDS	1606033	1606232	.	-	0	ID=cds-C00000011153;Parent=Dgunu
 NW_026453171.1	AGAT	five_prime_UTR	1606233	1606245	.	-	.	ID=five_prime_utr-F00000010431;Parent=Dgunungcola_M00000011415
 NW_026453171.1	AGAT	five_prime_UTR	1608649	1609144	.	-	.	ID=five_prime_utr-F00000010431;Parent=Dgunungcola_M00000011415
 NW_026453171.1	AGAT	three_prime_UTR	1597450	1598039	.	-	.	ID=three_prime_utr-T00000010407;Parent=Dgunungcola_M00000011415
-NW_026453174.1	Gnomon	gene	573184	577793	.	+	.	ID=gene-G00000006890;Name=LOC128256584;dbxref=GeneID:128256584;description=transitional endoplasmic reticulum ATPase TER94;gbkey=Gene;gene=LOC128256584;gene_biotype=protein_coding;gene_id=128256584;gene_name=LOC128256584;transcript_biotype=protein_coding;transcript_id=XP_052843013.1;transcript_name=XP_052843013.1
-NW_026453174.1	Gnomon	mRNA	573184	577793	.	+	.	ID=Dgunungcola_M00000011877;Parent=gene-G00000006890;Name=XM_052987054.1;dbxref=GeneID:128256584 Genbank:XM_052987054.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128256584;gene_biotype=protein_coding;gene_id=128256584;gene_name=LOC128256584;model_evidence=Supporting evidence includes similarity to: 19 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052987054.1;transcript_name=XM_052987054.1
-NW_026453174.1	Gnomon	exon	573184	573344	.	+	.	ID=exon-E00000076507;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	exon	574680	574782	.	+	.	ID=exon-E00000076508;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	exon	574876	576912	.	+	.	ID=exon-E00000076509;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	exon	576975	577129	.	+	.	ID=exon-E00000076510;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	exon	577195	577793	.	+	.	ID=exon-E00000076511;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	CDS	573328	573344	.	+	0	ID=cds-C00000011609;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	CDS	574680	574782	.	+	1	ID=cds-C00000011609;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	CDS	574876	576912	.	+	0	ID=cds-C00000011609;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	CDS	576975	577129	.	+	0	ID=cds-C00000011609;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	CDS	577195	577288	.	+	1	ID=cds-C00000011609;Parent=Dgunungcola_M00000011877
-NW_026453174.1	AGAT	five_prime_UTR	573184	573327	.	+	.	ID=five_prime_utr-F00000010765;Parent=Dgunungcola_M00000011877
-NW_026453174.1	AGAT	three_prime_UTR	577289	577793	.	+	.	ID=three_prime_utr-T00000010740;Parent=Dgunungcola_M00000011877
-NW_026453174.1	Gnomon	mRNA	574403	577793	.	+	.	ID=Dgunungcola_M00000011878;Parent=gene-G00000006890;Name=XM_052987053.1;dbxref=GeneID:128256584 Genbank:XM_052987053.1;dmel_orthologs=rna-NM_001103779.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128256584;gene_biotype=protein_coding;gene_id=128256584;gene_name=LOC128256584;hog=N1.HOG0009675;model_evidence=Supporting evidence includes similarity to: 18 Proteins;product=transitional endoplasmic reticulum ATPase TER94%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052987053.1;transcript_name=XM_052987053.1
-NW_026453174.1	Gnomon	exon	574403	574607	.	+	.	ID=exon-E00000076512;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	exon	574680	574782	.	+	.	ID=exon-E00000076513;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	exon	574876	576912	.	+	.	ID=exon-E00000076514;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	exon	576975	577129	.	+	.	ID=exon-E00000076515;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	exon	577195	577793	.	+	.	ID=exon-E00000076516;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	CDS	574492	574607	.	+	0	ID=cds-C00000011610;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	CDS	574680	574782	.	+	1	ID=cds-C00000011610;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	CDS	574876	576912	.	+	0	ID=cds-C00000011610;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	CDS	576975	577129	.	+	0	ID=cds-C00000011610;Parent=Dgunungcola_M00000011878
-NW_026453174.1	Gnomon	CDS	577195	577288	.	+	1	ID=cds-C00000011610;Parent=Dgunungcola_M00000011878
-NW_026453174.1	AGAT	five_prime_UTR	574403	574491	.	+	.	ID=five_prime_utr-F00000010766;Parent=Dgunungcola_M00000011878
-NW_026453174.1	AGAT	three_prime_UTR	577289	577793	.	+	.	ID=three_prime_utr-T00000010741;Parent=Dgunungcola_M00000011878
 NW_026453174.1	Gnomon	gene	982904	987462	.	-	.	ID=gene-G00000006954;Name=LOC128256469;dbxref=GeneID:128256469;description=probable cytochrome P450 4aa1;gbkey=Gene;gene=LOC128256469;gene_biotype=protein_coding;gene_id=128256469;gene_name=LOC128256469;transcript_biotype=protein_coding;transcript_id=XP_052842818.1;transcript_name=XP_052842818.1
 NW_026453174.1	Gnomon	mRNA	982904	985137	.	-	.	ID=Dgunungcola_M00000012010;Parent=gene-G00000006954;Name=XM_052986859.1;dbxref=GeneID:128256469 Genbank:XM_052986859.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128256469;gene_biotype=protein_coding;gene_id=128256469;gene_name=LOC128256469;model_evidence=Supporting evidence includes similarity to: 84 Proteins;product=probable cytochrome P450 4aa1%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052986859.1;transcript_name=XM_052986859.1
 NW_026453174.1	Gnomon	exon	982904	983932	.	-	.	ID=exon-E00000077479;Parent=Dgunungcola_M00000012010
@@ -1572,37 +876,6 @@ NW_026453176.1	Gnomon	exon	672557	674064	.	+	.	ID=exon-E00000080775;Parent=Dgunu
 NW_026453176.1	Gnomon	CDS	672569	674050	.	+	0	ID=cds-C00000012209;Parent=Dgunungcola_M00000012490
 NW_026453176.1	AGAT	five_prime_UTR	672557	672568	.	+	.	ID=five_prime_utr-F00000011331;Parent=Dgunungcola_M00000012490
 NW_026453176.1	AGAT	three_prime_UTR	674051	674064	.	+	.	ID=three_prime_utr-T00000011301;Parent=Dgunungcola_M00000012490
-NW_026453176.1	Gnomon	gene	765971	784501	.	+	.	ID=gene-G00000007243;Name=LOC128256787;dbxref=GeneID:128256787;description=protein patched;gbkey=Gene;gene=LOC128256787;gene_biotype=protein_coding;gene_id=128256787;gene_name=LOC128256787;transcript_biotype=protein_coding;transcript_id=XP_052843370.1;transcript_name=XP_052843370.1
-NW_026453176.1	Gnomon	mRNA	765971	784497	.	+	.	ID=Dgunungcola_M00000012508;Parent=gene-G00000007243;Name=XM_052987411.1;dbxref=GeneID:128256787 Genbank:XM_052987411.1;gbkey=mRNA;gene=LOC128256787;gene_biotype=protein_coding;gene_id=128256787;gene_name=LOC128256787;model_evidence=Supporting evidence includes similarity to: 11 Proteins;product=protein patched%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052987411.1;transcript_name=XM_052987411.1
-NW_026453176.1	Gnomon	exon	765971	767072	.	+	.	ID=exon-E00000080913;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	exon	778346	778899	.	+	.	ID=exon-E00000080914;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	exon	779621	781541	.	+	.	ID=exon-E00000080915;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	exon	781743	781950	.	+	.	ID=exon-E00000080916;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	exon	782018	782289	.	+	.	ID=exon-E00000080917;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	exon	782717	784497	.	+	.	ID=exon-E00000080918;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	CDS	766944	767072	.	+	0	ID=cds-C00000012227;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	CDS	778346	778899	.	+	0	ID=cds-C00000012227;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	CDS	779621	781541	.	+	1	ID=cds-C00000012227;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	CDS	781743	781950	.	+	0	ID=cds-C00000012227;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	CDS	782018	782289	.	+	2	ID=cds-C00000012227;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	CDS	782717	783478	.	+	0	ID=cds-C00000012227;Parent=Dgunungcola_M00000012508
-NW_026453176.1	AGAT	five_prime_UTR	765971	766943	.	+	.	ID=five_prime_utr-F00000011349;Parent=Dgunungcola_M00000012508
-NW_026453176.1	AGAT	three_prime_UTR	783479	784497	.	+	.	ID=three_prime_utr-T00000011318;Parent=Dgunungcola_M00000012508
-NW_026453176.1	Gnomon	mRNA	772751	784501	.	+	.	ID=Dgunungcola_M00000012509;Parent=gene-G00000007243;Name=XM_052987410.1;dbxref=GeneID:128256787 Genbank:XM_052987410.1;dmel_orthologs=rna-NM_078937.4;gbkey=mRNA;gene=LOC128256787;gene_biotype=protein_coding;gene_id=128256787;gene_name=LOC128256787;hog=N1.HOG0007465;model_evidence=Supporting evidence includes similarity to: 7 Proteins;product=protein patched%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_052987410.1;transcript_name=XM_052987410.1
-NW_026453176.1	Gnomon	exon	772751	773740	.	+	.	ID=exon-E00000080919;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	exon	778346	778899	.	+	.	ID=exon-E00000080920;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	exon	779621	781541	.	+	.	ID=exon-E00000080921;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	exon	781743	781950	.	+	.	ID=exon-E00000080922;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	exon	782018	782289	.	+	.	ID=exon-E00000080923;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	exon	782717	784501	.	+	.	ID=exon-E00000080924;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	CDS	773597	773740	.	+	0	ID=cds-C00000012228;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	CDS	778346	778899	.	+	0	ID=cds-C00000012228;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	CDS	779621	781541	.	+	1	ID=cds-C00000012228;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	CDS	781743	781950	.	+	0	ID=cds-C00000012228;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	CDS	782018	782289	.	+	2	ID=cds-C00000012228;Parent=Dgunungcola_M00000012509
-NW_026453176.1	Gnomon	CDS	782717	783478	.	+	0	ID=cds-C00000012228;Parent=Dgunungcola_M00000012509
-NW_026453176.1	AGAT	five_prime_UTR	772751	773596	.	+	.	ID=five_prime_utr-F00000011350;Parent=Dgunungcola_M00000012509
-NW_026453176.1	AGAT	three_prime_UTR	783479	784501	.	+	.	ID=three_prime_utr-T00000011319;Parent=Dgunungcola_M00000012509
 NW_026453178.1	Gnomon	gene	6816788	6818822	.	-	.	ID=gene-G00000008155;Name=LOC128257319;dbxref=GeneID:128257319;description=probable cytochrome P450 312a1;gbkey=Gene;gene=LOC128257319;gene_biotype=protein_coding;gene_id=128257319;gene_name=LOC128257319;transcript_biotype=protein_coding;transcript_id=XP_052844244.1;transcript_name=XP_052844244.1
 NW_026453178.1	Gnomon	mRNA	6816788	6818822	.	-	.	ID=Dgunungcola_M00000014067;Parent=gene-G00000008155;Name=XM_052988284.1;dbxref=GeneID:128257319 Genbank:XM_052988284.1;dmel_orthologs=rna-NM_001275079.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128257319;gene_biotype=protein_coding;gene_id=128257319;gene_name=LOC128257319;hog=N1.HOG0008836;model_evidence=Supporting evidence includes similarity to: 27 Proteins;product=probable cytochrome P450 312a1;transcript_biotype=protein_coding;transcript_id=XM_052988284.1;transcript_name=XM_052988284.1
 NW_026453178.1	Gnomon	exon	6816788	6817188	.	-	.	ID=exon-E00000090982;Parent=Dgunungcola_M00000014067
@@ -1613,14 +886,6 @@ NW_026453178.1	Gnomon	CDS	6817311	6817873	.	-	1	ID=cds-C00000013743;Parent=Dgunu
 NW_026453178.1	Gnomon	CDS	6818018	6818646	.	-	0	ID=cds-C00000013743;Parent=Dgunungcola_M00000014067
 NW_026453178.1	AGAT	five_prime_UTR	6818647	6818822	.	-	.	ID=five_prime_utr-F00000012801;Parent=Dgunungcola_M00000014067
 NW_026453178.1	AGAT	three_prime_UTR	6816788	6816844	.	-	.	ID=three_prime_utr-T00000012759;Parent=Dgunungcola_M00000014067
-NW_026453178.1	Gnomon	gene	7401467	7402402	.	-	.	ID=gene-G00000008197;Name=LOC128257614;dbxref=GeneID:128257614;description=charged multivesicular body protein 1b;gbkey=Gene;gene=LOC128257614;gene_biotype=protein_coding;gene_id=128257614;gene_name=LOC128257614;transcript_biotype=protein_coding;transcript_id=XP_052844648.1;transcript_name=XP_052844648.1
-NW_026453178.1	Gnomon	mRNA	7401467	7402402	.	-	.	ID=Dgunungcola_M00000014126;Parent=gene-G00000008197;Name=XM_052988688.1;dbxref=GeneID:128257614 Genbank:XM_052988688.1;dmel_orthologs=rna-NM_001300179.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128257614;gene_biotype=protein_coding;gene_id=128257614;gene_name=LOC128257614;hog=N1.HOG0010876;model_evidence=Supporting evidence includes similarity to: 10 Proteins;product=charged multivesicular body protein 1b;transcript_biotype=protein_coding;transcript_id=XM_052988688.1;transcript_name=XM_052988688.1
-NW_026453178.1	Gnomon	exon	7401467	7402146	.	-	.	ID=exon-E00000091276;Parent=Dgunungcola_M00000014126
-NW_026453178.1	Gnomon	exon	7402228	7402402	.	-	.	ID=exon-E00000091277;Parent=Dgunungcola_M00000014126
-NW_026453178.1	Gnomon	CDS	7401557	7402146	.	-	2	ID=cds-C00000013802;Parent=Dgunungcola_M00000014126
-NW_026453178.1	Gnomon	CDS	7402228	7402249	.	-	0	ID=cds-C00000013802;Parent=Dgunungcola_M00000014126
-NW_026453178.1	AGAT	five_prime_UTR	7402250	7402402	.	-	.	ID=five_prime_utr-F00000012857;Parent=Dgunungcola_M00000014126
-NW_026453178.1	AGAT	three_prime_UTR	7401467	7401556	.	-	.	ID=three_prime_utr-T00000012816;Parent=Dgunungcola_M00000014126
 NW_026453179.1	Gnomon	gene	3597079	3598736	.	-	.	ID=gene-G00000008677;Name=LOC128258372;dbxref=GeneID:128258372;description=cytochrome P450 307a1;gbkey=Gene;gene=LOC128258372;gene_biotype=protein_coding;gene_id=128258372;gene_name=LOC128258372;transcript_biotype=protein_coding;transcript_id=XP_052845917.1;transcript_name=XP_052845917.1
 NW_026453179.1	Gnomon	mRNA	3597079	3598736	.	-	.	ID=Dgunungcola_M00000014966;Parent=gene-G00000008677;Name=XM_052989957.1;dbxref=GeneID:128258372 Genbank:XM_052989957.1;dmel_orthologs=rna-NM_139718.3|rna-NM_001110990.3;gbkey=mRNA;gene=LOC128258372;gene_biotype=protein_coding;gene_id=128258372;gene_name=LOC128258372;hog=N1.HOG0004838;model_evidence=Supporting evidence includes similarity to: 50 Proteins;product=cytochrome P450 307a1;transcript_biotype=protein_coding;transcript_id=XM_052989957.1;transcript_name=XM_052989957.1
 NW_026453179.1	Gnomon	exon	3597079	3598736	.	-	.	ID=exon-E00000096990;Parent=Dgunungcola_M00000014966
@@ -1752,22 +1017,6 @@ NW_026453187.1	Gnomon	exon	182248	184563	.	-	.	ID=exon-E00000117668;Parent=Dgunu
 NW_026453187.1	Gnomon	CDS	182799	184463	.	-	0	ID=cds-C00000017954;Parent=Dgunungcola_M00000018376
 NW_026453187.1	AGAT	five_prime_UTR	184464	184563	.	-	.	ID=five_prime_utr-F00000016726;Parent=Dgunungcola_M00000018376
 NW_026453187.1	AGAT	three_prime_UTR	182248	182798	.	-	.	ID=three_prime_utr-T00000016669;Parent=Dgunungcola_M00000018376
-NW_026453192.1	Gnomon	gene	171016	176456	.	+	.	ID=gene-G00000010980;Name=LOC128260943;dbxref=GeneID:128260943;description=putative ATP-dependent RNA helicase DHX57;gbkey=Gene;gene=LOC128260943;gene_biotype=protein_coding;gene_id=128260943;gene_name=LOC128260943;transcript_biotype=protein_coding;transcript_id=XP_052850263.1;transcript_name=XP_052850263.1
-NW_026453192.1	Gnomon	mRNA	171016	176456	.	+	.	ID=Dgunungcola_M00000018900;Parent=gene-G00000010980;Name=XM_052994303.1;dbxref=GeneID:128260943 Genbank:XM_052994303.1;dmel_orthologs=rna-NM_001298169.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128260943;gene_biotype=protein_coding;gene_id=128260943;gene_name=LOC128260943;hog=N1.HOG0007844;model_evidence=Supporting evidence includes similarity to: 5 Proteins;product=putative ATP-dependent RNA helicase DHX57;transcript_biotype=protein_coding;transcript_id=XM_052994303.1;transcript_name=XM_052994303.1
-NW_026453192.1	Gnomon	exon	171016	171156	.	+	.	ID=exon-E00000120863;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	exon	171232	172031	.	+	.	ID=exon-E00000120864;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	exon	172471	173757	.	+	.	ID=exon-E00000120865;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	exon	173828	174789	.	+	.	ID=exon-E00000120866;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	exon	174856	175057	.	+	.	ID=exon-E00000120867;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	exon	175486	176456	.	+	.	ID=exon-E00000120868;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	CDS	171089	171156	.	+	0	ID=cds-C00000018471;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	CDS	171232	172031	.	+	1	ID=cds-C00000018471;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	CDS	172471	173757	.	+	2	ID=cds-C00000018471;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	CDS	173828	174789	.	+	2	ID=cds-C00000018471;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	CDS	174856	175057	.	+	0	ID=cds-C00000018471;Parent=Dgunungcola_M00000018900
-NW_026453192.1	Gnomon	CDS	175486	176051	.	+	2	ID=cds-C00000018471;Parent=Dgunungcola_M00000018900
-NW_026453192.1	AGAT	five_prime_UTR	171016	171088	.	+	.	ID=five_prime_utr-F00000017200;Parent=Dgunungcola_M00000018900
-NW_026453192.1	AGAT	three_prime_UTR	176052	176456	.	+	.	ID=three_prime_utr-T00000017139;Parent=Dgunungcola_M00000018900
 NW_026453193.1	Gnomon	gene	43458	48309	.	-	.	ID=gene-G00000011032;Name=LOC128261033;dbxref=GeneID:128261033;description=probable cytochrome P450 318a1;gbkey=Gene;gene=LOC128261033;gene_biotype=protein_coding;gene_id=128261033;gene_name=LOC128261033;transcript_biotype=protein_coding;transcript_id=XP_052850418.1;transcript_name=XP_052850418.1
 NW_026453193.1	Gnomon	mRNA	43458	48309	.	-	.	ID=Dgunungcola_M00000018999;Parent=gene-G00000011032;Name=XM_052994458.1;dbxref=GeneID:128261033 Genbank:XM_052994458.1;dmel_orthologs=rna-NM_167318.1;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC128261033;gene_biotype=protein_coding;gene_id=128261033;gene_name=LOC128261033;hog=N1.HOG0013495;model_evidence=Supporting evidence includes similarity to: 5 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 1 base in 1 codon;product=probable cytochrome P450 318a1;transcript_biotype=protein_coding;transcript_id=XM_052994458.1;transcript_name=XM_052994458.1
 NW_026453193.1	Gnomon	exon	43458	43748	.	-	.	ID=exon-E00000121371;Parent=Dgunungcola_M00000018999
@@ -1962,12 +1211,6 @@ NW_026453197.1	Gnomon	CDS	17062124	17062262	.	-	1	ID=cds-C00000021979;Parent=Dgu
 NW_026453197.1	Gnomon	CDS	17062360	17062553	.	-	0	ID=cds-C00000021979;Parent=Dgunungcola_M00000022494
 NW_026453197.1	AGAT	five_prime_UTR	17062554	17062696	.	-	.	ID=five_prime_utr-F00000020516;Parent=Dgunungcola_M00000022494
 NW_026453197.1	AGAT	three_prime_UTR	17057411	17057477	.	-	.	ID=three_prime_utr-T00000020440;Parent=Dgunungcola_M00000022494
-NW_026453197.1	Gnomon	gene	17180581	17182125	.	-	.	ID=gene-G00000013086;Name=LOC128262403;dbxref=GeneID:128262403;description=4'-phosphopantetheine phosphatase;gbkey=Gene;gene=LOC128262403;gene_biotype=protein_coding;gene_id=128262403;gene_name=LOC128262403;transcript_biotype=protein_coding;transcript_id=XP_052852602.1;transcript_name=XP_052852602.1
-NW_026453197.1	Gnomon	mRNA	17180581	17182125	.	-	.	ID=Dgunungcola_M00000022501;Parent=gene-G00000013086;Name=XM_052996642.1;dbxref=GeneID:128262403 Genbank:XM_052996642.1;dmel_orthologs=rna-NM_001273156.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128262403;gene_biotype=protein_coding;gene_id=128262403;gene_name=LOC128262403;hog=N1.HOG0009196;model_evidence=Supporting evidence includes similarity to: 8 Proteins;product=4'-phosphopantetheine phosphatase;transcript_biotype=protein_coding;transcript_id=XM_052996642.1;transcript_name=XM_052996642.1
-NW_026453197.1	Gnomon	exon	17180581	17182125	.	-	.	ID=exon-E00000145932;Parent=Dgunungcola_M00000022501
-NW_026453197.1	Gnomon	CDS	17180902	17182101	.	-	0	ID=cds-C00000021986;Parent=Dgunungcola_M00000022501
-NW_026453197.1	AGAT	five_prime_UTR	17182102	17182125	.	-	.	ID=five_prime_utr-F00000020522;Parent=Dgunungcola_M00000022501
-NW_026453197.1	AGAT	three_prime_UTR	17180581	17180901	.	-	.	ID=three_prime_utr-T00000020446;Parent=Dgunungcola_M00000022501
 NW_026453197.1	Gnomon	gene	17704877	17707854	.	+	.	ID=gene-G00000013184;Name=LOC128262809;dbxref=GeneID:128262809;description=probable cytochrome P450 309a2;gbkey=Gene;gene=LOC128262809;gene_biotype=protein_coding;gene_id=128262809;gene_name=LOC128262809;transcript_biotype=protein_coding;transcript_id=XP_052853296.1;transcript_name=XP_052853296.1
 NW_026453197.1	Gnomon	mRNA	17704877	17706958	.	+	.	ID=Dgunungcola_M00000022670;Parent=gene-G00000013184;Name=XM_052997337.1;dbxref=GeneID:128262809 Genbank:XM_052997337.1;gbkey=mRNA;gene=LOC128262809;gene_biotype=protein_coding;gene_id=128262809;gene_name=LOC128262809;model_evidence=Supporting evidence includes similarity to: 11 Proteins;product=probable cytochrome P450 309a2%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_052997337.1;transcript_name=XM_052997337.1
 NW_026453197.1	Gnomon	exon	17704877	17705272	.	+	.	ID=exon-E00000146771;Parent=Dgunungcola_M00000022670
@@ -2073,28 +1316,6 @@ NW_026453213.1	Gnomon	CDS	260891	262173	.	-	2	ID=cds-C00000023739;Parent=Dgunung
 NW_026453213.1	Gnomon	CDS	412169	412583	.	-	0	ID=cds-C00000023739;Parent=Dgunungcola_M00000024296
 NW_026453213.1	AGAT	five_prime_UTR	412584	412761	.	-	.	ID=five_prime_utr-F00000021533;Parent=Dgunungcola_M00000024296
 NW_026453213.1	AGAT	three_prime_UTR	260830	260890	.	-	.	ID=three_prime_utr-T00000021449;Parent=Dgunungcola_M00000024296
-NW_026453223.1	Gnomon	gene	1318	13460	.	+	.	ID=gene-G00000014713;Name=LOC128264225;dbxref=GeneID:128264225;description=uncharacterized LOC128264225;gbkey=Gene;gene=LOC128264225;gene_biotype=protein_coding;gene_id=128264225;gene_name=LOC128264225;transcript_biotype=protein_coding;transcript_id=XP_052855565.1;transcript_name=XP_052855565.1
-NW_026453223.1	Gnomon	mRNA	1318	13460	.	+	.	ID=Dgunungcola_M00000024687;Parent=gene-G00000014713;Name=XM_052999605.1;dbxref=GeneID:128264225 Genbank:XM_052999605.1;dmel_orthologs=NA;exception=unclassified transcription discrepancy;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128264225;gene_biotype=protein_coding;gene_id=128264225;gene_name=LOC128264225;hog=N1.HOG0009865;model_evidence=Supporting evidence includes similarity to: 29 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: deleted 1 base in 1 codon;product=uncharacterized LOC128264225;transcript_biotype=protein_coding;transcript_id=XM_052999605.1;transcript_name=XM_052999605.1
-NW_026453223.1	Gnomon	exon	1318	1431	.	+	.	ID=exon-E00000155172;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	2381	3568	.	+	.	ID=exon-E00000155173;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	3750	4053	.	+	.	ID=exon-E00000155174;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	4127	5063	.	+	.	ID=exon-E00000155175;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	5130	5329	.	+	.	ID=exon-E00000155176;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	5331	5437	.	+	.	ID=exon-E00000155177;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	5560	5813	.	+	.	ID=exon-E00000155178;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	5881	6033	.	+	.	ID=exon-E00000155179;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	exon	8475	13460	.	+	.	ID=exon-E00000155180;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	2712	3568	.	+	0	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	3750	4053	.	+	1	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	4127	5063	.	+	0	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	5130	5329	.	+	2	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	5331	5437	.	+	0	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	5560	5813	.	+	1	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	5881	6033	.	+	2	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	Gnomon	CDS	8475	11929	.	+	2	ID=cds-C00000024125;Parent=Dgunungcola_M00000024687
-NW_026453223.1	AGAT	five_prime_UTR	1318	1431	.	+	.	ID=five_prime_utr-F00000021712;Parent=Dgunungcola_M00000024687
-NW_026453223.1	AGAT	five_prime_UTR	2381	2711	.	+	.	ID=five_prime_utr-F00000021712;Parent=Dgunungcola_M00000024687
-NW_026453223.1	AGAT	three_prime_UTR	11930	13460	.	+	.	ID=three_prime_utr-T00000021630;Parent=Dgunungcola_M00000024687
 NW_026453223.1	Gnomon	gene	18522	24538	.	+	.	ID=gene-G00000014715;Name=LOC128264227;dbxref=GeneID:128264227;description=probable cytochrome P450 28c1;gbkey=Gene;gene=LOC128264227;gene_biotype=protein_coding;gene_id=128264227;gene_name=LOC128264227;transcript_biotype=protein_coding;transcript_id=XP_052855568.1;transcript_name=XP_052855568.1
 NW_026453223.1	Gnomon	mRNA	18522	24538	.	+	.	ID=Dgunungcola_M00000024689;Parent=gene-G00000014715;Name=XM_052999608.1;dbxref=GeneID:128264227 Genbank:XM_052999608.1;dmel_orthologs=rna-NM_132524.2;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC128264227;gene_biotype=protein_coding;gene_id=128264227;gene_name=LOC128264227;hog=N1.HOG0008727;model_evidence=Supporting evidence includes similarity to: 23 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 1 base in 1 codon;product=probable cytochrome P450 28c1;transcript_biotype=protein_coding;transcript_id=XM_052999608.1;transcript_name=XM_052999608.1
 NW_026453223.1	Gnomon	exon	18522	18757	.	+	.	ID=exon-E00000155182;Parent=Dgunungcola_M00000024689
@@ -2179,40 +1400,6 @@ NW_026453229.1	Gnomon	CDS	189362	189510	.	-	2	ID=cds-C00000024438;Parent=Dgunung
 NW_026453229.1	Gnomon	CDS	189564	189945	.	-	0	ID=cds-C00000024438;Parent=Dgunungcola_M00000025013
 NW_026453229.1	AGAT	five_prime_UTR	189946	190344	.	-	.	ID=five_prime_utr-F00000021902;Parent=Dgunungcola_M00000025013
 NW_026453229.1	AGAT	three_prime_UTR	186706	186855	.	-	.	ID=three_prime_utr-T00000021821;Parent=Dgunungcola_M00000025013
-NW_026453237.1	Gnomon	gene	294219	309913	.	-	.	ID=gene-G00000015256;Name=LOC128264554;dbxref=GeneID:128264554;description=cubilin homolog;gbkey=Gene;gene=LOC128264554;gene_biotype=protein_coding;gene_id=128264554;gene_name=LOC128264554;transcript_biotype=protein_coding;transcript_id=XP_052856054.1;transcript_name=XP_052856054.1
-NW_026453237.1	Gnomon	mRNA	294219	309913	.	-	.	ID=Dgunungcola_M00000025452;Parent=gene-G00000015256;Name=XM_053000094.1;dbxref=GeneID:128264554 Genbank:XM_053000094.1;dmel_orthologs=rna-NM_167193.2;gbkey=mRNA;gene=LOC128264554;gene_biotype=protein_coding;gene_id=128264554;gene_name=LOC128264554;hog=N1.HOG0009146;model_evidence=Supporting evidence includes similarity to: 4 Proteins;product=cubilin homolog;transcript_biotype=protein_coding;transcript_id=XM_053000094.1;transcript_name=XM_053000094.1
-NW_026453237.1	Gnomon	exon	294219	294682	.	-	.	ID=exon-E00000159004;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	294747	295392	.	-	.	ID=exon-E00000159005;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	295540	297306	.	-	.	ID=exon-E00000159006;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	297404	297880	.	-	.	ID=exon-E00000159007;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	298084	300335	.	-	.	ID=exon-E00000159008;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	300493	301153	.	-	.	ID=exon-E00000159009;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	301224	301594	.	-	.	ID=exon-E00000159010;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	301755	301917	.	-	.	ID=exon-E00000159011;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	301974	303695	.	-	.	ID=exon-E00000159012;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	304933	305646	.	-	.	ID=exon-E00000159013;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	306023	306775	.	-	.	ID=exon-E00000159014;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	307557	308312	.	-	.	ID=exon-E00000159015;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	308403	308574	.	-	.	ID=exon-E00000159016;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	309350	309634	.	-	.	ID=exon-E00000159017;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	exon	309755	309913	.	-	.	ID=exon-E00000159018;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	294435	294682	.	-	2	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	294747	295392	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	295540	297306	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	297404	297880	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	298084	300335	.	-	2	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	300493	301153	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	301224	301594	.	-	2	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	301755	301917	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	301974	303695	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	304933	305646	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	306023	306775	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	307557	308312	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	308403	308574	.	-	1	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	309350	309634	.	-	1	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	Gnomon	CDS	309755	309846	.	-	0	ID=cds-C00000024871;Parent=Dgunungcola_M00000025452
-NW_026453237.1	AGAT	five_prime_UTR	309847	309913	.	-	.	ID=five_prime_utr-F00000022222;Parent=Dgunungcola_M00000025452
-NW_026453237.1	AGAT	three_prime_UTR	294219	294434	.	-	.	ID=three_prime_utr-T00000022141;Parent=Dgunungcola_M00000025452
 NW_026453239.1	Gnomon	gene	34893	39140	.	-	.	ID=gene-G00000015323;Name=LOC128264644;dbxref=GeneID:128264644;description=uncharacterized LOC128264644;gbkey=Gene;gene=LOC128264644;gene_biotype=protein_coding;gene_id=128264644;gene_name=LOC128264644;transcript_biotype=protein_coding;transcript_id=XP_052856201.1;transcript_name=XP_052856201.1
 NW_026453239.1	Gnomon	mRNA	34893	39140	.	-	.	ID=Dgunungcola_M00000025563;Parent=gene-G00000015323;Name=XM_053000241.1;dbxref=GeneID:128264644 Genbank:XM_053000241.1;dmel_orthologs=rna-NM_080305.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128264644;gene_biotype=protein_coding;gene_id=128264644;gene_name=LOC128264644;hog=N1.HOG0014583;model_evidence=Supporting evidence includes similarity to: 213 Proteins;product=uncharacterized LOC128264644;transcript_biotype=protein_coding;transcript_id=XM_053000241.1;transcript_name=XM_053000241.1
 NW_026453239.1	Gnomon	exon	34893	35271	.	-	.	ID=exon-E00000159610;Parent=Dgunungcola_M00000025563
@@ -2273,130 +1460,6 @@ NW_026453239.1	Gnomon	CDS	62917	63546	.	+	2	ID=cds-C00000024986;Parent=Dgunungco
 NW_026453239.1	Gnomon	CDS	64010	64359	.	+	2	ID=cds-C00000024986;Parent=Dgunungcola_M00000025570
 NW_026453239.1	AGAT	five_prime_UTR	62104	62194	.	+	.	ID=five_prime_utr-F00000022329;Parent=Dgunungcola_M00000025570
 NW_026453239.1	AGAT	three_prime_UTR	64360	64430	.	+	.	ID=three_prime_utr-T00000022247;Parent=Dgunungcola_M00000025570
-NW_026453239.1	Gnomon	gene	323626	329568	.	-	.	ID=gene-G00000015361;Name=LOC128264686;dbxref=GeneID:128264686;description=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase;gbkey=Gene;gene=LOC128264686;gene_biotype=protein_coding;gene_id=128264686;gene_name=LOC128264686;transcript_biotype=protein_coding;transcript_id=XP_052856274.1;transcript_name=XP_052856274.1
-NW_026453239.1	Gnomon	mRNA	323626	329568	.	-	.	ID=Dgunungcola_M00000025636;Parent=gene-G00000015361;Name=XM_053000314.1;dbxref=GeneID:128264686 Genbank:XM_053000314.1;dmel_orthologs=rna-NM_130606.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128264686;gene_biotype=protein_coding;gene_id=128264686;gene_name=LOC128264686;hog=N1.HOG0008785;model_evidence=Supporting evidence includes similarity to: 17 Proteins;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_053000314.1;transcript_name=XM_053000314.1
-NW_026453239.1	Gnomon	exon	323626	324278	.	-	.	ID=exon-E00000159997;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	324346	324570	.	-	.	ID=exon-E00000159998;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	324640	324826	.	-	.	ID=exon-E00000159999;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	325124	326000	.	-	.	ID=exon-E00000160000;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	326739	327071	.	-	.	ID=exon-E00000160001;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	327134	327319	.	-	.	ID=exon-E00000160002;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	327377	327638	.	-	.	ID=exon-E00000160003;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	328014	328200	.	-	.	ID=exon-E00000160004;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	exon	328719	329568	.	-	.	ID=exon-E00000160005;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	324091	324278	.	-	2	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	324346	324570	.	-	2	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	324640	324826	.	-	0	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	325124	326000	.	-	1	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	326739	327071	.	-	1	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	327134	327319	.	-	1	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	327377	327638	.	-	2	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	328014	328200	.	-	0	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	CDS	328719	328838	.	-	0	ID=cds-C00000025051;Parent=Dgunungcola_M00000025636
-NW_026453239.1	AGAT	five_prime_UTR	328839	329568	.	-	.	ID=five_prime_utr-F00000022388;Parent=Dgunungcola_M00000025636
-NW_026453239.1	AGAT	three_prime_UTR	323626	324090	.	-	.	ID=three_prime_utr-T00000022308;Parent=Dgunungcola_M00000025636
-NW_026453239.1	Gnomon	mRNA	323626	329568	.	-	.	ID=Dgunungcola_M00000025637;Parent=gene-G00000015361;Name=XR_008268757.1;dbxref=GeneID:128264686 Genbank:XR_008268757.1;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=misc_RNA;gene=LOC128264686;gene_biotype=protein_coding;gene_id=128264686;gene_name=LOC128264686;model_evidence=Supporting evidence includes similarity to: 17 Proteins;product=type II inositol 1%2C4%2C5-trisphosphate 5-phosphatase%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XR_008268757.1;transcript_name=XR_008268757.1
-NW_026453239.1	Gnomon	exon	323626	323862	.	-	.	ID=exon-E00000160006;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	324041	324278	.	-	.	ID=exon-E00000160007;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	324346	324570	.	-	.	ID=exon-E00000160008;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	324640	324826	.	-	.	ID=exon-E00000160009;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	325124	326000	.	-	.	ID=exon-E00000160010;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	326739	327071	.	-	.	ID=exon-E00000160011;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	327134	327319	.	-	.	ID=exon-E00000160012;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	327377	327638	.	-	.	ID=exon-E00000160013;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	328014	328200	.	-	.	ID=exon-E00000160014;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	exon	328719	329568	.	-	.	ID=exon-E00000160015;Parent=Dgunungcola_M00000025637
-NW_026453239.1	Gnomon	gene	336281	344086	.	-	.	ID=gene-G00000015364;Name=LOC128264681;dbxref=GeneID:128264681;description=WD repeat-containing protein 7;gbkey=Gene;gene=LOC128264681;gene_biotype=protein_coding;gene_id=128264681;gene_name=LOC128264681;transcript_biotype=protein_coding;transcript_id=XP_052856268.1;transcript_name=XP_052856268.1
-NW_026453239.1	Gnomon	mRNA	336281	344086	.	-	.	ID=Dgunungcola_M00000025641;Parent=gene-G00000015364;Name=XM_053000308.1;dbxref=GeneID:128264681 Genbank:XM_053000308.1;dmel_orthologs=rna-NM_130604.4;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128264681;gene_biotype=protein_coding;gene_id=128264681;gene_name=LOC128264681;hog=N1.HOG0010065;model_evidence=Supporting evidence includes similarity to: 2 Proteins;product=WD repeat-containing protein 7;transcript_biotype=protein_coding;transcript_id=XM_053000308.1;transcript_name=XM_053000308.1
-NW_026453239.1	Gnomon	exon	336281	342422	.	-	.	ID=exon-E00000160027;Parent=Dgunungcola_M00000025641
-NW_026453239.1	Gnomon	exon	343559	344086	.	-	.	ID=exon-E00000160028;Parent=Dgunungcola_M00000025641
-NW_026453239.1	Gnomon	CDS	337721	342304	.	-	0	ID=cds-C00000025055;Parent=Dgunungcola_M00000025641
-NW_026453239.1	AGAT	five_prime_UTR	342305	342422	.	-	.	ID=five_prime_utr-F00000022391;Parent=Dgunungcola_M00000025641
-NW_026453239.1	AGAT	five_prime_UTR	343559	344086	.	-	.	ID=five_prime_utr-F00000022391;Parent=Dgunungcola_M00000025641
-NW_026453239.1	AGAT	three_prime_UTR	336281	337720	.	-	.	ID=three_prime_utr-T00000022312;Parent=Dgunungcola_M00000025641
-NW_026453240.1	Gnomon	gene	252185	269642	.	-	.	ID=gene-G00000015394;Name=LOC128264743;dbxref=GeneID:128264743;description=cubilin homolog;gbkey=Gene;gene=LOC128264743;gene_biotype=protein_coding;gene_id=128264743;gene_name=LOC128264743;transcript_biotype=protein_coding;transcript_id=XP_052856358.1;transcript_name=XP_052856358.1
-NW_026453240.1	Gnomon	mRNA	252185	269642	.	-	.	ID=Dgunungcola_M00000025679;Parent=gene-G00000015394;Name=XM_053000398.1;dbxref=GeneID:128264743 Genbank:XM_053000398.1;dmel_orthologs=rna-NM_167193.2;exception=unclassified transcription discrepancy;gbkey=mRNA;gene=LOC128264743;gene_biotype=protein_coding;gene_id=128264743;gene_name=LOC128264743;hog=N1.HOG0009146;model_evidence=Supporting evidence includes similarity to: 8 Proteins;note=The sequence of the model RefSeq transcript was modified relative to this genomic sequence to represent the inferred CDS: inserted 1 base in 1 codon%3B deleted 1 base in 1 codon;product=cubilin homolog;transcript_biotype=protein_coding;transcript_id=XM_053000398.1;transcript_name=XM_053000398.1
-NW_026453240.1	Gnomon	exon	252185	252590	.	-	.	ID=exon-E00000160189;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	252690	253365	.	-	.	ID=exon-E00000160190;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	254081	254977	.	-	.	ID=exon-E00000160191;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	254979	255893	.	-	.	ID=exon-E00000160192;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	256545	256900	.	-	.	ID=exon-E00000160193;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	256903	257035	.	-	.	ID=exon-E00000160194;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	257455	259814	.	-	.	ID=exon-E00000160195;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	260318	260999	.	-	.	ID=exon-E00000160196;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	261503	261867	.	-	.	ID=exon-E00000160197;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	262155	262317	.	-	.	ID=exon-E00000160198;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	262664	264406	.	-	.	ID=exon-E00000160199;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	264825	265505	.	-	.	ID=exon-E00000160200;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	265910	266668	.	-	.	ID=exon-E00000160201;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	267085	267840	.	-	.	ID=exon-E00000160202;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	268527	268710	.	-	.	ID=exon-E00000160203;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	269093	269386	.	-	.	ID=exon-E00000160204;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	exon	269450	269642	.	-	.	ID=exon-E00000160205;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	252340	252590	.	-	2	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	252690	253365	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	254081	254977	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	254979	255893	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	256545	256900	.	-	2	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	256903	257035	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	257455	259814	.	-	2	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	260318	260999	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	261503	261867	.	-	2	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	262155	262317	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	262664	264406	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	264825	265505	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	265910	266668	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	267085	267840	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	268527	268710	.	-	1	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	269093	269386	.	-	1	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	Gnomon	CDS	269450	269532	.	-	0	ID=cds-C00000025093;Parent=Dgunungcola_M00000025679
-NW_026453240.1	AGAT	five_prime_UTR	269533	269642	.	-	.	ID=five_prime_utr-F00000022428;Parent=Dgunungcola_M00000025679
-NW_026453240.1	AGAT	three_prime_UTR	252185	252339	.	-	.	ID=three_prime_utr-T00000022349;Parent=Dgunungcola_M00000025679
-NW_026453243.1	Gnomon	gene	32956	41181	.	+	.	ID=gene-G00000015494;Name=LOC128264849;dbxref=GeneID:128264849;description=putative vitellogenin receptor;gbkey=Gene;gene=LOC128264849;gene_biotype=protein_coding;gene_id=128264849;gene_name=LOC128264849;transcript_biotype=protein_coding;transcript_id=XP_052856524.1;transcript_name=XP_052856524.1
-NW_026453243.1	Gnomon	mRNA	32956	41181	.	+	.	ID=Dgunungcola_M00000025852;Parent=gene-G00000015494;Name=XM_053000564.1;dbxref=GeneID:128264849 Genbank:XM_053000564.1;dmel_orthologs=rna-NM_206710.2;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128264849;gene_biotype=protein_coding;gene_id=128264849;gene_name=LOC128264849;hog=N1.HOG0007327;model_evidence=Supporting evidence includes similarity to: 26 Proteins;product=putative vitellogenin receptor;transcript_biotype=protein_coding;transcript_id=XM_053000564.1;transcript_name=XM_053000564.1
-NW_026453243.1	Gnomon	exon	32956	33520	.	+	.	ID=exon-E00000161395;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	exon	34252	34665	.	+	.	ID=exon-E00000161396;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	exon	35299	37848	.	+	.	ID=exon-E00000161397;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	exon	38281	40736	.	+	.	ID=exon-E00000161398;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	exon	40840	41181	.	+	.	ID=exon-E00000161399;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	CDS	33115	33520	.	+	0	ID=cds-C00000025258;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	CDS	34252	34665	.	+	2	ID=cds-C00000025258;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	CDS	35299	37848	.	+	2	ID=cds-C00000025258;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	CDS	38281	40736	.	+	2	ID=cds-C00000025258;Parent=Dgunungcola_M00000025852
-NW_026453243.1	Gnomon	CDS	40840	40992	.	+	0	ID=cds-C00000025258;Parent=Dgunungcola_M00000025852
-NW_026453243.1	AGAT	five_prime_UTR	32956	33114	.	+	.	ID=five_prime_utr-F00000022588;Parent=Dgunungcola_M00000025852
-NW_026453243.1	AGAT	three_prime_UTR	40993	41181	.	+	.	ID=three_prime_utr-T00000022508;Parent=Dgunungcola_M00000025852
-NW_026453276.1	Gnomon	gene	217421	223717	.	-	.	ID=gene-G00000016114;Name=LOC128265367;dbxref=GeneID:128265367;description=chromosome-associated kinesin KIF4;gbkey=Gene;gene=LOC128265367;gene_biotype=protein_coding;gene_id=128265367;gene_name=LOC128265367;transcript_biotype=protein_coding;transcript_id=XP_052857286.1;transcript_name=XP_052857286.1
-NW_026453276.1	Gnomon	mRNA	217421	222778	.	-	.	ID=Dgunungcola_M00000026775;Parent=gene-G00000016114;Name=XM_053001327.1;dbxref=GeneID:128265367 Genbank:XM_053001327.1;dmel_orthologs=rna-NM_080314.3;gbkey=mRNA;gene=LOC128265367;gene_biotype=protein_coding;gene_id=128265367;gene_name=LOC128265367;hog=N1.HOG0005092;model_evidence=Supporting evidence includes similarity to: 11 Proteins;product=chromosome-associated kinesin KIF4%2C transcript variant X2;transcript_biotype=protein_coding;transcript_id=XM_053001327.1;transcript_name=XM_053001327.1
-NW_026453276.1	Gnomon	exon	217421	218082	.	-	.	ID=exon-E00000165747;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	exon	218143	218771	.	-	.	ID=exon-E00000165748;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	exon	218859	221137	.	-	.	ID=exon-E00000165749;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	exon	221488	221639	.	-	.	ID=exon-E00000165750;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	exon	221707	222386	.	-	.	ID=exon-E00000165751;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	exon	222467	222778	.	-	.	ID=exon-E00000165752;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	CDS	218037	218082	.	-	1	ID=cds-C00000026164;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	CDS	218143	218771	.	-	0	ID=cds-C00000026164;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	CDS	218859	221137	.	-	2	ID=cds-C00000026164;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	CDS	221488	221639	.	-	1	ID=cds-C00000026164;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	CDS	221707	222386	.	-	0	ID=cds-C00000026164;Parent=Dgunungcola_M00000026775
-NW_026453276.1	AGAT	five_prime_UTR	222467	222778	.	-	.	ID=five_prime_utr-F00000023266;Parent=Dgunungcola_M00000026775
-NW_026453276.1	AGAT	three_prime_UTR	217421	218036	.	-	.	ID=three_prime_utr-T00000023189;Parent=Dgunungcola_M00000026775
-NW_026453276.1	Gnomon	mRNA	217421	223717	.	-	.	ID=Dgunungcola_M00000026776;Parent=gene-G00000016114;Name=XM_053001326.1;dbxref=GeneID:128265367 Genbank:XM_053001326.1;gbkey=mRNA;gene=LOC128265367;gene_biotype=protein_coding;gene_id=128265367;gene_name=LOC128265367;model_evidence=Supporting evidence includes similarity to: 11 Proteins;product=chromosome-associated kinesin KIF4%2C transcript variant X1;transcript_biotype=protein_coding;transcript_id=XM_053001326.1;transcript_name=XM_053001326.1
-NW_026453276.1	Gnomon	exon	217421	218082	.	-	.	ID=exon-E00000165753;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	exon	218143	218771	.	-	.	ID=exon-E00000165754;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	exon	218859	221137	.	-	.	ID=exon-E00000165755;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	exon	221488	221639	.	-	.	ID=exon-E00000165756;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	exon	221707	222386	.	-	.	ID=exon-E00000165757;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	exon	222467	222664	.	-	.	ID=exon-E00000165758;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	exon	223543	223717	.	-	.	ID=exon-E00000165759;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	CDS	218037	218082	.	-	1	ID=cds-C00000026165;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	CDS	218143	218771	.	-	0	ID=cds-C00000026165;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	CDS	218859	221137	.	-	2	ID=cds-C00000026165;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	CDS	221488	221639	.	-	1	ID=cds-C00000026165;Parent=Dgunungcola_M00000026776
-NW_026453276.1	Gnomon	CDS	221707	222386	.	-	0	ID=cds-C00000026165;Parent=Dgunungcola_M00000026776
-NW_026453276.1	AGAT	five_prime_UTR	222467	222664	.	-	.	ID=five_prime_utr-F00000023267;Parent=Dgunungcola_M00000026776
-NW_026453276.1	AGAT	five_prime_UTR	223543	223717	.	-	.	ID=five_prime_utr-F00000023267;Parent=Dgunungcola_M00000026776
-NW_026453276.1	AGAT	three_prime_UTR	217421	218036	.	-	.	ID=three_prime_utr-T00000023190;Parent=Dgunungcola_M00000026776
 NW_026453297.1	Gnomon	gene	110763	114938	.	-	.	ID=gene-G00000016409;Name=LOC128265581;dbxref=GeneID:128265581;description=probable cytochrome P450 4s3;gbkey=Gene;gene=LOC128265581;gene_biotype=protein_coding;gene_id=128265581;gene_name=LOC128265581;transcript_biotype=protein_coding;transcript_id=XP_052857648.1;transcript_name=XP_052857648.1
 NW_026453297.1	Gnomon	mRNA	110763	114938	.	-	.	ID=Dgunungcola_M00000027216;Parent=gene-G00000016409;Name=XM_053001688.1;dbxref=GeneID:128265581 Genbank:XM_053001688.1;dmel_orthologs=rna-NM_132775.3;experiment=COORDINATES: polyA evidence [ECO:0006239];gbkey=mRNA;gene=LOC128265581;gene_biotype=protein_coding;gene_id=128265581;gene_name=LOC128265581;hog=N1.HOG0009494;model_evidence=Supporting evidence includes similarity to: 148 Proteins;product=probable cytochrome P450 4s3;transcript_biotype=protein_coding;transcript_id=XM_053001688.1;transcript_name=XM_053001688.1
 NW_026453297.1	Gnomon	exon	110763	111104	.	-	.	ID=exon-E00000168466;Parent=Dgunungcola_M00000027216
